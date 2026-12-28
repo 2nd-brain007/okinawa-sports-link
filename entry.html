@@ -36,7 +36,7 @@
             align-items: center;
             justify-content: center;
             z-index: 9999;
-            transition: opacity 1.2s cubic-bezier(0.16, 1, 0.3, 1), visibility 1.2s;
+            transition: opacity 0.4s ease, visibility 0.4s;
         }
         .loaded #loader { opacity: 0; visibility: hidden; }
 
@@ -769,7 +769,13 @@
                 </div>
             </div>
 
-            <form id="entry-form">
+            <div style="text-align: center; padding: 60px 20px; border: 1px solid #eee; border-radius: 8px; margin-bottom: 40px;">
+                <h3 style="font-family: 'Oswald', sans-serif; font-size: 2rem; color: var(--navy); margin-bottom: 15px;">ENTRY CLOSED</h3>
+                <p style="color: #555; line-height: 1.8;">HAISAI CUP: Origin Story のエントリー受付は終了しました。<br>お問い合わせは <a href="mailto:okinawa.sports.link@gmail.com">okinawa.sports.link@gmail.com</a> までお願いします。</p>
+                <div style="margin-top: 30px;"><a href="osl-portal.html" style="display: inline-block; padding: 15px 40px; background: var(--navy); color: white; text-decoration: none; font-family: 'Oswald', sans-serif; letter-spacing: 1px; border-radius: 4px;">← OSL PORTAL</a></div>
+            </div>
+
+            <form id="entry-form" style="display: none;" aria-hidden="true">
                 <!-- OSL期生判定用の隠しフィールド（今回は0期生で固定送信） -->
                 <input type="hidden" name="generation" value="0期生">
 
@@ -816,7 +822,7 @@
 
                     <div class="form-group">
                         <label>あなたの「武器」や「必殺技」</label>
-                        <p style="font-size: 0.75rem; color: #888; margin-top: -5px; margin-bottom: 8px;">大会中の実況や、山口プロのYouTube動画内で紹介される可能性があります！</p>
+                        <p style="font-size: 0.75rem; color: #888; margin-top: -5px; margin-bottom: 8px;">大会中の実況や、山口選手のYouTube動画内で紹介される可能性があります！</p>
                         <textarea name="weapon" rows="3" placeholder="例: 逆クロスへのジャックナイフ"></textarea>
                     </div>
                 </div>
@@ -839,7 +845,7 @@
                             <label class="radio-card">
                                 <input type="radio" name="plan" value="8000">
                                 <div class="plan-details">
-                                    <div class="plan-name">プロレッスン＆ピラティスプラン</div>
+                                    <div class="plan-name">選手レッスン＆ピラティスプラン</div>
                                 </div>
                                 <div class="plan-price">¥8,000</div>
                             </label>
@@ -903,10 +909,10 @@
 </footer>
 
 <script>
-    window.addEventListener('load', () => {
+    document.addEventListener('DOMContentLoaded', () => {
         setTimeout(() => {
             document.body.classList.add('loaded');
-        }, 800);
+        }, 0);
     });
 
     // GAS Web App URL
@@ -918,6 +924,7 @@
     const formHeader = document.getElementById('form-header');
 
     form.addEventListener('submit', async (e) => {
+        e.preventDefault(); return; // 受付終了(2026-12-29)
         e.preventDefault();
         
         if (GAS_API_URL === 'YOUR_GAS_API_URL_HERE') {
