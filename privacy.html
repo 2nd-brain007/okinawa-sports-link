@@ -5,20 +5,220 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>プライバシーポリシー | OKINAWA SPORTS LINK</title>
+<meta name="theme-color" content="#050B16">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@700;900&family=Noto+Sans+JP:wght@400;700;900&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
 <style>
-body{font-family:'Noto Sans JP',sans-serif;color:#222;line-height:1.8;margin:0;background:#fafafa}
-main{max-width:760px;margin:0 auto;padding:40px 20px 80px}
-h1{font-size:1.5rem;border-bottom:3px solid #00B2B2;padding-bottom:10px}
-h2{font-size:1.1rem;margin-top:32px}
-table{width:100%;border-collapse:collapse;background:#fff}
-th,td{border:1px solid #ddd;padding:12px;text-align:left;vertical-align:top;font-size:.95rem}
-th{width:32%;background:#f2fbfb}
-a{color:#007a7a}
-footer{text-align:center;font-size:.8rem;color:#888;padding:30px}
+:root{--teal:#00B2B2;--teal-d:#007C7C;--pink:#FF2D55;--pink-d:#D9123C;--navy:#0A192F;--ink:#050B16;
+--grey:#F3F5F8;--line:#E1E6EC;--txt:#2A3648;--mut:#566275;--tbd:#C8102E;--pale:#DCE3EC;
+--en:'Oswald','Arial Narrow',Impact,sans-serif;
+--jp:'Noto Sans JP',-apple-system,BlinkMacSystemFont,'Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif;
+--ui:'Inter','Noto Sans JP',-apple-system,BlinkMacSystemFont,'Hiragino Kaku Gothic ProN',sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;background:var(--ink)}
+body{margin:0;background:#fff;color:var(--navy);font-family:var(--jp);font-size:16px;line-height:1.9;
+-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;overflow-wrap:anywhere}
+h1,h2,h3,p,ul,ol,dl,dd,figure,table{margin:0}
+ul,ol{padding:0;list-style:none}
+img,svg{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--pink);color:var(--navy);padding:12px 18px;z-index:999;font-weight:900}
+.skip:focus{left:8px;top:8px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(20px,5vw,56px)}
+[id]{scroll-margin-top:84px}
+
+/* ---------- header ---------- */
+.hd{position:sticky;top:0;z-index:100;background:rgba(5,11,22,.96);color:#fff;border-bottom:1px solid rgba(255,255,255,.12)}
+.hd .wrap{display:flex;align-items:center;gap:26px;height:72px;max-width:1440px}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none;color:#fff;margin-right:auto;min-height:44px}
+.wm{display:flex;align-items:center;gap:14px}
+.wm b{font:700 1.8rem/1 var(--en);letter-spacing:.06em}
+.wm small{font:900 .7rem/1 var(--ui);letter-spacing:.32em;padding-left:14px;border-left:2px solid var(--pink)}
+.tagp{font:900 .74rem/1 var(--jp);background:var(--teal);color:var(--navy);padding:7px 10px;letter-spacing:.08em;white-space:nowrap}
+.nav{display:flex;gap:24px}
+.nav a{font-weight:700;font-size:.82rem;letter-spacing:.08em;color:#fff;text-decoration:none;padding:14px 0;position:relative;white-space:nowrap}
+.nav a::after{content:"";position:absolute;left:0;right:100%;bottom:8px;height:2px;background:var(--pink);transition:right .25s}
+.nav a:hover::after{right:0}
+.hd-cta{display:inline-flex;align-items:center;height:44px;padding:0 22px;background:var(--pink);color:var(--navy);font-weight:900;font-size:.85rem;letter-spacing:.08em;text-decoration:none;white-space:nowrap;transition:background .2s}
+.hd-cta:hover{background:#fff}
+.menu{display:none}
+.menu summary{list-style:none;width:48px;height:48px;display:grid;place-items:center;cursor:pointer;margin-right:-10px}
+.menu summary::-webkit-details-marker{display:none}
+.menu summary i{display:block;width:26px;height:2px;background:#fff;box-shadow:0 -8px 0 #fff,0 8px 0 #fff}
+.menu[open] summary i{background:var(--pink);box-shadow:none}
+.menu .panel{position:absolute;left:0;right:0;top:100%;background:var(--ink);padding:8px clamp(20px,5vw,56px) 28px;max-height:calc(100vh - 72px);overflow:auto;border-top:3px solid var(--pink)}
+.panel>a{display:flex;gap:18px;align-items:center;min-height:54px;color:#fff;font-weight:700;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.13)}
+.panel .en{font:700 .95rem/1 var(--en);color:var(--teal);letter-spacing:.12em;width:1.8em}
+.sw{display:flex;gap:10px;margin-top:20px}
+.sw a{flex:1;min-height:50px;display:grid;place-items:center;font-weight:900;text-decoration:none;color:var(--navy);background:#fff}
+.sw .t{background:var(--pink)}.sw .p{background:var(--teal)}
+@media(max-width:1180px){.nav,.hd-cta{display:none}.menu{display:block}}
+@media(max-width:560px){.hd .wrap{height:64px}.wm small{display:none}.menu .panel{max-height:calc(100vh - 64px)}}
+
+/* ---------- ticker ---------- */
+.ticker{background:var(--teal);color:var(--navy);overflow:hidden;padding:15px 0}
+.ticker>div{display:flex;width:max-content;animation:tk 46s linear infinite}
+.ticker span{display:inline-flex;align-items:center;margin-right:56px;font:900 .86rem/1.4 var(--ui);letter-spacing:.1em;white-space:nowrap}
+.ticker span::before{content:"";width:9px;height:9px;background:var(--navy);margin-right:16px;transform:skewX(-18deg);flex:none}
+@keyframes tk{to{transform:translateX(-50%)}}
+
+/* ---------- section ---------- */
+.sec{padding:clamp(76px,10vw,136px) 0;background:#fff;position:relative;overflow:hidden}
+.sec.sand,.sec.rules{background:var(--grey)}
+.sec.dark,.sec.price,.sec.follow,.sec.partner{background:var(--navy);color:#fff}
+.sec.deep{background:var(--ink)}
+.sec.dark::after,.sec.price::after{content:"";position:absolute;top:-80px;right:6%;width:220px;height:520px;pointer-events:none;
+background:linear-gradient(90deg,var(--teal) 0 10px,transparent 10px 34px,var(--pink) 34px 44px,transparent 44px);transform:skewX(-22deg);opacity:.9}
+.sec.dark>.wrap,.sec.price>.wrap{position:relative;z-index:1}
+.eyebrow{display:flex;align-items:center;flex-wrap:wrap;gap:14px;margin-bottom:16px;font-weight:900;font-size:.9rem;letter-spacing:.22em;color:var(--teal-d)}
+.eyebrow .no{font:700 1rem/1 var(--en);letter-spacing:.2em;color:var(--pink-d);display:inline-flex;align-items:center;gap:14px}
+.eyebrow .no::after{content:"";width:34px;height:2px;background:currentColor}
+.dark .eyebrow,.price .eyebrow,.follow .eyebrow,.partner .eyebrow{color:var(--teal)}
+.dark .eyebrow .no,.price .eyebrow .no,.follow .eyebrow .no,.partner .eyebrow .no{color:var(--pink)}
+.ttl-en{font:700 clamp(2.7rem,7.2vw,5.8rem)/1 var(--en);text-transform:uppercase;letter-spacing:.012em;color:var(--navy);margin-bottom:26px}
+.ttl-en span{color:transparent;-webkit-text-stroke:1.5px var(--navy)}
+.dark .ttl-en,.price .ttl-en,.follow .ttl-en,.partner .ttl-en{color:#fff}
+.dark .ttl-en span,.price .ttl-en span,.follow .ttl-en span,.partner .ttl-en span{-webkit-text-stroke-color:#fff}
+.sec h2{font-weight:900;font-size:clamp(1.4rem,2.9vw,2rem);line-height:1.55;letter-spacing:.03em}
+.sec h2::after{content:"";display:block;width:64px;height:4px;background:var(--pink);margin-top:22px}
+.lead{margin-top:26px;max-width:44em;font-size:1.05rem;color:var(--txt)}
+.dark .lead,.price .lead,.follow .lead,.partner .lead{color:var(--pale)}
+.note{margin-top:20px;font-size:.92rem;color:var(--mut)}
+.dark .note{color:#C3CCD8}
+.notice{margin-top:30px;padding:16px 20px;border-left:4px solid var(--teal);background:rgba(0,178,178,.09);font-size:.97rem}
+.sec p a:not([class]),.sec .a a:not([class]),.sec td a:not([class]),.sec .price-list a{color:var(--teal-d);font-weight:700;text-underline-offset:3px}
+.dark>.wrap>p a:not([class]),.sec.price .price-list a{color:var(--teal)}
+.sec.deep::after{height:300px}
+.tbd{display:inline-block;font-weight:900;font-size:.86em;color:var(--tbd);border:1.5px solid currentColor;padding:0 5px;line-height:1.55;letter-spacing:.02em;white-space:nowrap}
+
+/* ---------- buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:56px;padding:10px 30px;background:var(--navy);color:#fff;
+font-weight:900;font-size:.98rem;letter-spacing:.08em;text-decoration:none;line-height:1.4;transition:background .2s,color .2s,transform .2s}
+.btn:hover{background:var(--pink-d)}
+.btn .arr,.btn .sr{font-family:var(--en);font-size:1.2rem;transition:transform .2s}
+.btn:hover .arr{transform:translateX(5px)}
+.btn-sun{background:var(--pink);color:var(--navy)}
+.btn-sun:hover{background:#fff;color:var(--navy)}
+.btn-line{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #fff}
+.btn-line:hover{background:#fff;color:var(--navy)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips li{border:1px solid currentColor;padding:3px 14px;font-weight:700;font-size:.88rem;line-height:1.8;letter-spacing:.06em}
+
+/* ---------- FAQ ---------- */
+.faq{margin-top:40px}
+.faq details{background:#fff;color:var(--navy);border-left:4px solid var(--navy);margin-bottom:12px;box-shadow:0 2px 14px rgba(10,25,47,.06)}
+.dark .faq details{border-left-color:var(--teal)}
+.faq details[open]{border-left-color:var(--pink)}
+.faq summary{display:flex;align-items:flex-start;gap:16px;padding:20px 22px;min-height:44px;font-weight:900;font-size:1.04rem;line-height:1.6;cursor:pointer;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";margin-left:auto;font:500 1.7rem/1 var(--en);color:var(--pink-d);flex:none;padding-left:8px}
+.faq details[open] summary::after{content:"–"}
+.faq .q{font:700 1.5rem/1.15 var(--en);color:var(--teal-d);flex:none}
+.faq .a{padding:0 22px 24px 58px;color:var(--txt)}
+.faq .a ul{list-style:disc;padding-left:1.2em}
+.faq-note{margin-top:22px;font-size:.92rem;color:var(--mut)}
+.dark .faq-note{color:#C3CCD8}
+@media(max-width:560px){.faq .a{padding-left:22px}}
+
+/* ---------- SNS ---------- */
+.sns{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-top:44px}
+.sns a{display:flex;align-items:center;gap:20px;padding:28px 24px;min-height:44px;background:var(--navy);color:#fff;text-decoration:none;border-bottom:4px solid var(--teal);transition:background .2s,color .2s,transform .2s,border-color .2s}
+.sns a:hover{background:var(--ink);border-bottom-color:var(--pink);transform:translateY(-4px)}
+.sns svg{width:44px;height:44px;flex:none}
+.sns strong{display:block;font:700 1.55rem/1.2 var(--en);letter-spacing:.06em;text-transform:uppercase}
+.sns span{display:block;font-size:.9rem;line-height:1.6;color:var(--pale)}
+.sns .ext{display:inline;font-size:1rem;color:var(--pink)}
+.follow .sns a{background:rgba(5,11,22,.72);box-shadow:inset 0 0 0 1px rgba(255,255,255,.35)}
+.follow .sns a:hover{background:var(--ink)}
+
+/* ---------- contact ---------- */
+.contact-box{margin-top:40px;border-top:4px solid var(--navy);padding-top:30px}
+.contact-box p{color:var(--txt)}
+.mail{display:inline-flex;align-items:center;min-height:48px;margin-top:14px;font:700 clamp(1.2rem,4.6vw,2.5rem)/1.3 var(--en);letter-spacing:.02em;color:var(--navy);
+text-decoration:underline;text-decoration-color:var(--pink);text-decoration-thickness:3px;text-underline-offset:8px;padding:6px 0 12px;overflow-wrap:anywhere}
+.mail:hover{color:var(--pink-d)}
+
+/* ---------- photo band ---------- */
+.sec.partner,.sec.follow{background:linear-gradient(100deg,rgba(5,11,22,.97) 0%,rgba(10,25,47,.9) 50%,rgba(10,25,47,.5) 100%),var(--sea) center/cover no-repeat,var(--navy)}
+
+/* ---------- footer ---------- */
+.minsa{height:8px;background:linear-gradient(90deg,var(--teal) 0 50%,var(--pink) 50% 100%)}
+.ft{background:var(--ink);color:#BAC4D1;padding:clamp(64px,9vw,110px) 0 36px;overflow:hidden}
+.ft .big{font:700 clamp(3.1rem,11.5vw,9rem)/.9 var(--en);text-transform:uppercase;color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.42);margin-bottom:44px}
+.ft .big b{color:var(--teal);-webkit-text-stroke:0;font-weight:700}
+.fname{color:#fff;font-weight:900;font-size:1.05rem}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin-top:48px;padding-top:40px;border-top:1px solid rgba(255,255,255,.14)}
+.cols h3{font-size:.8rem;font-weight:900;letter-spacing:.24em;color:var(--teal);margin-bottom:10px}
+.cols a{display:inline-block;padding:9px 0;color:#fff;text-decoration:none;font-weight:700;font-size:.95rem;line-height:1.6;min-height:44px}
+.cols a:hover{color:var(--pink);text-decoration:underline}
+.copy{margin-top:48px;font:500 .8rem/1 var(--en);letter-spacing:.3em;text-transform:uppercase;color:#96A2B3}
+@media(max-width:760px){.cols{grid-template-columns:1fr;gap:26px}}
+
+@media(max-width:760px){
+.sec.dark::after,.sec.price::after,.lg-hero::after{right:-150px;width:160px;height:280px;opacity:.75}
+.btn{padding:10px 18px;letter-spacing:.04em;font-size:.95rem}
+.vno{font-size:6rem;top:-14px}
+}
+/* ---------- motion ---------- */
+.js .rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s cubic-bezier(.16,1,.3,1)}
+.js .rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+html{scroll-behavior:auto}
+*,*::before,*::after{animation:none!important;transition:none!important}
+.js .rv{opacity:1;transform:none}
+}
+
+body{background:var(--grey)}
+.pill{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;font-weight:900;font-size:.84rem;letter-spacing:.06em;color:var(--navy);text-decoration:none;white-space:nowrap;transition:transform .2s}
+.pill:hover{transform:translateY(-2px)}
+.pill.t{background:var(--pink)}.pill.p{background:var(--teal)}
+.hd .wrap{gap:10px}
+.lg-hero{background:var(--navy);color:#fff;padding:clamp(48px,8vw,90px) 0 clamp(100px,13vw,150px);position:relative;overflow:hidden}
+.lg-hero::after{content:"";position:absolute;top:-80px;right:7%;width:200px;height:520px;pointer-events:none;
+background:linear-gradient(90deg,var(--teal) 0 10px,transparent 10px 34px,var(--pink) 34px 44px,transparent 44px);transform:skewX(-22deg);opacity:.9}
+.lg-hero .wrap{max-width:948px;position:relative;z-index:1}
+@media(max-width:760px){.lg-hero::after{right:-150px;width:160px;height:280px;opacity:.75}}
+.lg-hero .eyebrow{color:var(--teal);margin-bottom:14px}
+.lg-hero .eyebrow .no{color:var(--pink)}
+.lg-hero .ttl-en{color:#fff;margin:0;font-size:clamp(2.6rem,9vw,6rem)}
+.lg-hero .ttl-en span{-webkit-text-stroke-color:#fff}
+main{position:relative;z-index:2;max-width:900px;margin:clamp(-90px,-8vw,-56px) auto 90px;background:#fff;padding:clamp(26px,5.4vw,64px);box-shadow:0 20px 60px rgba(10,25,47,.12);border-top:4px solid var(--pink);width:calc(100% - 32px)}
+main>p:first-child a{display:inline-flex;align-items:center;min-height:44px;font:700 .95rem/1 var(--en);letter-spacing:.2em;color:var(--teal-d);text-decoration:none}
+main>p:first-child a:hover{color:var(--pink-d)}
+main h1{font-weight:900;font-size:clamp(1.5rem,4vw,2.1rem);line-height:1.5;letter-spacing:.03em;margin:10px 0 34px}
+main h1::after{content:"";display:block;width:64px;height:4px;background:var(--pink);margin-top:18px}
+main h2{font-weight:900;font-size:1.18rem;line-height:1.6;margin:40px 0 12px;padding-left:14px;border-left:4px solid var(--teal)}
+main p{color:var(--txt);margin-bottom:12px}
+main ul{list-style:disc;padding-left:1.4em;color:var(--txt);margin-bottom:12px}
+main a{color:var(--teal-d);font-weight:700;text-underline-offset:3px;overflow-wrap:anywhere}
+main table{width:100%;border-collapse:collapse;border-top:2px solid var(--navy)}
+main th,main td{text-align:left;padding:17px 18px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.8}
+main th{width:12em;background:var(--grey);font-weight:900}
+main td{color:var(--txt)}
+@media(max-width:640px){main th,main td{display:block;width:auto}main th{border-bottom:0;padding:12px 14px}main td{padding:12px 14px 18px}}
+.ft-s{background:var(--ink);color:#96A2B3;text-align:center;padding:34px 20px;font:500 .8rem/1.6 var(--en);letter-spacing:.3em}
 </style>
 </head>
 <body>
-<main>
+<a class="skip" href="#main">本文へ移動</a>
+<header class="hd">
+  <div class="wrap">
+    <a class="brand" href="osl-portal.html" aria-label="OSL トップへ">
+      <span class="wm"><b>OSL</b><small>OKINAWA SPORTS LINK</small></span>
+    </a>
+    <a class="pill t" href="haisai-cup.html">テニス</a>
+    <a class="pill p" href="pickleball/">ピックルボール</a>
+  </div>
+</header>
+<div class="lg-hero" aria-hidden="true">
+  <div class="wrap">
+    <p class="eyebrow"><span class="no">OSL</span><span class="jp">プライバシーポリシー</span></p>
+    <p class="ttl-en">PRIVACY <span>POLICY</span></p>
+  </div>
+</div>
+<main id="main">
 <p><a href="osl-portal.html">← OSL PORTAL</a></p>
 <h1>プライバシーポリシー</h1>
 
@@ -30,12 +230,12 @@ footer{text-align:center;font-size:.8rem;color:#888;padding:30px}
 <li>大会・イベントの受付、組み合わせ作り、当日の運営</li>
 <li>参加者へのご連絡(開催のご案内、変更・中止のお知らせ)</li>
 <li>次の大会・イベントのご案内</li>
-<li>ケガや事故があったときの対応、保険の手続き</li>
+<li>ケガや事故があったときの対応</li>
 </ul>
 <h2>3. 写真・動画</h2>
 <p>大会中の写真・動画は、申込時に同意をいただいた範囲で、OSLの公式サイト・SNSなどに使います。掲載をやめてほしい場合は、下の連絡先までお知らせください。</p>
 <h2>4. ほかの人に渡すこと</h2>
-<p>法令にもとづく場合や、ケガ・事故への対応で必要な場合(保険会社など)をのぞき、ご本人の同意なく第三者に渡しません。</p>
+<p>法令にもとづく場合や、ケガ・事故への対応で必要な場合をのぞき、ご本人の同意なく第三者に渡しません。</p>
 <h2>5. 管理</h2>
 <p>個人情報は、必要な人だけが見られるように管理し、使い終わったものは適切に消去します。</p>
 <h2>6. 開示・訂正・削除のご依頼</h2>
@@ -44,6 +244,7 @@ footer{text-align:center;font-size:.8rem;color:#888;padding:30px}
 <p>運営者:OKINAWA SPORTS LINK(北見雄治郎)<br>メール:<a href="mailto:okinawa.sports.link@gmail.com">okinawa.sports.link@gmail.com</a></p>
 <p>制定日:2026年12月29日</p>
 </main>
-<footer>&copy; 2026 OKINAWA SPORTS LINK.</footer>
+<div class="minsa" aria-hidden="true"></div>
+<footer class="ft-s">&copy; 2026 OKINAWA SPORTS LINK.</footer>
 </body>
 </html>

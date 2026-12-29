@@ -11,191 +11,348 @@
 <meta property="og:image" content="https://2nd-brain007.github.io/okinawa-sports-link/osl_og.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="OSL(Okinawa Sports Link)が、はじめての人〜初中級の人向けのピックルボール大会を、沖縄で2027年4月から始めます。負けても試合が続く形(予定)、1人でも出やすい大会(予定)です。">
+<meta name="theme-color" content="#050B16">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@700;900&family=Noto+Sans+JP:wght@400;700;900&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
 <style>
-:root{
-  --navy:#12304a;
-  --ink:#24415a;
-  --sea:#08707c;
-  --sea-deep:#075a64;
-  --foam:#e4f6f4;
-  --aqua:#bdebe8;
-  --sun:#ffd447;
-  --coral:#ff8a6b;
-  --sand:#fffaf0;
-  --white:#fff;
-  --line:#d5e6e6;
-  --tbd-bg:#fff0c2;
-  --tbd-ink:#5e4100;
-  --radius:20px;
-  --font-head:"Zen Maru Gothic","Hiragino Maru Gothic ProN","Hiragino Sans","Yu Gothic",Meiryo,sans-serif;
-  --font-body:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,system-ui,sans-serif;
-}
+:root{--teal:#00B2B2;--teal-d:#007C7C;--pink:#FF2D55;--pink-d:#D9123C;--navy:#0A192F;--ink:#050B16;
+--grey:#F3F5F8;--line:#E1E6EC;--txt:#2A3648;--mut:#566275;--tbd:#C8102E;--pale:#DCE3EC;
+--en:'Oswald','Arial Narrow',Impact,sans-serif;
+--jp:'Noto Sans JP',-apple-system,BlinkMacSystemFont,'Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif;
+--ui:'Inter','Noto Sans JP',-apple-system,BlinkMacSystemFont,'Hiragino Kaku Gothic ProN',sans-serif}
 *,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
-body{margin:0;font-family:var(--font-body);color:var(--navy);background:var(--sand);line-height:1.8;font-size:16px;overflow-wrap:anywhere}
-img,svg{max-width:100%;height:auto;display:block}
-h1,h2,h3{font-family:var(--font-head);line-height:1.35;margin:0;word-break:auto-phrase}
-p{margin:0}
-a{color:var(--sea-deep)}
-a:focus-visible,summary:focus-visible{outline:3px solid var(--navy);outline-offset:3px;border-radius:6px}
-.skip{position:absolute;left:-9999px;top:0;background:var(--navy);color:#fff;padding:10px 16px;z-index:100}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;background:var(--ink)}
+body{margin:0;background:#fff;color:var(--navy);font-family:var(--jp);font-size:16px;line-height:1.9;
+-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;overflow-wrap:anywhere}
+h1,h2,h3,p,ul,ol,dl,dd,figure,table{margin:0}
+ul,ol{padding:0;list-style:none}
+img,svg{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--pink);color:var(--navy);padding:12px 18px;z-index:999;font-weight:900}
 .skip:focus{left:8px;top:8px}
-.wrap{width:100%;max-width:960px;margin:0 auto;padding:0 20px}
-section{padding:56px 0;scroll-margin-top:64px}
-.eyebrow{font-family:var(--font-head);font-weight:700;color:var(--sea-deep);font-size:.9rem;letter-spacing:.08em;margin-bottom:6px}
-h2{font-size:1.65rem;font-weight:900;margin-bottom:14px}
-.lead{color:var(--ink);margin-bottom:24px}
-.tbd{display:inline-block;background:var(--tbd-bg);color:var(--tbd-ink);border:1px solid #e2c15a;border-radius:6px;font-weight:700;font-size:.85em;padding:0 6px;line-height:1.6;white-space:nowrap}
-.plan{display:inline-block;background:var(--foam);color:var(--sea-deep);border:1px solid #9bd3d0;border-radius:6px;font-weight:700;font-size:.8rem;padding:0 6px;line-height:1.6;white-space:nowrap}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(20px,5vw,56px)}
+[id]{scroll-margin-top:84px}
 
+/* ---------- header ---------- */
+.hd{position:sticky;top:0;z-index:100;background:rgba(5,11,22,.96);color:#fff;border-bottom:1px solid rgba(255,255,255,.12)}
+.hd .wrap{display:flex;align-items:center;gap:26px;height:72px;max-width:1440px}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none;color:#fff;margin-right:auto;min-height:44px}
+.wm{display:flex;align-items:center;gap:14px}
+.wm b{font:700 1.8rem/1 var(--en);letter-spacing:.06em}
+.wm small{font:900 .7rem/1 var(--ui);letter-spacing:.32em;padding-left:14px;border-left:2px solid var(--pink)}
+.tagp{font:900 .74rem/1 var(--jp);background:var(--teal);color:var(--navy);padding:7px 10px;letter-spacing:.08em;white-space:nowrap}
+.nav{display:flex;gap:24px}
+.nav a{font-weight:700;font-size:.82rem;letter-spacing:.08em;color:#fff;text-decoration:none;padding:14px 0;position:relative;white-space:nowrap}
+.nav a::after{content:"";position:absolute;left:0;right:100%;bottom:8px;height:2px;background:var(--pink);transition:right .25s}
+.nav a:hover::after{right:0}
+.hd-cta{display:inline-flex;align-items:center;height:44px;padding:0 22px;background:var(--pink);color:var(--navy);font-weight:900;font-size:.85rem;letter-spacing:.08em;text-decoration:none;white-space:nowrap;transition:background .2s}
+.hd-cta:hover{background:#fff}
+.menu{display:none}
+.menu summary{list-style:none;width:48px;height:48px;display:grid;place-items:center;cursor:pointer;margin-right:-10px}
+.menu summary::-webkit-details-marker{display:none}
+.menu summary i{display:block;width:26px;height:2px;background:#fff;box-shadow:0 -8px 0 #fff,0 8px 0 #fff}
+.menu[open] summary i{background:var(--pink);box-shadow:none}
+.menu .panel{position:absolute;left:0;right:0;top:100%;background:var(--ink);padding:8px clamp(20px,5vw,56px) 28px;max-height:calc(100vh - 72px);overflow:auto;border-top:3px solid var(--pink)}
+.panel>a{display:flex;gap:18px;align-items:center;min-height:54px;color:#fff;font-weight:700;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.13)}
+.panel .en{font:700 .95rem/1 var(--en);color:var(--teal);letter-spacing:.12em;width:1.8em}
+.sw{display:flex;gap:10px;margin-top:20px}
+.sw a{flex:1;min-height:50px;display:grid;place-items:center;font-weight:900;text-decoration:none;color:var(--navy);background:#fff}
+.sw .t{background:var(--pink)}.sw .p{background:var(--teal)}
+@media(max-width:1180px){.nav,.hd-cta{display:none}.menu{display:block}}
+@media(max-width:560px){.hd .wrap{height:64px}.wm small{display:none}.menu .panel{max-height:calc(100vh - 64px)}}
 
-/* header */
-.site-header{position:sticky;top:0;z-index:20;background:rgba(255,250,240,.96);border-bottom:1px solid var(--line)}
-.site-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px}
-.brand{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--navy);font-family:var(--font-head);font-weight:900;font-size:.92rem;line-height:1.2;white-space:nowrap}
-.brand small{display:block;font-size:.68rem;font-weight:500;color:var(--ink)}
-.brand svg{flex:none}
-.nav{display:none;gap:18px;font-size:.9rem}
-.nav a{color:var(--navy);text-decoration:none;font-weight:600}
-.nav a:hover{text-decoration:underline}
-.head-cta{flex:none;background:var(--sea);color:#fff;text-decoration:none;font-weight:700;font-size:.78rem;white-space:nowrap;padding:8px 12px;border-radius:999px;min-height:40px;display:inline-flex;align-items:center}
-.head-cta:hover{background:var(--sea-deep)}
-@media(min-width:820px){.nav{display:flex}}
+/* ---------- ticker ---------- */
+.ticker{background:var(--teal);color:var(--navy);overflow:hidden;padding:15px 0}
+.ticker>div{display:flex;width:max-content;animation:tk 46s linear infinite}
+.ticker span{display:inline-flex;align-items:center;margin-right:56px;font:900 .86rem/1.4 var(--ui);letter-spacing:.1em;white-space:nowrap}
+.ticker span::before{content:"";width:9px;height:9px;background:var(--navy);margin-right:16px;transform:skewX(-18deg);flex:none}
+@keyframes tk{to{transform:translateX(-50%)}}
 
-/* hero */
-.hero{background:linear-gradient(180deg,#fff6d8 0%,#dff5f1 55%,var(--aqua) 100%);padding:40px 0 0;position:relative;overflow:hidden}
-.hero .wrap{display:grid;gap:20px}
-.badge{display:inline-flex;align-items:center;gap:8px;background:var(--navy);color:#fff;font-family:var(--font-head);font-weight:700;border-radius:999px;padding:6px 16px;font-size:.92rem;width:fit-content}
-.badge i{width:10px;height:10px;border-radius:50%;background:var(--sun);display:inline-block}
-h1{font-size:1.8rem;font-weight:900;letter-spacing:.01em;margin:14px 0 12px}
-h1 span{display:inline-block}
-h1 .mark{background:linear-gradient(transparent 62%,var(--sun) 62%)}
-.hero p.sub{font-size:1.02rem;color:var(--ink);margin-bottom:18px}
-.chips{list-style:none;padding:0;margin:0 0 22px;display:flex;flex-wrap:wrap;gap:8px}
-.chips li{background:#fff;border:2px solid var(--navy);border-radius:999px;padding:4px 14px;font-family:var(--font-head);font-weight:700;font-size:.92rem}
-.btns{display:flex;flex-wrap:wrap;gap:10px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:12px 22px;border-radius:999px;font-family:var(--font-head);font-weight:700;text-decoration:none;font-size:1rem;border:2px solid var(--navy);text-align:center}
-.btn-main{background:var(--sun);color:var(--navy);box-shadow:0 4px 0 var(--navy)}
-.btn-main:hover{transform:translateY(2px);box-shadow:0 2px 0 var(--navy)}
-.btn-sub{background:#fff;color:var(--navy)}
-.btn-sub:hover{background:var(--foam)}
-.hero-art{margin:8px -20px 0}
-.hero-art svg{width:100%}
-@media(min-width:820px){
-  .hero{padding-top:64px}
-  .hero .wrap{grid-template-columns:1.1fr .9fr;align-items:center}
-  h1{font-size:2.9rem}
-  .hero-art{margin:0}
-  h2{font-size:2rem}
-  section{padding:80px 0}
-}
-@media(max-width:480px){.btns .btn{width:100%}}
+/* ---------- section ---------- */
+.sec{padding:clamp(76px,10vw,136px) 0;background:#fff;position:relative;overflow:hidden}
+.sec.sand,.sec.rules{background:var(--grey)}
+.sec.dark,.sec.price,.sec.follow,.sec.partner{background:var(--navy);color:#fff}
+.sec.deep{background:var(--ink)}
+.sec.dark::after,.sec.price::after{content:"";position:absolute;top:-80px;right:6%;width:220px;height:520px;pointer-events:none;
+background:linear-gradient(90deg,var(--teal) 0 10px,transparent 10px 34px,var(--pink) 34px 44px,transparent 44px);transform:skewX(-22deg);opacity:.9}
+.sec.dark>.wrap,.sec.price>.wrap{position:relative;z-index:1}
+.eyebrow{display:flex;align-items:center;flex-wrap:wrap;gap:14px;margin-bottom:16px;font-weight:900;font-size:.9rem;letter-spacing:.22em;color:var(--teal-d)}
+.eyebrow .no{font:700 1rem/1 var(--en);letter-spacing:.2em;color:var(--pink-d);display:inline-flex;align-items:center;gap:14px}
+.eyebrow .no::after{content:"";width:34px;height:2px;background:currentColor}
+.dark .eyebrow,.price .eyebrow,.follow .eyebrow,.partner .eyebrow{color:var(--teal)}
+.dark .eyebrow .no,.price .eyebrow .no,.follow .eyebrow .no,.partner .eyebrow .no{color:var(--pink)}
+.ttl-en{font:700 clamp(2.7rem,7.2vw,5.8rem)/1 var(--en);text-transform:uppercase;letter-spacing:.012em;color:var(--navy);margin-bottom:26px}
+.ttl-en span{color:transparent;-webkit-text-stroke:1.5px var(--navy)}
+.dark .ttl-en,.price .ttl-en,.follow .ttl-en,.partner .ttl-en{color:#fff}
+.dark .ttl-en span,.price .ttl-en span,.follow .ttl-en span,.partner .ttl-en span{-webkit-text-stroke-color:#fff}
+.sec h2{font-weight:900;font-size:clamp(1.4rem,2.9vw,2rem);line-height:1.55;letter-spacing:.03em}
+.sec h2::after{content:"";display:block;width:64px;height:4px;background:var(--pink);margin-top:22px}
+.lead{margin-top:26px;max-width:44em;font-size:1.05rem;color:var(--txt)}
+.dark .lead,.price .lead,.follow .lead,.partner .lead{color:var(--pale)}
+.note{margin-top:20px;font-size:.92rem;color:var(--mut)}
+.dark .note{color:#C3CCD8}
+.notice{margin-top:30px;padding:16px 20px;border-left:4px solid var(--teal);background:rgba(0,178,178,.09);font-size:.97rem}
+.sec p a:not([class]),.sec .a a:not([class]),.sec td a:not([class]),.sec .price-list a{color:var(--teal-d);font-weight:700;text-underline-offset:3px}
+.dark>.wrap>p a:not([class]),.sec.price .price-list a{color:var(--teal)}
+.sec.deep::after{height:300px}
+.tbd{display:inline-block;font-weight:900;font-size:.86em;color:var(--tbd);border:1.5px solid currentColor;padding:0 5px;line-height:1.55;letter-spacing:.02em;white-space:nowrap}
 
-/* about */
-.about-grid{display:grid;gap:20px}
-.facts{list-style:none;margin:0;padding:0;display:grid;gap:12px}
-.facts li{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start}
-.facts .num{width:44px;height:44px;border-radius:50%;background:var(--sea);color:#fff;font-family:var(--font-head);font-weight:900;display:grid;place-items:center;font-size:1.1rem}
-.facts h3{font-size:1.05rem;margin-bottom:2px}
-.facts p{color:var(--ink);font-size:.95rem}
-.court{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px}
-.court figcaption{font-size:.88rem;color:var(--ink);margin-top:10px}
-figure{margin:0}
-@media(min-width:820px){.about-grid{grid-template-columns:1.15fr .85fr;align-items:start}}
+/* ---------- buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:56px;padding:10px 30px;background:var(--navy);color:#fff;
+font-weight:900;font-size:.98rem;letter-spacing:.08em;text-decoration:none;line-height:1.4;transition:background .2s,color .2s,transform .2s}
+.btn:hover{background:var(--pink-d)}
+.btn .arr,.btn .sr{font-family:var(--en);font-size:1.2rem;transition:transform .2s}
+.btn:hover .arr{transform:translateX(5px)}
+.btn-sun{background:var(--pink);color:var(--navy)}
+.btn-sun:hover{background:#fff;color:var(--navy)}
+.btn-line{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #fff}
+.btn-line:hover{background:#fff;color:var(--navy)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips li{border:1px solid currentColor;padding:3px 14px;font-weight:700;font-size:.88rem;line-height:1.8;letter-spacing:.06em}
 
-/* features */
-.band{background:var(--foam)}
-.cards{display:grid;gap:14px}
-.card{background:#fff;border-radius:var(--radius);padding:22px 20px;border:2px solid var(--navy);box-shadow:0 5px 0 var(--navy)}
-.card .ico{width:56px;height:56px;margin-bottom:10px}
-.card h3{font-size:1.2rem;margin-bottom:6px}
-.card p{color:var(--ink);font-size:.95rem}
-.card .plan{margin-top:10px}
-@media(min-width:820px){.cards{grid-template-columns:repeat(2,1fr)}}
-.note{font-size:.88rem;color:var(--ink);margin-top:20px}
-
-/* table */
-.spec{width:100%;border-collapse:collapse;background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);margin-top:28px}
-.spec caption{text-align:left;font-family:var(--font-head);font-weight:700;font-size:1.1rem;padding-bottom:10px}
-.spec th,.spec td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;font-size:.95rem}
-.spec tr:last-child th,.spec tr:last-child td{border-bottom:0}
-.spec th{width:6.5em;background:#f3fbfa;font-weight:700;white-space:nowrap}
-
-/* faq */
-.faq{display:grid;gap:10px}
-.faq details{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
-.faq summary{cursor:pointer;list-style:none;padding:16px 48px 16px 18px;font-family:var(--font-head);font-weight:700;font-size:1.02rem;position:relative;min-height:56px;display:flex;align-items:center}
+/* ---------- FAQ ---------- */
+.faq{margin-top:40px}
+.faq details{background:#fff;color:var(--navy);border-left:4px solid var(--navy);margin-bottom:12px;box-shadow:0 2px 14px rgba(10,25,47,.06)}
+.dark .faq details{border-left-color:var(--teal)}
+.faq details[open]{border-left-color:var(--pink)}
+.faq summary{display:flex;align-items:flex-start;gap:16px;padding:20px 22px;min-height:44px;font-weight:900;font-size:1.04rem;line-height:1.6;cursor:pointer;list-style:none}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";position:absolute;right:18px;top:50%;transform:translateY(-50%);font-size:1.5rem;color:var(--sea-deep);font-weight:700;line-height:1}
-.faq details[open] summary::after{content:"−"}
-.faq details[open] summary{background:#f3fbfa}
-.faq .a{padding:4px 18px 18px;color:var(--ink);font-size:.96rem}
-.faq .q{color:var(--sea-deep);margin-right:8px;flex:none}
+.faq summary::after{content:"+";margin-left:auto;font:500 1.7rem/1 var(--en);color:var(--pink-d);flex:none;padding-left:8px}
+.faq details[open] summary::after{content:"–"}
+.faq .q{font:700 1.5rem/1.15 var(--en);color:var(--teal-d);flex:none}
+.faq .a{padding:0 22px 24px 58px;color:var(--txt)}
+.faq .a ul{list-style:disc;padding-left:1.2em}
+.faq-note{margin-top:22px;font-size:.92rem;color:var(--mut)}
+.dark .faq-note{color:#C3CCD8}
+@media(max-width:560px){.faq .a{padding-left:22px}}
 
-/* price */
-.price{background:var(--sea);color:#fff}
-.price .eyebrow{color:#fff}
-.price h2{color:#fff}
-.price-box{background:#fff;color:var(--navy);border-radius:var(--radius);padding:26px 20px;text-align:center;max-width:520px}
-.price-box .yen{font-family:var(--font-head);font-weight:900;font-size:3rem;line-height:1.1}
-.price-box .yen small{font-size:1.1rem;font-weight:700}
-.price-box .pair{font-family:var(--font-head);font-weight:700;margin-top:4px}
-.price-list{list-style:none;margin:18px 0 0;padding:14px 0 0;border-top:1px dashed var(--line);text-align:left;font-size:.93rem;display:grid;gap:6px;color:var(--ink)}
+/* ---------- SNS ---------- */
+.sns{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-top:44px}
+.sns a{display:flex;align-items:center;gap:20px;padding:28px 24px;min-height:44px;background:var(--navy);color:#fff;text-decoration:none;border-bottom:4px solid var(--teal);transition:background .2s,color .2s,transform .2s,border-color .2s}
+.sns a:hover{background:var(--ink);border-bottom-color:var(--pink);transform:translateY(-4px)}
+.sns svg{width:44px;height:44px;flex:none}
+.sns strong{display:block;font:700 1.55rem/1.2 var(--en);letter-spacing:.06em;text-transform:uppercase}
+.sns span{display:block;font-size:.9rem;line-height:1.6;color:var(--pale)}
+.sns .ext{display:inline;font-size:1rem;color:var(--pink)}
+.follow .sns a{background:rgba(5,11,22,.72);box-shadow:inset 0 0 0 1px rgba(255,255,255,.35)}
+.follow .sns a:hover{background:var(--ink)}
 
-/* steps */
-.steps{list-style:none;margin:0;padding:0;display:grid;gap:0;counter-reset:s}
-.steps li{position:relative;padding:0 0 26px 56px;counter-increment:s}
-.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:40px;height:40px;border-radius:50%;background:var(--sun);border:2px solid var(--navy);font-family:var(--font-head);font-weight:900;display:grid;place-items:center}
-.steps li::after{content:"";position:absolute;left:19px;top:42px;bottom:2px;width:2px;background:var(--navy);opacity:.25}
-.steps li:last-child{padding-bottom:0}
-.steps li:last-child::after{display:none}
-.steps h3{font-size:1.08rem;padding-top:5px;margin-bottom:2px}
-.steps p{color:var(--ink);font-size:.95rem}
-.steps .now{display:inline-block;background:var(--navy);color:#fff;border-radius:6px;font-size:.75rem;padding:0 8px;margin-left:6px;vertical-align:middle;font-family:var(--font-body)}
+/* ---------- contact ---------- */
+.contact-box{margin-top:40px;border-top:4px solid var(--navy);padding-top:30px}
+.contact-box p{color:var(--txt)}
+.mail{display:inline-flex;align-items:center;min-height:48px;margin-top:14px;font:700 clamp(1.2rem,4.6vw,2.5rem)/1.3 var(--en);letter-spacing:.02em;color:var(--navy);
+text-decoration:underline;text-decoration-color:var(--pink);text-decoration-thickness:3px;text-underline-offset:8px;padding:6px 0 12px;overflow-wrap:anywhere}
+.mail:hover{color:var(--pink-d)}
 
-/* follow */
-.follow{background:linear-gradient(180deg,#fff6d8,#ffe9a6)}
-.sns{display:grid;gap:12px;max-width:560px}
-.sns a{display:flex;align-items:center;gap:14px;background:#fff;border:2px solid var(--navy);border-radius:18px;padding:14px 18px;text-decoration:none;color:var(--navy);box-shadow:0 4px 0 var(--navy);min-height:68px}
-.sns a:hover{transform:translateY(2px);box-shadow:0 2px 0 var(--navy)}
-.sns svg{flex:none}
-.sns strong{display:block;font-family:var(--font-head);font-size:1.05rem;line-height:1.3}
-.sns span{display:block;font-size:.85rem;color:var(--ink);line-height:1.5}
+/* ---------- photo band ---------- */
+.sec.partner,.sec.follow{background:linear-gradient(100deg,rgba(5,11,22,.97) 0%,rgba(10,25,47,.9) 50%,rgba(10,25,47,.5) 100%),var(--sea) center/cover no-repeat,var(--navy)}
 
-/* contact */
-.contact-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px 20px;max-width:620px}
-.mail{display:inline-block;font-weight:700;font-size:1.02rem;margin-top:8px;word-break:break-all}
+/* ---------- footer ---------- */
+.minsa{height:8px;background:linear-gradient(90deg,var(--teal) 0 50%,var(--pink) 50% 100%)}
+.ft{background:var(--ink);color:#BAC4D1;padding:clamp(64px,9vw,110px) 0 36px;overflow:hidden}
+.ft .big{font:700 clamp(3.1rem,11.5vw,9rem)/.9 var(--en);text-transform:uppercase;color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.42);margin-bottom:44px}
+.ft .big b{color:var(--teal);-webkit-text-stroke:0;font-weight:700}
+.fname{color:#fff;font-weight:900;font-size:1.05rem}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin-top:48px;padding-top:40px;border-top:1px solid rgba(255,255,255,.14)}
+.cols h3{font-size:.8rem;font-weight:900;letter-spacing:.24em;color:var(--teal);margin-bottom:10px}
+.cols a{display:inline-block;padding:9px 0;color:#fff;text-decoration:none;font-weight:700;font-size:.95rem;line-height:1.6;min-height:44px}
+.cols a:hover{color:var(--pink);text-decoration:underline}
+.copy{margin-top:48px;font:500 .8rem/1 var(--en);letter-spacing:.3em;text-transform:uppercase;color:#96A2B3}
+@media(max-width:760px){.cols{grid-template-columns:1fr;gap:26px}}
 
-/* footer */
-footer{background:var(--navy);color:#fff;padding:36px 0 44px;font-size:.88rem}
-footer a{color:#fff}
-footer .fname{font-family:var(--font-head);font-weight:900;font-size:1.1rem}
-footer ul{list-style:none;padding:0;margin:16px 0;display:grid;gap:6px}
-footer .soon{font-size:.78rem;border:1px solid rgba(255,255,255,.6);border-radius:4px;padding:0 6px;margin-left:6px}
-footer .copy{opacity:.85;margin-top:14px}
+@media(max-width:760px){
+.sec.dark::after,.sec.price::after,.lg-hero::after{right:-150px;width:160px;height:280px;opacity:.75}
+.btn{padding:10px 18px;letter-spacing:.04em;font-size:.95rem}
+.vno{font-size:6rem;top:-14px}
+}
+/* ---------- motion ---------- */
+.js .rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s cubic-bezier(.16,1,.3,1)}
+.js .rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+html{scroll-behavior:auto}
+*,*::before,*::after{animation:none!important;transition:none!important}
+.js .rv{opacity:1;transform:none}
+}
+
+:root{--sea:url(../osl_sea.jpg)}
+@media(max-width:1380px){.t-pb .wm small{display:none}.nav{gap:20px}}
+/* hero: 全幅の写真 × 暗い重ね × 白抜きの大見出し */
+.hero{position:relative;display:flex;align-items:center;min-height:min(90vh,860px);background:var(--ink);color:#fff;overflow:hidden}
+.hero-bgimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% center;animation:kb 22s ease-out both}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(100deg,rgba(5,11,22,.97) 0%,rgba(10,25,47,.9) 44%,rgba(10,25,47,.3) 100%)}
+.hero::after{content:"";position:absolute;z-index:1;top:-60px;right:9%;width:200px;height:140%;pointer-events:none;
+background:linear-gradient(90deg,var(--teal) 0 10px,transparent 10px 34px,var(--pink) 34px 44px,transparent 44px);transform:skewX(-22deg);opacity:.9}
+.hero-in{position:relative;z-index:2;width:100%;padding-top:64px;padding-bottom:72px}
+.kicker{display:inline-flex;align-items:center;gap:10px;background:var(--pink);color:var(--navy);font-weight:900;font-size:.9rem;letter-spacing:.08em;padding:5px 14px;margin-bottom:26px;animation:up .9s cubic-bezier(.16,1,.3,1) both}
+.kicker i{width:8px;height:8px;border-radius:50%;background:var(--navy);animation:blink 1.6s ease-in-out infinite}
+.hero-en{font:700 clamp(3.3rem,13.2vw,10.8rem)/.9 var(--en);text-transform:uppercase;color:#fff;margin-bottom:30px;white-space:nowrap;animation:up .9s .08s cubic-bezier(.16,1,.3,1) both}
+.hero-en span{color:transparent;-webkit-text-stroke:1.5px #fff}
+.hero-en b{font-weight:700;color:var(--teal)}
+.hero-en small{display:flex;align-items:center;gap:16px;margin-top:20px;font:500 clamp(.9rem,2vw,1.35rem)/1 var(--en);letter-spacing:.46em;color:#fff;white-space:normal}
+.hero-en small::before{content:"";width:48px;height:2px;background:var(--pink);flex:none}
+.hero h1{font-weight:900;font-size:clamp(1.4rem,2.7vw,2.1rem);line-height:1.6;letter-spacing:.05em;animation:up .9s .16s cubic-bezier(.16,1,.3,1) both}
+.hero h1>span{display:inline-block}
+.hero h1 .mark{background:linear-gradient(transparent 64%,rgba(0,178,178,.7) 64%)}
+.hero .sub{margin-top:16px;max-width:33em;color:var(--pale);font-size:1.04rem;animation:up .9s .22s cubic-bezier(.16,1,.3,1) both}
+.hero .chips{margin-top:22px}
+.btns{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+@keyframes up{from{opacity:0;transform:translateY(28px)}}
+@keyframes kb{from{transform:scale(1.12)}}
+@keyframes blink{50%{opacity:.25}}
+@media(max-width:760px){
+.hero{min-height:0}
+.hero::before{background:linear-gradient(180deg,rgba(5,11,22,.94),rgba(10,25,47,.86) 60%,rgba(10,25,47,.72))}
+.hero::after{right:-90px;opacity:.5}
+.hero-in{padding-top:48px;padding-bottom:56px}
+.btns .btn{width:100%}
+}
+
+/* いま決まっていること */
+.keys{background:var(--ink);color:#fff;--tbd:#FF5C7C}
+.keys dl{display:grid;grid-template-columns:repeat(4,1fr)}
+.keys dl>div{padding:30px 26px 32px;border-left:1px solid rgba(255,255,255,.14)}
+.keys dl>div:last-child{border-right:1px solid rgba(255,255,255,.14)}
+.keys dt{font:700 1.05rem/1 var(--en);letter-spacing:.3em;color:var(--teal);display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.keys dt small{font:700 .78rem/1 var(--jp);letter-spacing:.1em;color:#C3CCD8}
+.keys dd{font-weight:900;font-size:1.18rem;line-height:1.55}
+.keys dd small{display:block;font-size:.86rem;font-weight:700;color:#C3CCD8}
+@media(max-width:860px){.keys dl{grid-template-columns:1fr 1fr}.keys dl>div{padding:22px 16px;border-bottom:1px solid rgba(255,255,255,.14)}.keys .wrap{padding:0}}
+
+/* 目次 */
+.toc{background:var(--navy);color:#fff;padding:30px 0 36px}
+.toc p{font-weight:900;font-size:.9rem;letter-spacing:.24em;color:var(--teal);margin-bottom:14px}
+.toc ul{display:flex;flex-wrap:wrap;gap:10px;counter-reset:t}
+.toc a{counter-increment:t;display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:6px 16px;border:1px solid rgba(255,255,255,.45);color:#fff;font-weight:700;font-size:.93rem;text-decoration:none;transition:background .2s,color .2s}
+.toc a::before{content:counter(t,decimal-leading-zero);font:700 .95rem/1 var(--en);color:var(--pink);letter-spacing:.06em}
+.toc a:hover{background:#fff;color:var(--navy)}
+.toc a:hover::before{color:var(--pink-d)}
+
+/* 番号つきの説明 */
+.facts li{display:flex;gap:22px;padding:24px 0;border-bottom:1px solid var(--line)}
+.facts li:first-child{border-top:2px solid var(--navy)}
+.rules .facts li{border-bottom-color:#D5DCE4}
+.facts .num{font:700 3.3rem/1 var(--en);color:transparent;-webkit-text-stroke:1.5px var(--teal-d);width:54px;flex:none}
+.facts h3{font-size:1.18rem;font-weight:900;line-height:1.6;margin-bottom:6px}
+.facts h3 small{display:inline-block;font-size:.76rem;font-weight:900;letter-spacing:.06em;background:var(--navy);color:#fff;padding:2px 9px;margin-left:6px;vertical-align:middle;line-height:1.6}
+.facts p{color:var(--txt)}
+.about-grid,.rules-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:56px;margin-top:48px;align-items:start}
+.court{background:#fff;border-top:4px solid var(--navy);padding:24px;box-shadow:0 10px 40px rgba(10,25,47,.08)}
+.court svg{width:100%;height:auto}
+.court figcaption{margin-top:12px;font-size:.92rem;color:var(--mut)}
+.rules-grid .court{position:sticky;top:100px}
+.legend{margin-top:14px;display:grid;gap:8px}
+.legend li{display:flex;gap:10px;font-size:.93rem;line-height:1.7;color:var(--txt)}
+.legend i{width:16px;height:16px;flex:none;margin-top:5px;border:1.5px solid var(--navy)}
+.lose{margin-top:52px;background:var(--navy);color:#fff;padding:34px clamp(22px,4vw,44px) 38px}
+.lose h3{display:flex;align-items:center;gap:16px;font-size:1.2rem;font-weight:900;margin-bottom:20px}
+.lose h3::before{content:"";width:30px;height:3px;background:var(--pink);flex:none}
+.lose ul{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.lose li{border-left:3px solid var(--teal);padding:4px 0 4px 16px;font-weight:700}
+@media(max-width:900px){.about-grid,.rules-grid{grid-template-columns:1fr;gap:34px}.rules-grid .court{position:static}.lose ul{grid-template-columns:1fr}.court{padding:16px}}
+@media(max-width:480px){.facts li{gap:14px}.facts .num{font-size:2.7rem;width:38px}}
+
+/* こんな大会 */
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:48px;counter-reset:c}
+.card{counter-increment:c;position:relative;overflow:hidden;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.2);border-top:4px solid var(--teal);padding:36px 32px 36px;transition:transform .35s,border-color .35s}
+.card:nth-child(even){border-top-color:var(--pink)}
+.card::before{content:counter(c,decimal-leading-zero);position:absolute;right:16px;top:-8px;font:700 4.6rem/1 var(--en);color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.2);pointer-events:none}
+.card:hover{transform:translateY(-6px)}
+.card h3{position:relative;font-size:1.35rem;font-weight:900;line-height:1.5;margin-bottom:10px;padding-right:2.4em}
+.card p{position:relative;color:var(--pale)}
+.plan{display:inline-block;margin-top:18px;border:1.5px solid var(--teal);color:var(--teal);font-weight:900;font-size:.86rem;padding:2px 12px;letter-spacing:.06em}
+.spec{width:100%;border-collapse:collapse;margin-top:60px;background:#fff;color:var(--navy)}
+.spec caption{caption-side:top;text-align:left;font-weight:900;font-size:1.12rem;color:#fff;padding:0 0 16px;background:var(--navy)}
+.spec th,.spec td{text-align:left;padding:17px 22px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.7}
+.spec th{width:10em;background:var(--grey);font-weight:900;border-left:4px solid var(--teal)}
+.spec td{font-weight:700}
+@media(max-width:700px){.cards{grid-template-columns:1fr}.spec th{width:6.4em;padding:14px 12px}.spec td{padding:14px 12px}}
+
+/* 持ち物 */
+.items{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:46px;counter-reset:i}
+.items li{counter-increment:i;background:var(--navy);color:#fff;border-top:4px solid var(--teal);padding:26px 24px 28px;transition:transform .3s,border-color .3s}
+.items li::before{content:counter(i,decimal-leading-zero);display:block;font:700 2.6rem/1 var(--en);color:transparent;-webkit-text-stroke:1.5px var(--teal);margin-bottom:18px}
+.items li:hover{transform:translateY(-5px);border-top-color:var(--pink)}
+.items h3{font-size:1.1rem;font-weight:900;line-height:1.5;margin-bottom:6px}
+.items p{font-size:.97rem;color:var(--pale);line-height:1.8}
+.items-sub{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+.items-sub>div{background:var(--grey);border-left:4px solid var(--teal);padding:18px 22px}
+.items-sub b{display:block;font-weight:900;font-size:1.05rem}
+@media(max-width:900px){.items{grid-template-columns:1fr 1fr}.items-sub{grid-template-columns:1fr}}
+@media(max-width:400px){.items li{padding:22px 16px}}
+
+/* 参加費 */
+.sec.price{background:var(--ink)}
+.price-box{margin-top:30px;max-width:780px}
+.yen{font:700 clamp(5.4rem,19vw,11.5rem)/1 var(--en);letter-spacing:.01em;color:#fff;display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 16px}
+.yen small{font:900 clamp(1.05rem,2.4vw,1.5rem)/1.4 var(--jp);color:var(--teal)}
+.pair{display:inline-block;background:var(--pink);color:var(--navy);font-weight:900;font-size:1.08rem;padding:5px 18px;margin-top:12px}
+.price-list{margin-top:34px}
+.price-list li{padding:15px 0 15px 26px;border-top:1px solid rgba(255,255,255,.2);color:#EDF1F6;position:relative}
+.price-list li:last-child{border-bottom:1px solid rgba(255,255,255,.2)}
+.price-list li::before{content:"";position:absolute;left:2px;top:1.75em;width:10px;height:2px;background:var(--pink)}
+
+/* ステップ */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:46px;counter-reset:s}
+.steps li{counter-increment:s;background:var(--grey);border-top:4px solid var(--navy);padding:28px 24px 30px;position:relative}
+.steps li::before{content:"STEP " counter(s,decimal-leading-zero);display:block;font:700 1rem/1 var(--en);letter-spacing:.22em;color:var(--pink-d);margin-bottom:16px}
+.steps h3{font-size:1.12rem;font-weight:900;line-height:1.55;margin-bottom:8px}
+.steps p{color:var(--txt);font-size:.98rem;line-height:1.85}
+.now{display:inline-block;background:var(--pink);color:var(--navy);font-size:.76rem;font-weight:900;padding:1px 9px;margin-left:6px;vertical-align:middle;letter-spacing:.06em}
+#flow .steps li:first-child{background:var(--navy);color:#fff;border-top-color:var(--pink)}
+#flow .steps li:first-child p{color:var(--pale)}
+#flow .steps li:first-child::before{color:var(--teal)}
+
+/* 返金 */
+.refund{width:100%;border-collapse:collapse;margin-top:44px;background:#fff;box-shadow:0 10px 40px rgba(10,25,47,.07)}
+.refund thead th{background:var(--navy);color:#fff;text-align:left;padding:14px 22px;font-weight:900;letter-spacing:.16em;font-size:.9rem}
+.refund tbody th,.refund td{text-align:left;padding:20px 22px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.7}
+.refund tbody th{width:42%;font-weight:900}
+.refund .yes,.refund .no{display:inline-block;font-weight:900;color:#fff;padding:2px 14px;letter-spacing:.06em}
+.refund .yes{background:var(--teal-d)}.refund .no{background:var(--navy)}
+.refund small{display:block;margin-top:8px;font-size:.92rem;color:var(--mut)}
+@media(max-width:560px){.refund thead th,.refund tbody th,.refund td{padding:14px 12px}}
 </style>
 </head>
-<body>
+<body class="t-pb">
 <a class="skip" href="#main">本文へ移動</a>
-
-<header class="site-header">
+<header class="hd">
   <div class="wrap">
     <a class="brand" href="#top" aria-label="OSL ピックルボール トップへ">
-      <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="16" fill="#ffd447" stroke="#12304a" stroke-width="2"/><g fill="#12304a"><circle cx="17" cy="9" r="2"/><circle cx="10" cy="14" r="2"/><circle cx="24" cy="14" r="2"/><circle cx="17" cy="17.5" r="2"/><circle cx="11.5" cy="22.5" r="2"/><circle cx="22.5" cy="22.5" r="2"/></g></svg>
-      <span>OSL ピックルボール<small>Okinawa Sports Link</small></span>
+      <span class="wm"><b>OSL</b><small>OKINAWA SPORTS LINK</small></span>
+      <span class="tagp">ピックルボール</span>
     </a>
     <nav class="nav" aria-label="ページ内メニュー">
-      <a href="#about">ピックルボールって?</a>
+      <a href="#rules">ルール</a>
       <a href="#taikai">こんな大会</a>
-      <a href="#faq">不安と答え</a>
+      <a href="#items">持ち物</a>
       <a href="#fee">参加費</a>
+      <a href="#entry">申し込み</a>
+      <a href="#cancel">キャンセル</a>
       <a href="#contact">問い合わせ</a>
     </nav>
-    <a class="head-cta" href="#follow">お知らせを受け取る</a>
+    <a class="hd-cta" href="#follow">お知らせを受け取る</a>
+    <details class="menu">
+      <summary aria-label="メニュー"><i></i></summary>
+      <nav class="panel" aria-label="ページ内メニュー(スマホ)">
+        <a href="#about"><span class="en">01</span>ピックルボールって?</a>
+        <a href="#rules"><span class="en">02</span>ルール早わかり</a>
+        <a href="#taikai"><span class="en">03</span>こんな大会</a>
+        <a href="#faq"><span class="en">04</span>不安と答え</a>
+        <a href="#items"><span class="en">05</span>持ち物と服装</a>
+        <a href="#fee"><span class="en">06</span>参加費</a>
+        <a href="#entry"><span class="en">07</span>申し込みの流れ</a>
+        <a href="#cancel"><span class="en">08</span>キャンセルと返金</a>
+        <a href="#flow"><span class="en">09</span>スタートまでの流れ</a>
+        <a href="#follow"><span class="en">10</span>お知らせを受け取る</a>
+        <a href="#contact"><span class="en">11</span>問い合わせ</a>
+        <div class="sw">
+          <a class="o" href="../osl-portal.html">OSL トップ</a>
+          <a class="t" href="../haisai-cup.html">テニス</a>
+        </div>
+      </nav>
+    </details>
   </div>
 </header>
 
@@ -203,67 +360,79 @@ footer .copy{opacity:.85;margin-top:14px}
 
 <!-- ===== ヒーロー ===== -->
 <div class="hero" id="top">
-  <div class="wrap">
-    <div>
-      <p class="badge"><i aria-hidden="true"></i>2027年4月スタート(準備中)</p>
-      <h1><span><span class="mark">はじめての人も</span></span><span>出やすい大会を、</span><span>沖縄で。</span></h1>
-      <p class="sub">OSL(Okinawa Sports Link)が、はじめての人〜初中級の人がメインの、気軽に出られる大会を始めます。</p>
-      <ul class="chips" aria-label="大会の特徴">
-        <li>負けても終わらない(予定)</li>
-        <li>1人でも出やすい(予定)</li>
-      </ul>
-      <div class="btns">
-        <a class="btn btn-main" href="https://www.instagram.com/okinawa_sports_link/" target="_blank" rel="noopener">Instagramでお知らせを受け取る<span class="sr" aria-hidden="true">↗</span></a>
-        <a class="btn btn-sub" href="#taikai">どんな大会?</a>
-      </div>
-    </div>
-    <div class="hero-art">
-      <svg viewBox="0 0 400 300" role="img" aria-label="沖縄の海と太陽を背景にした、ピックルボールのパドルと穴のあいた黄色いボールのイラスト">
-        <circle cx="318" cy="70" r="38" fill="#ffd447"/>
-        <g stroke="#ffd447" stroke-width="5" stroke-linecap="round"><path d="M318 14v-10M318 136v-10M262 70h-10M384 70h-10M278 30l-7-7M365 117l-7-7M358 30l7-7M271 117l7-7" opacity=".7"/></g>
-        <path d="M0 200c40-18 70 18 110 0s70 18 110 0 70 18 110 0 50 8 70 0v100H0z" fill="#5fcfd0"/>
-        <path d="M0 228c40-18 70 18 110 0s70 18 110 0 70 18 110 0 50 8 70 0v72H0z" fill="#22a3ac"/>
-        <path d="M0 258c40-18 70 18 110 0s70 18 110 0 70 18 110 0 50 8 70 0v42H0z" fill="#08707c"/>
-        <g transform="rotate(-18 170 150)">
-          <rect x="158" y="196" width="26" height="72" rx="10" fill="#12304a"/>
-          <rect x="158" y="204" width="26" height="8" fill="#ffd447"/>
-          <rect x="158" y="222" width="26" height="8" fill="#ffd447"/>
-          <rect x="108" y="44" width="126" height="164" rx="44" fill="#ff8a6b" stroke="#12304a" stroke-width="6"/>
-          <rect x="126" y="62" width="90" height="128" rx="30" fill="none" stroke="#fff" stroke-width="4" opacity=".7"/>
-        </g>
-        <g>
-          <circle cx="92" cy="112" r="34" fill="#ffd447" stroke="#12304a" stroke-width="5"/>
-          <g fill="#12304a"><circle cx="92" cy="92" r="4.5"/><circle cx="74" cy="104" r="4.5"/><circle cx="110" cy="104" r="4.5"/><circle cx="92" cy="113" r="4.5"/><circle cx="79" cy="126" r="4.5"/><circle cx="105" cy="126" r="4.5"/></g>
-        </g>
-        <g stroke="#12304a" stroke-width="4" stroke-linecap="round" opacity=".55"><path d="M40 84l-16-8M36 112H18M40 140l-16 8"/></g>
-      </svg>
+  <img class="hero-bgimg" src="../osl_sea.jpg" width="1024" height="519" alt="" fetchpriority="high">
+  <div class="wrap hero-in">
+    <p class="kicker"><i aria-hidden="true"></i>2027年4月スタート(準備中)</p>
+    <p class="hero-en" aria-hidden="true"><span>Pickle</span><b>ball</b><small>OKINAWA 2027.04</small></p>
+    <h1><span><span class="mark">はじめての人も</span></span><span>出やすい大会を、</span><span>沖縄で。</span></h1>
+    <p class="sub">OSL(Okinawa Sports Link)が、はじめての人〜初中級の人がメインの、気軽に出られる大会を始めます。</p>
+    <ul class="chips" aria-label="大会の特徴">
+      <li>負けても終わらない(予定)</li>
+      <li>1人でも出やすい(予定)</li>
+    </ul>
+    <div class="btns">
+      <a class="btn btn-sun" href="https://www.instagram.com/okinawa_sports_link/" target="_blank" rel="noopener">Instagramでお知らせを受け取る<span class="sr" aria-hidden="true">↗</span></a>
+      <a class="btn btn-line" href="#taikai">どんな大会?<span class="arr" aria-hidden="true">↓</span></a>
     </div>
   </div>
 </div>
+<div class="ticker" aria-hidden="true"><div>
+  <span>PICKLEBALL IN OKINAWA</span><span>2027年4月スタート(準備中)</span><span>負けても終わらない(予定)</span><span>1人でも出やすい(予定)</span><span>PICKLEBALL IN OKINAWA</span><span>2027年4月スタート(準備中)</span><span>負けても終わらない(予定)</span><span>1人でも出やすい(予定)</span><span>PICKLEBALL IN OKINAWA</span><span>2027年4月スタート(準備中)</span><span>負けても終わらない(予定)</span><span>1人でも出やすい(予定)</span><span>PICKLEBALL IN OKINAWA</span><span>2027年4月スタート(準備中)</span><span>負けても終わらない(予定)</span><span>1人でも出やすい(予定)</span>
+</div></div>
+
+<!-- ===== いま決まっていること(第1回の概要から) ===== -->
+<div class="keys">
+  <div class="wrap">
+    <dl>
+      <div><dt>WHEN<small>時期</small></dt><dd>2027年4月スタート</dd></div>
+      <div><dt>WHERE<small>場所</small></dt><dd>沖縄県内 <span class="tbd">【未定】</span></dd></div>
+      <div><dt>WHO<small>対象</small></dt><dd>はじめての人〜初中級の人がメイン</dd></div>
+      <div><dt>FEE<small>参加費</small></dt><dd>1人 2,000円<small>(1ペア 4,000円)</small></dd></div>
+    </dl>
+  </div>
+</div>
+
+<!-- ===== このページの目次 ===== -->
+<nav class="toc" aria-label="このページの目次">
+  <div class="wrap">
+    <p>このページの目次</p>
+    <ul>
+      <li><a href="#about">ピックルボールって?</a></li>
+      <li><a href="#rules">ルール早わかり</a></li>
+      <li><a href="#taikai">こんな大会</a></li>
+      <li><a href="#faq">不安と答え</a></li>
+      <li><a href="#items">持ち物と服装</a></li>
+      <li><a href="#fee">参加費</a></li>
+      <li><a href="#entry">申し込みの流れ</a></li>
+      <li><a href="#cancel">キャンセルと返金</a></li>
+    </ul>
+  </div>
+</nav>
 
 <!-- ===== ピックルボールって? ===== -->
-<section id="about">
+<section id="about" class="sec">
   <div class="wrap">
-    <p class="eyebrow">30秒でわかる</p>
+    <p class="eyebrow"><span class="no">01</span><span class="jp">30秒でわかる</span></p>
+    <p class="ttl-en" aria-hidden="true">WHAT IS <span>PICKLEBALL?</span></p>
     <h2>ピックルボールって?</h2>
     <p class="lead">テニスと卓球のあいだくらいのスポーツです。</p>
     <div class="about-grid">
       <ul class="facts">
         <li><span class="num" aria-hidden="true">1</span><div><h3>道具は2つ</h3><p>板みたいなラケット(パドル)と、穴のあいたプラスチックのボールを使います。</p></div></li>
-        <li><span class="num" aria-hidden="true">2</span><div><h3>コートは小さめ</h3><p>バドミントンのダブルスと同じ大きさ。体育館でできます。</p></div></li>
+        <li><span class="num" aria-hidden="true">2</span><div><h3>コートは小さめ</h3><p>バドミントンのダブルスと同じ大きさ。体育館でも屋外のコートでもできます。</p></div></li>
         <li><span class="num" aria-hidden="true">3</span><div><h3>ルールはかんたん</h3><p>はじめての人も、年配の人も、すぐに試合ができます。</p></div></li>
       </ul>
-      <figure class="court">
+      <figure class="court rv">
         <svg viewBox="0 0 320 180" role="img" aria-label="ピックルボールのコートの図。まん中にネットがあり、大きさはバドミントンのダブルスのコートと同じ">
-          <rect x="10" y="20" width="300" height="140" rx="6" fill="#22a3ac"/>
+          <rect x="10" y="20" width="300" height="140" rx="4" fill="#19a0a8"/>
           <rect x="118" y="20" width="84" height="140" fill="#ff8a6b"/>
           <g stroke="#fff" stroke-width="3" fill="none">
-            <rect x="10" y="20" width="300" height="140" rx="6"/>
+            <rect x="10" y="20" width="300" height="140" rx="4"/>
             <path d="M118 20v140M202 20v140M10 90h108M202 90h108"/>
           </g>
-          <path d="M160 12v156" stroke="#12304a" stroke-width="5" stroke-linecap="round"/>
-          <text x="160" y="178" text-anchor="middle" font-size="11" font-weight="700" fill="#12304a" font-family="sans-serif">ネット</text>
-          <circle cx="250" cy="60" r="8" fill="#ffd447" stroke="#12304a" stroke-width="2"/>
+          <path d="M160 12v156" stroke="#0A192F" stroke-width="5" stroke-linecap="round"/>
+          <text x="160" y="178" text-anchor="middle" font-size="11" font-weight="700" fill="#0A192F" font-family="sans-serif">ネット</text>
+          <circle cx="250" cy="60" r="8" fill="#ffd23f" stroke="#0A192F" stroke-width="2"/>
         </svg>
         <figcaption>コートの図。バドミントンのダブルスと同じ大きさです。</figcaption>
       </figure>
@@ -271,21 +440,76 @@ footer .copy{opacity:.85;margin-top:14px}
   </div>
 </section>
 
-<!-- ===== こんな大会です ===== -->
-<section id="taikai" class="band">
+<!-- ===== ルール早わかり ===== -->
+<section id="rules" class="sec white rules">
   <div class="wrap">
-    <p class="eyebrow">こんな大会です</p>
+    <p class="eyebrow"><span class="no">02</span><span class="jp">ルール早わかり</span></p>
+    <p class="ttl-en" aria-hidden="true">5 BASIC <span>RULES</span></p>
+    <h2>まずは、この5つだけ。</h2>
+    <p class="lead">ピックルボールの一般的な基本ルールです。これだけ知っていれば、試合ができます。</p>
+    <div class="rules-grid">
+      <ol class="facts">
+        <li><span class="num" aria-hidden="true">1</span><div><h3>サーブは下から</h3><p>サーブは、腰より低いところで、下から上へふって打ちます。ななめ向かいのコートに入れます。</p></div></li>
+        <li><span class="num" aria-hidden="true">2</span><div><h3>はじめの2球は、バウンドさせてから <small>ツーバウンスルール</small></h3><p>サーブを受ける人は、1回バウンドさせてから返します。サーブをした側も、返ってきたボールを1回バウンドさせてから打ちます。そのあとは、ノーバウンドで打ってもOKです。</p></div></li>
+        <li><span class="num" aria-hidden="true">3</span><div><h3>キッチンでは、ノーバウンドで打たない <small>ノンボレーゾーン</small></h3><p>ネットの近く(両側に約2.1mずつ)を「キッチン」と呼びます。この中に立って、ノーバウンドで打つこと(ボレー)はできません。バウンドしたボールなら、中に入って打てます。</p></div></li>
+        <li><span class="num" aria-hidden="true">4</span><div><h3>点が入るのは、サーブ側だけ</h3><p>ラリーに勝って点が入るのは、サーブをした側だけです。受ける側が勝ったときは、点は入らず、サーブの番が移ります。</p></div></li>
+        <li><span class="num" aria-hidden="true">5</span><div><h3>ふつうは11点先取・2点差</h3><p>先に11点をとったほうの勝ちです。ただし、2点の差がつくまで続けます。</p></div></li>
+      </ol>
+      <figure class="court">
+        <svg viewBox="0 0 340 236" role="img" aria-label="ピックルボールのコートの図。まん中のネットの両側にあるオレンジ色の部分がキッチン(ノンボレーゾーン)。サーブは、ななめ向かいのコートへ打つ">
+          <rect x="20" y="44" width="300" height="136" rx="4" fill="#19a0a8"/>
+          <rect x="122" y="44" width="96" height="136" fill="#ff8a6b"/>
+          <g stroke="#fff" stroke-width="3" fill="none">
+            <rect x="20" y="44" width="300" height="136" rx="4"/>
+            <path d="M122 44v136M218 44v136M20 112h102M218 112h102"/>
+          </g>
+          <path d="M170 34v156" stroke="#0A192F" stroke-width="5" stroke-linecap="round"/>
+          <g font-family="sans-serif" font-weight="700" fill="#0A192F" text-anchor="middle">
+            <text x="170" y="16" font-size="14">キッチン(ノンボレーゾーン)</text>
+            <text x="170" y="208" font-size="13">ネット</text>
+            <text x="170" y="228" font-size="12">← 約2.1m →← 約2.1m →</text>
+          </g>
+          <path d="M146 22v18M194 22v18" stroke="#0A192F" stroke-width="2" stroke-linecap="round"/>
+          <path d="M34 148L262 78" stroke="#0A192F" stroke-width="3" stroke-dasharray="7 6" fill="none" stroke-linecap="round"/>
+          <path d="M262 78l-14-3M262 78l-9 11" stroke="#0A192F" stroke-width="3" stroke-linecap="round" fill="none"/>
+          <circle cx="32" cy="149" r="8" fill="#ffd23f" stroke="#0A192F" stroke-width="2"/>
+          <g font-family="sans-serif" font-weight="700" fill="#fff" font-size="12">
+            <text x="46" y="170">サーブ</text>
+            <text x="228" y="64">ここに入れる</text>
+          </g>
+        </svg>
+        <ul class="legend">
+          <li><i style="background:#ff8a6b" aria-hidden="true"></i>オレンジ色のところがキッチン。ここではノーバウンドで打てません。</li>
+          <li><i style="background:#ffd23f" aria-hidden="true"></i>サーブは、ななめ向かいのコートへ。</li>
+        </ul>
+      </figure>
+    </div>
+    <div class="lose rv">
+      <h3>こうなったら、相手のラリー勝ち</h3>
+      <ul>
+        <li>ボールをネットにかけた</li>
+        <li>ボールがコートの外に落ちた</li>
+        <li>2回バウンドする前に返せなかった</li>
+      </ul>
+    </div>
+    <p class="notice">ここに書いたのは、ピックルボールの一般的なルールです。大会のくわしいルールは当日説明します(予定)。</p>
+  </div>
+</section>
+
+<!-- ===== こんな大会です ===== -->
+<section id="taikai" class="sec dark">
+  <div class="wrap">
+    <p class="eyebrow"><span class="no">03</span><span class="jp">こんな大会です</span></p>
+    <p class="ttl-en" aria-hidden="true">THE <span>TOURNAMENT</span></p>
     <h2>「出てみたい」を、いちばん大事に。</h2>
     <p class="lead">プロの大会ではありません。だれでも申し込める、草の根の小さな大会(草トー)です。強い人を決めるより、はじめての人が「また出たい」と思えることを大事にします。</p>
     <div class="cards">
-      <article class="card">
-        <svg class="ico" viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="26" fill="#ffd447" stroke="#12304a" stroke-width="3"/><path d="M16 30a12 12 0 1 1 4 9" fill="none" stroke="#12304a" stroke-width="4" stroke-linecap="round"/><path d="M13 22l3 9 9-3" fill="none" stroke="#12304a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <article class="card rv">
         <h3>負けても終わらない(予定)</h3>
         <p>1回負けたら帰る「勝ち抜き戦」にはせず、負けても次の試合がある形にする予定です。</p>
         <span class="plan">くわしい形は予定・調整中</span>
       </article>
-      <article class="card">
-        <svg class="ico" viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="26" fill="#bdebe8" stroke="#12304a" stroke-width="3"/><circle cx="28" cy="21" r="7" fill="#12304a"/><path d="M14 44c1-9 7-13 14-13s13 4 14 13" fill="#12304a"/></svg>
+      <article class="card rv">
         <h3>1人でも出やすい</h3>
         <p>ペアの相手がいなくても出られる大会を目指しています。1人での申し込みを受ける方向で準備中です。</p>
         <span class="plan">予定</span>
@@ -312,9 +536,10 @@ footer .copy{opacity:.85;margin-top:14px}
 </section>
 
 <!-- ===== よくある不安と答え ===== -->
-<section id="faq">
+<section id="faq" class="sec sand">
   <div class="wrap">
-    <p class="eyebrow">よくある不安と答え</p>
+    <p class="eyebrow"><span class="no">04</span><span class="jp">よくある不安と答え</span></p>
+    <p class="ttl-en" aria-hidden="true">QUESTIONS <span>&amp; ANSWERS</span></p>
     <h2>「大会はまだ早いかも」と思う人へ</h2>
     <p class="lead">不安になりそうなことを、先に書いておきます。「予定」と書いたものは、いま準備している内容です。</p>
     <div class="faq">
@@ -328,7 +553,7 @@ footer .copy{opacity:.85;margin-top:14px}
       </details>
       <details>
         <summary><span class="q" aria-hidden="true">Q</span>ルールや点の数え方が不安です。</summary>
-        <div class="a">試合の前に、ルールを説明する時間をとる予定です。わからないことは、当日いつでも運営に聞いてください。</div>
+        <div class="a">試合の前に、ルールを説明する時間をとる予定です。わからないことは、当日いつでも運営に聞いてください。基本のルールは、このページの<a href="#rules">ルール早わかり</a>にまとめています。</div>
       </details>
       <details>
         <summary><span class="q" aria-hidden="true">Q</span>すぐ負けて、すぐ終わりませんか?</summary>
@@ -342,28 +567,97 @@ footer .copy{opacity:.85;margin-top:14px}
   </div>
 </section>
 
-<!-- ===== 参加費 ===== -->
-<section id="fee" class="price">
+<!-- ===== 持ち物と服装 ===== -->
+<section id="items" class="sec white">
   <div class="wrap">
-    <p class="eyebrow">参加費</p>
+    <p class="eyebrow"><span class="no">05</span><span class="jp">持ち物と服装</span></p>
+    <p class="ttl-en" aria-hidden="true">WHAT TO <span>BRING</span></p>
+    <h2>いつもの運動のかっこうで大丈夫</h2>
+    <p class="lead">スポーツをするときの、一般的な目安です。</p>
+    <ul class="items">
+      <li class="rv">
+        <h3>会場に合ったシューズ</h3><p>体育館か屋外かは、会場が決まりしだいお知らせします。</p>
+      </li>
+      <li class="rv">
+        <h3>動きやすい服</h3><p>Tシャツと短パンなど、運動できる服。</p>
+      </li>
+      <li class="rv">
+        <h3>飲み物</h3><p>水やスポーツドリンク。多めにあると安心です。</p>
+      </li>
+      <li class="rv">
+        <h3>タオル</h3><p>汗をふくタオル。</p>
+      </li>
+    </ul>
+    <div class="items-sub">
+      <div><b>パドル</b>貸し出しができるかは <span class="tbd">【未定】</span> です。決まりしだいお知らせします。</div>
+      <div><b>ボール</b>運営が用意する予定です。</div>
+    </div>
+    <p class="note">※ 会場は <span class="tbd">【未定】</span> です。会場が決まったら、持ち物もあらためてお知らせします。</p>
+  </div>
+</section>
+
+<!-- ===== 参加費 ===== -->
+<section id="fee" class="sec price">
+  <div class="wrap">
+    <p class="eyebrow"><span class="no">06</span><span class="jp">参加費</span></p>
+    <p class="ttl-en" aria-hidden="true">ENTRY <span>FEE</span></p>
     <h2>沖縄の大会の参加費</h2>
     <div class="price-box">
       <p class="yen">2,000<small>円 / 1人</small></p>
       <p class="pair">1ペアなら 4,000円</p>
       <ul class="price-list">
         <li>支払い方法:銀行振込(お申し込みから7日以内)</li>
-        <li>キャンセル・中止のときの扱い:<a href="../tokushoho.html">特定商取引法に基づく表記</a>をご覧ください</li>
+        <li>振込の手数料は、ご負担をお願いします</li>
+        <li>キャンセル・中止のときの扱い:<a href="#cancel">キャンセルと返金の表</a>をご覧ください</li>
       </ul>
     </div>
   </div>
 </section>
 
-<!-- ===== スタートまでの流れ ===== -->
-<section id="flow">
+<!-- ===== 申し込みから当日まで ===== -->
+<section id="entry" class="sec">
   <div class="wrap">
-    <p class="eyebrow">スタートまでの流れ</p>
+    <p class="eyebrow"><span class="no">07</span><span class="jp">申し込みから当日まで</span></p>
+    <p class="ttl-en" aria-hidden="true">HOW TO <span>JOIN</span></p>
+    <h2>参加までの3ステップ</h2>
+    <p class="lead">まだ申し込みの受付は始まっていません。受付が始まったあとの流れです。</p>
+    <ol class="steps h">
+      <li><h3>申し込む</h3><p>申込方法は <span class="tbd">【未定】</span> です。受付の開始といっしょに、Instagramでお知らせします。</p></li>
+      <li><h3>7日以内に、銀行振込で支払う</h3><p>お申し込みから7日以内に、参加費を銀行振込でお支払いください。振込の手数料は、ご負担をお願いします。</p></li>
+      <li><h3>当日、会場で受付</h3><p>受付の時間は <span class="tbd">【未定】</span> です。試合の前に、ルールを説明する時間をとる予定です。</p></li>
+    </ol>
+    <p class="notice">申し込んだあとに都合が悪くなったときは、下の<a href="#cancel">キャンセルと返金</a>をご覧ください。</p>
+  </div>
+</section>
+
+<!-- ===== キャンセルと返金 ===== -->
+<section id="cancel" class="sec sand">
+  <div class="wrap">
+    <p class="eyebrow"><span class="no">08</span><span class="jp">キャンセルと返金</span></p>
+    <p class="ttl-en" aria-hidden="true">CANCEL <span>&amp; REFUND</span></p>
+    <h2>キャンセルと返金のきまり</h2>
+    <p class="lead">「いつ」キャンセルするかで、返金が変わります。</p>
+    <table class="refund">
+      <thead>
+        <tr><th scope="col">いつ</th><th scope="col">返金</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">開催日の7日前まで</th><td><span class="yes">全額返金</span><small>返金の振込手数料は、お客さまのご負担です。</small></td></tr>
+        <tr><th scope="row">開催日の6日前から当日</th><td><span class="no">返金なし</span><small>代わりの方がご参加いただけます。</small></td></tr>
+        <tr><th scope="row">雨天や主催者の都合で中止</th><td><span class="yes">全額返金</span><small>返金の振込手数料は、主催者が負担します。</small></td></tr>
+      </tbody>
+    </table>
+    <p class="note">※ 正式な表記は<a href="../tokushoho.html">特定商取引法に基づく表記</a>をご覧ください。わからないことは、<a href="mailto:okinawa.sports.link@gmail.com">okinawa.sports.link@gmail.com</a> までどうぞ。</p>
+  </div>
+</section>
+
+<!-- ===== スタートまでの流れ ===== -->
+<section id="flow" class="sec white">
+  <div class="wrap">
+    <p class="eyebrow"><span class="no">09</span><span class="jp">スタートまでの流れ</span></p>
+    <p class="ttl-en" aria-hidden="true">ROAD TO <span>2027.04</span></p>
     <h2>2027年4月に向けて、準備しています</h2>
-    <ol class="steps">
+    <ol class="steps h">
       <li><h3>準備中 <span class="now">いまここ</span></h3><p>会場さがしと、大会のルールづくりを進めています。</p></li>
       <li><h3>第1回の日時・会場を発表</h3><p>時期は <span class="tbd">【未定】</span>。決まったらInstagramでお知らせします。</p></li>
       <li><h3>申し込みの受付開始</h3><p>受付の開始と申込方法も、Instagramでお知らせします。</p></li>
@@ -373,18 +667,19 @@ footer .copy{opacity:.85;margin-top:14px}
 </section>
 
 <!-- ===== お知らせを受け取る ===== -->
-<section id="follow" class="follow">
+<section id="follow" class="sec follow">
   <div class="wrap">
-    <p class="eyebrow">お知らせを受け取る</p>
+    <p class="eyebrow"><span class="no">10</span><span class="jp">お知らせを受け取る</span></p>
+    <p class="ttl-en" aria-hidden="true">FOLLOW <span>US</span></p>
     <h2>受付開始は、Instagramでお知らせします</h2>
     <p class="lead">日時・会場・申込方法が決まったら、OSLのSNSでお知らせします。フォローして待っていてください。</p>
     <div class="sns">
       <a href="https://www.instagram.com/okinawa_sports_link/" target="_blank" rel="noopener">
-        <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect x="3" y="3" width="34" height="34" rx="10" fill="none" stroke="#12304a" stroke-width="3"/><circle cx="20" cy="20" r="7.5" fill="none" stroke="#12304a" stroke-width="3"/><circle cx="29.5" cy="10.5" r="2.2" fill="#12304a"/></svg>
+        <svg viewBox="0 0 40 40" aria-hidden="true"><rect x="5" y="5" width="30" height="30" rx="9" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="20" cy="20" r="7" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="29" cy="11" r="2" fill="currentColor"/></svg>
         <div><strong>Instagram</strong><span>@okinawa_sports_link</span><span>新しいタブで開きます</span></div>
       </a>
       <a href="https://x.com/osl_okinawa" target="_blank" rel="noopener">
-        <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><path d="M8 8l24 24M32 8L8 32" stroke="#12304a" stroke-width="4" stroke-linecap="round"/></svg>
+        <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M9 8l22 24M31 8L9 32" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg>
         <div><strong>X</strong><span>@osl_okinawa</span><span>新しいタブで開きます</span></div>
       </a>
     </div>
@@ -392,9 +687,10 @@ footer .copy{opacity:.85;margin-top:14px}
 </section>
 
 <!-- ===== 問い合わせ ===== -->
-<section id="contact">
+<section id="contact" class="sec white">
   <div class="wrap">
-    <p class="eyebrow">問い合わせ</p>
+    <p class="eyebrow"><span class="no">11</span><span class="jp">問い合わせ</span></p>
+    <p class="ttl-en" aria-hidden="true">GET IN <span>TOUCH</span></p>
     <h2>わからないことは、メールでどうぞ</h2>
     <div class="contact-box">
       <p>大会についての質問は、下のメールアドレスまでお送りください。</p>
@@ -406,18 +702,53 @@ footer .copy{opacity:.85;margin-top:14px}
 
 </main>
 
-<footer>
+<div class="minsa" aria-hidden="true"></div>
+<footer class="ft">
   <div class="wrap">
+    <p class="big" aria-hidden="true">Okinawa<br>Sports <b>Link</b></p>
     <p class="fname">OSL(Okinawa Sports Link)</p>
     <p>沖縄のピックルボール大会 2027年4月スタート</p>
-    <ul>
-      <li><a href="../tokushoho.html">特定商取引法に基づく表記</a></li>
-      <li><a href="../privacy.html">プライバシーポリシー</a></li>
-      <li><a href="mailto:okinawa.sports.link@gmail.com">okinawa.sports.link@gmail.com</a></li>
-      <li><a href="../osl-portal.html">OSL PORTAL(テニスの大会はこちら)</a></li>
-    </ul>
+    <div class="cols">
+      <div>
+        <h3>プロジェクト</h3>
+        <ul>
+          <li><a href="../haisai-cup.html">テニス|HAISAI CUP</a></li>
+          <li><a href="../pickleball/">ピックルボール</a></li>
+          <li><a href="../osl-portal.html">OSL PORTAL(テニスの大会はこちら)</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>SNS・連絡先</h3>
+        <ul>
+          <li><a href="https://www.instagram.com/okinawa_sports_link/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://x.com/osl_okinawa" target="_blank" rel="noopener">X</a></li>
+          <li><a href="https://www.youtube.com/@okinawasportslink" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="mailto:okinawa.sports.link@gmail.com">okinawa.sports.link@gmail.com</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>このサイトについて</h3>
+        <ul>
+          <li><a href="../tokushoho.html">特定商取引法に基づく表記</a></li>
+          <li><a href="../privacy.html">プライバシーポリシー</a></li>
+        </ul>
+      </div>
+    </div>
     <p class="copy">© Okinawa Sports Link</p>
   </div>
 </footer>
+<script>
+/* なくても全部読めます: (1)メニューのリンクを押したら閉じる (2)スクロールでふわっと出す */
+(function(){
+  document.querySelectorAll('.menu').forEach(function(m){
+    m.addEventListener('click',function(e){ if(e.target.closest('a')) m.removeAttribute('open'); });
+    document.addEventListener('keydown',function(e){ if(e.key==='Escape') m.removeAttribute('open'); });
+  });
+  if(!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  document.documentElement.classList.add('js');
+  var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }); },{rootMargin:'0px 0px -8% 0px'});
+  document.querySelectorAll('.rv').forEach(function(el){ io.observe(el); });
+})();
+</script>
 </body>
 </html>

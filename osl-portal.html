@@ -17,189 +17,300 @@
 <meta name="twitter:title" content="OSL(Okinawa Sports Link)|沖縄でスポーツの大会をひらくチーム">
 <meta name="twitter:description" content="テニスの「HAISAI CUP」と、2027年4月スタートのピックルボール大会。1回戦負けで終わらない、誰もが主役になれる大会を沖縄で。">
 <meta name="twitter:image" content="https://2nd-brain007.github.io/okinawa-sports-link/osl_og.png">
-<meta name="theme-color" content="#12304a">
+<meta name="theme-color" content="#050B16">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@700;900&family=Noto+Sans+JP:wght@400;700;900&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
 <style>
-:root{
-  --navy:#12304a;
-  --ink:#24415a;
-  --sand:#fffaf0;
-  --line:#dfe6e6;
-  --sun:#ffd447;
-  /* テニス = ハイビスカスの赤 */
-  --tn:#c23b22;
-  --tn-deep:#9c2c18;
-  --tn-soft:#ffe9e2;
-  /* ピックルボール = 海の青緑 */
-  --pb:#08707c;
-  --pb-deep:#075a64;
-  --pb-soft:#e4f6f4;
-  --radius:20px;
-  --font-head:"Zen Maru Gothic","Hiragino Maru Gothic ProN","Hiragino Sans","Yu Gothic",Meiryo,sans-serif;
-  --font-body:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,system-ui,sans-serif;
-}
+:root{--teal:#00B2B2;--teal-d:#007C7C;--pink:#FF2D55;--pink-d:#D9123C;--navy:#0A192F;--ink:#050B16;
+--grey:#F3F5F8;--line:#E1E6EC;--txt:#2A3648;--mut:#566275;--tbd:#C8102E;--pale:#DCE3EC;
+--en:'Oswald','Arial Narrow',Impact,sans-serif;
+--jp:'Noto Sans JP',-apple-system,BlinkMacSystemFont,'Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif;
+--ui:'Inter','Noto Sans JP',-apple-system,BlinkMacSystemFont,'Hiragino Kaku Gothic ProN',sans-serif}
 *,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
-body{margin:0;font-family:var(--font-body);color:var(--navy);background:var(--sand);line-height:1.8;font-size:16px;overflow-wrap:anywhere}
-img,svg{max-width:100%;height:auto;display:block}
-h1,h2,h3{font-family:var(--font-head);line-height:1.35;margin:0;word-break:auto-phrase}
-p{margin:0}
-a{color:var(--pb-deep)}
-a:focus-visible{outline:3px solid var(--navy);outline-offset:3px;border-radius:6px}
-.skip{position:absolute;left:-9999px;top:0;background:var(--navy);color:#fff;padding:10px 16px;z-index:100}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;background:var(--ink)}
+body{margin:0;background:#fff;color:var(--navy);font-family:var(--jp);font-size:16px;line-height:1.9;
+-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;overflow-wrap:anywhere}
+h1,h2,h3,p,ul,ol,dl,dd,figure,table{margin:0}
+ul,ol{padding:0;list-style:none}
+img,svg{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--pink);color:var(--navy);padding:12px 18px;z-index:999;font-weight:900}
 .skip:focus{left:8px;top:8px}
-.wrap{width:100%;max-width:1000px;margin:0 auto;padding:0 20px}
-section{padding:56px 0;scroll-margin-top:64px}
-.eyebrow{font-family:var(--font-head);font-weight:700;color:var(--ink);font-size:.9rem;letter-spacing:.08em;margin-bottom:6px}
-h2{font-size:1.65rem;font-weight:900;margin-bottom:14px}
-.lead{color:var(--ink);margin-bottom:26px;max-width:40em}
-.ext{font-size:.85em}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(20px,5vw,56px)}
+[id]{scroll-margin-top:84px}
 
-/* header */
-.site-header{position:sticky;top:0;z-index:20;background:rgba(255,250,240,.96);border-bottom:1px solid var(--line)}
-.site-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--navy);font-family:var(--font-head);font-weight:900;font-size:1.15rem;line-height:1.15;white-space:nowrap}
-.brand small{display:block;font-size:.66rem;font-weight:500;color:var(--ink);letter-spacing:.04em}
-.brand svg{flex:none}
-.nav{display:none;gap:20px;font-size:.9rem}
-.nav a{color:var(--navy);text-decoration:none;font-weight:600}
-.nav a:hover{text-decoration:underline}
-.head-cta{flex:none;background:var(--navy);color:#fff;text-decoration:none;font-weight:700;font-size:.8rem;white-space:nowrap;padding:8px 14px;border-radius:999px;min-height:40px;display:inline-flex;align-items:center}
-.head-cta:hover{background:#0b2236}
-@media(min-width:820px){.nav{display:flex}}
+/* ---------- header ---------- */
+.hd{position:sticky;top:0;z-index:100;background:rgba(5,11,22,.96);color:#fff;border-bottom:1px solid rgba(255,255,255,.12)}
+.hd .wrap{display:flex;align-items:center;gap:26px;height:72px;max-width:1440px}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none;color:#fff;margin-right:auto;min-height:44px}
+.wm{display:flex;align-items:center;gap:14px}
+.wm b{font:700 1.8rem/1 var(--en);letter-spacing:.06em}
+.wm small{font:900 .7rem/1 var(--ui);letter-spacing:.32em;padding-left:14px;border-left:2px solid var(--pink)}
+.tagp{font:900 .74rem/1 var(--jp);background:var(--teal);color:var(--navy);padding:7px 10px;letter-spacing:.08em;white-space:nowrap}
+.nav{display:flex;gap:24px}
+.nav a{font-weight:700;font-size:.82rem;letter-spacing:.08em;color:#fff;text-decoration:none;padding:14px 0;position:relative;white-space:nowrap}
+.nav a::after{content:"";position:absolute;left:0;right:100%;bottom:8px;height:2px;background:var(--pink);transition:right .25s}
+.nav a:hover::after{right:0}
+.hd-cta{display:inline-flex;align-items:center;height:44px;padding:0 22px;background:var(--pink);color:var(--navy);font-weight:900;font-size:.85rem;letter-spacing:.08em;text-decoration:none;white-space:nowrap;transition:background .2s}
+.hd-cta:hover{background:#fff}
+.menu{display:none}
+.menu summary{list-style:none;width:48px;height:48px;display:grid;place-items:center;cursor:pointer;margin-right:-10px}
+.menu summary::-webkit-details-marker{display:none}
+.menu summary i{display:block;width:26px;height:2px;background:#fff;box-shadow:0 -8px 0 #fff,0 8px 0 #fff}
+.menu[open] summary i{background:var(--pink);box-shadow:none}
+.menu .panel{position:absolute;left:0;right:0;top:100%;background:var(--ink);padding:8px clamp(20px,5vw,56px) 28px;max-height:calc(100vh - 72px);overflow:auto;border-top:3px solid var(--pink)}
+.panel>a{display:flex;gap:18px;align-items:center;min-height:54px;color:#fff;font-weight:700;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.13)}
+.panel .en{font:700 .95rem/1 var(--en);color:var(--teal);letter-spacing:.12em;width:1.8em}
+.sw{display:flex;gap:10px;margin-top:20px}
+.sw a{flex:1;min-height:50px;display:grid;place-items:center;font-weight:900;text-decoration:none;color:var(--navy);background:#fff}
+.sw .t{background:var(--pink)}.sw .p{background:var(--teal)}
+@media(max-width:1180px){.nav,.hd-cta{display:none}.menu{display:block}}
+@media(max-width:560px){.hd .wrap{height:64px}.wm small{display:none}.menu .panel{max-height:calc(100vh - 64px)}}
 
-/* hero */
-.hero{background:linear-gradient(180deg,#fff6d8 0%,#e9f7f3 100%);padding:36px 0 44px;overflow:hidden}
-.hero .wrap{display:grid;gap:26px}
-.badge{display:inline-flex;align-items:center;gap:8px;background:var(--navy);color:#fff;font-family:var(--font-head);font-weight:700;border-radius:999px;padding:5px 16px;font-size:.85rem;letter-spacing:.06em;width:fit-content}
-.badge i{width:10px;height:10px;border-radius:50%;background:var(--sun);display:inline-block}
-h1{font-size:1.85rem;font-weight:900;margin:14px 0 12px}
-h1 span{display:inline-block}
-h1 .mark{background:linear-gradient(transparent 62%,var(--sun) 62%)}
-.hero .sub{font-size:1.02rem;color:var(--ink);margin-bottom:22px;max-width:32em}
-.btns{display:grid;gap:12px}
-.btn{display:flex;align-items:center;gap:12px;min-height:60px;padding:10px 18px;border-radius:18px;font-family:var(--font-head);font-weight:700;text-decoration:none;font-size:1.02rem;line-height:1.3;border:2px solid var(--navy);background:#fff;color:var(--navy);box-shadow:0 4px 0 var(--navy)}
-.btn:hover{transform:translateY(2px);box-shadow:0 2px 0 var(--navy)}
-.btn small{display:block;font-family:var(--font-body);font-weight:600;font-size:.76rem}
-.btn .dot{flex:none;width:36px;height:36px}
-.btn .go{margin-left:auto;font-size:1.1rem}
-.btn-tn small{color:var(--tn-deep)}
-.btn-pb small{color:var(--pb-deep)}
-.hero-photo{margin:0;position:relative}
-.hero-photo img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:50% 60%;border-radius:var(--radius);border:2px solid var(--navy);box-shadow:0 6px 0 var(--navy)}
-.hero-photo .balls{position:absolute;right:14px;bottom:-18px;display:flex;gap:8px}
-.hero-photo .balls svg{width:56px;height:56px}
-@media(min-width:560px){.btns{grid-template-columns:1fr 1fr}}
-@media(min-width:820px){
-  .hero{padding:64px 0 72px}
-  .hero .wrap{grid-template-columns:1.1fr .9fr;align-items:center;gap:44px}
-  h1{font-size:2.7rem}
-  .hero-photo img{aspect-ratio:4/3;object-position:50% 50%}
-  .hero-photo .balls svg{width:72px;height:72px}
-  h2{font-size:2rem}
-  section{padding:80px 0}
+/* ---------- ticker ---------- */
+.ticker{background:var(--teal);color:var(--navy);overflow:hidden;padding:15px 0}
+.ticker>div{display:flex;width:max-content;animation:tk 46s linear infinite}
+.ticker span{display:inline-flex;align-items:center;margin-right:56px;font:900 .86rem/1.4 var(--ui);letter-spacing:.1em;white-space:nowrap}
+.ticker span::before{content:"";width:9px;height:9px;background:var(--navy);margin-right:16px;transform:skewX(-18deg);flex:none}
+@keyframes tk{to{transform:translateX(-50%)}}
+
+/* ---------- section ---------- */
+.sec{padding:clamp(76px,10vw,136px) 0;background:#fff;position:relative;overflow:hidden}
+.sec.sand,.sec.rules{background:var(--grey)}
+.sec.dark,.sec.price,.sec.follow,.sec.partner{background:var(--navy);color:#fff}
+.sec.deep{background:var(--ink)}
+.sec.dark::after,.sec.price::after{content:"";position:absolute;top:-80px;right:6%;width:220px;height:520px;pointer-events:none;
+background:linear-gradient(90deg,var(--teal) 0 10px,transparent 10px 34px,var(--pink) 34px 44px,transparent 44px);transform:skewX(-22deg);opacity:.9}
+.sec.dark>.wrap,.sec.price>.wrap{position:relative;z-index:1}
+.eyebrow{display:flex;align-items:center;flex-wrap:wrap;gap:14px;margin-bottom:16px;font-weight:900;font-size:.9rem;letter-spacing:.22em;color:var(--teal-d)}
+.eyebrow .no{font:700 1rem/1 var(--en);letter-spacing:.2em;color:var(--pink-d);display:inline-flex;align-items:center;gap:14px}
+.eyebrow .no::after{content:"";width:34px;height:2px;background:currentColor}
+.dark .eyebrow,.price .eyebrow,.follow .eyebrow,.partner .eyebrow{color:var(--teal)}
+.dark .eyebrow .no,.price .eyebrow .no,.follow .eyebrow .no,.partner .eyebrow .no{color:var(--pink)}
+.ttl-en{font:700 clamp(2.7rem,7.2vw,5.8rem)/1 var(--en);text-transform:uppercase;letter-spacing:.012em;color:var(--navy);margin-bottom:26px}
+.ttl-en span{color:transparent;-webkit-text-stroke:1.5px var(--navy)}
+.dark .ttl-en,.price .ttl-en,.follow .ttl-en,.partner .ttl-en{color:#fff}
+.dark .ttl-en span,.price .ttl-en span,.follow .ttl-en span,.partner .ttl-en span{-webkit-text-stroke-color:#fff}
+.sec h2{font-weight:900;font-size:clamp(1.4rem,2.9vw,2rem);line-height:1.55;letter-spacing:.03em}
+.sec h2::after{content:"";display:block;width:64px;height:4px;background:var(--pink);margin-top:22px}
+.lead{margin-top:26px;max-width:44em;font-size:1.05rem;color:var(--txt)}
+.dark .lead,.price .lead,.follow .lead,.partner .lead{color:var(--pale)}
+.note{margin-top:20px;font-size:.92rem;color:var(--mut)}
+.dark .note{color:#C3CCD8}
+.notice{margin-top:30px;padding:16px 20px;border-left:4px solid var(--teal);background:rgba(0,178,178,.09);font-size:.97rem}
+.sec p a:not([class]),.sec .a a:not([class]),.sec td a:not([class]),.sec .price-list a{color:var(--teal-d);font-weight:700;text-underline-offset:3px}
+.dark>.wrap>p a:not([class]),.sec.price .price-list a{color:var(--teal)}
+.sec.deep::after{height:300px}
+.tbd{display:inline-block;font-weight:900;font-size:.86em;color:var(--tbd);border:1.5px solid currentColor;padding:0 5px;line-height:1.55;letter-spacing:.02em;white-space:nowrap}
+
+/* ---------- buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:56px;padding:10px 30px;background:var(--navy);color:#fff;
+font-weight:900;font-size:.98rem;letter-spacing:.08em;text-decoration:none;line-height:1.4;transition:background .2s,color .2s,transform .2s}
+.btn:hover{background:var(--pink-d)}
+.btn .arr,.btn .sr{font-family:var(--en);font-size:1.2rem;transition:transform .2s}
+.btn:hover .arr{transform:translateX(5px)}
+.btn-sun{background:var(--pink);color:var(--navy)}
+.btn-sun:hover{background:#fff;color:var(--navy)}
+.btn-line{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #fff}
+.btn-line:hover{background:#fff;color:var(--navy)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips li{border:1px solid currentColor;padding:3px 14px;font-weight:700;font-size:.88rem;line-height:1.8;letter-spacing:.06em}
+
+/* ---------- FAQ ---------- */
+.faq{margin-top:40px}
+.faq details{background:#fff;color:var(--navy);border-left:4px solid var(--navy);margin-bottom:12px;box-shadow:0 2px 14px rgba(10,25,47,.06)}
+.dark .faq details{border-left-color:var(--teal)}
+.faq details[open]{border-left-color:var(--pink)}
+.faq summary{display:flex;align-items:flex-start;gap:16px;padding:20px 22px;min-height:44px;font-weight:900;font-size:1.04rem;line-height:1.6;cursor:pointer;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";margin-left:auto;font:500 1.7rem/1 var(--en);color:var(--pink-d);flex:none;padding-left:8px}
+.faq details[open] summary::after{content:"–"}
+.faq .q{font:700 1.5rem/1.15 var(--en);color:var(--teal-d);flex:none}
+.faq .a{padding:0 22px 24px 58px;color:var(--txt)}
+.faq .a ul{list-style:disc;padding-left:1.2em}
+.faq-note{margin-top:22px;font-size:.92rem;color:var(--mut)}
+.dark .faq-note{color:#C3CCD8}
+@media(max-width:560px){.faq .a{padding-left:22px}}
+
+/* ---------- SNS ---------- */
+.sns{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-top:44px}
+.sns a{display:flex;align-items:center;gap:20px;padding:28px 24px;min-height:44px;background:var(--navy);color:#fff;text-decoration:none;border-bottom:4px solid var(--teal);transition:background .2s,color .2s,transform .2s,border-color .2s}
+.sns a:hover{background:var(--ink);border-bottom-color:var(--pink);transform:translateY(-4px)}
+.sns svg{width:44px;height:44px;flex:none}
+.sns strong{display:block;font:700 1.55rem/1.2 var(--en);letter-spacing:.06em;text-transform:uppercase}
+.sns span{display:block;font-size:.9rem;line-height:1.6;color:var(--pale)}
+.sns .ext{display:inline;font-size:1rem;color:var(--pink)}
+.follow .sns a{background:rgba(5,11,22,.72);box-shadow:inset 0 0 0 1px rgba(255,255,255,.35)}
+.follow .sns a:hover{background:var(--ink)}
+
+/* ---------- contact ---------- */
+.contact-box{margin-top:40px;border-top:4px solid var(--navy);padding-top:30px}
+.contact-box p{color:var(--txt)}
+.mail{display:inline-flex;align-items:center;min-height:48px;margin-top:14px;font:700 clamp(1.2rem,4.6vw,2.5rem)/1.3 var(--en);letter-spacing:.02em;color:var(--navy);
+text-decoration:underline;text-decoration-color:var(--pink);text-decoration-thickness:3px;text-underline-offset:8px;padding:6px 0 12px;overflow-wrap:anywhere}
+.mail:hover{color:var(--pink-d)}
+
+/* ---------- photo band ---------- */
+.sec.partner,.sec.follow{background:linear-gradient(100deg,rgba(5,11,22,.97) 0%,rgba(10,25,47,.9) 50%,rgba(10,25,47,.5) 100%),var(--sea) center/cover no-repeat,var(--navy)}
+
+/* ---------- footer ---------- */
+.minsa{height:8px;background:linear-gradient(90deg,var(--teal) 0 50%,var(--pink) 50% 100%)}
+.ft{background:var(--ink);color:#BAC4D1;padding:clamp(64px,9vw,110px) 0 36px;overflow:hidden}
+.ft .big{font:700 clamp(3.1rem,11.5vw,9rem)/.9 var(--en);text-transform:uppercase;color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.42);margin-bottom:44px}
+.ft .big b{color:var(--teal);-webkit-text-stroke:0;font-weight:700}
+.fname{color:#fff;font-weight:900;font-size:1.05rem}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin-top:48px;padding-top:40px;border-top:1px solid rgba(255,255,255,.14)}
+.cols h3{font-size:.8rem;font-weight:900;letter-spacing:.24em;color:var(--teal);margin-bottom:10px}
+.cols a{display:inline-block;padding:9px 0;color:#fff;text-decoration:none;font-weight:700;font-size:.95rem;line-height:1.6;min-height:44px}
+.cols a:hover{color:var(--pink);text-decoration:underline}
+.copy{margin-top:48px;font:500 .8rem/1 var(--en);letter-spacing:.3em;text-transform:uppercase;color:#96A2B3}
+@media(max-width:760px){.cols{grid-template-columns:1fr;gap:26px}}
+
+@media(max-width:760px){
+.sec.dark::after,.sec.price::after,.lg-hero::after{right:-150px;width:160px;height:280px;opacity:.75}
+.btn{padding:10px 18px;letter-spacing:.04em;font-size:.95rem}
+.vno{font-size:6rem;top:-14px}
+}
+/* ---------- motion ---------- */
+.js .rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s cubic-bezier(.16,1,.3,1)}
+.js .rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+html{scroll-behavior:auto}
+*,*::before,*::after{animation:none!important;transition:none!important}
+.js .rv{opacity:1;transform:none}
 }
 
-/* values */
-.values{list-style:none;margin:0;padding:0;display:grid;gap:14px}
-.values li{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px 20px}
-.values .ico{width:56px;height:56px;margin-bottom:10px}
-.values h3{font-size:1.2rem;margin-bottom:6px}
-.values p{color:var(--ink);font-size:.95rem}
-@media(min-width:820px){.values{grid-template-columns:repeat(3,1fr)}}
+:root{--sea:url(osl_sea.jpg)}
+/* hero: 旧サイトの「斜めに切った写真 × 白抜きの大見出し」を、暗い面で */
+.hero{display:grid;grid-template-columns:47% 53%;min-height:min(88vh,840px);background:var(--ink);color:#fff;position:relative;overflow:hidden}
+.hero-l{display:flex;flex-direction:column;justify-content:center;padding:56px 24px 56px clamp(24px,7.4vw,108px);position:relative;z-index:2;min-width:0}
+.hero-en{font:700 clamp(4rem,8.8vw,8.6rem)/.87 var(--en);text-transform:uppercase;color:#fff;margin-bottom:30px;animation:up .9s cubic-bezier(.16,1,.3,1) both}
+.hero-en span{display:block;color:transparent;-webkit-text-stroke:1.5px #fff}
+.hero-en b{display:block;font-weight:700;color:var(--teal)}
+.hero h1{font-weight:900;font-size:clamp(1.3rem,2.25vw,1.85rem);line-height:1.6;letter-spacing:.06em;animation:up .9s .12s cubic-bezier(.16,1,.3,1) both}
+.hero h1 span{display:inline-block}
+.hero h1 i{font-style:normal}
+.hero h1 .mark{background:linear-gradient(transparent 64%,rgba(255,45,85,.75) 64%)}
+.hero .sub{margin-top:18px;max-width:31em;color:var(--pale);animation:up .9s .2s cubic-bezier(.16,1,.3,1) both}
+.gates{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:34px;max-width:580px;animation:up .9s .28s cubic-bezier(.16,1,.3,1) both}
+.gate{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:96px;padding:16px 20px;color:var(--navy);text-decoration:none;position:relative;overflow:hidden;transition:transform .25s,background .25s}
+.gate.t{background:var(--pink)}.gate.p{background:var(--teal)}
+.gate:hover{transform:translateY(-4px);background:#fff}
+.gate .lb{display:block;font:700 .82rem/1.3 var(--en);letter-spacing:.24em}
+.gate .lb small{display:block;font:700 .78rem/1.5 var(--jp);letter-spacing:.04em;margin-top:2px}
+.gate .nm{display:block;font-weight:900;font-size:1.3rem;line-height:1.4;margin-top:4px}
+.gate .nm.e{font:700 1.85rem/1.15 var(--en);letter-spacing:.03em}
+.gate .arr{font:500 1.7rem/1 var(--en);transition:transform .25s}
+.gate:hover .arr{transform:translateX(6px)}
+.hero-r{position:relative;clip-path:polygon(10% 0,100% 0,100% 100%,0 100%);background:var(--navy);min-height:320px}
+.hero-r img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:38% center;animation:kb 22s ease-out both}
+.hero-r::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,11,22,.5),transparent 30%),linear-gradient(180deg,transparent 55%,rgba(5,11,22,.7))}
+.hero-tag{position:absolute;right:28px;bottom:26px;z-index:2;color:#fff;font:700 .85rem/1 var(--en);letter-spacing:.34em;display:flex;align-items:center;gap:14px}
+.hero-tag::before{content:"";width:44px;height:2px;background:var(--pink)}
+@keyframes up{from{opacity:0;transform:translateY(28px)}}
+@keyframes kb{from{transform:scale(1.12)}}
+@media(max-width:900px){
+.hero{grid-template-columns:1fr;min-height:0}
+.hero-l{padding:52px 20px 34px}
+.hero-r{height:64vw;min-height:240px;max-height:440px;clip-path:polygon(0 15%,100% 0,100% 100%,0 100%)}
+.hero-tag{right:18px;bottom:16px;font-size:.74rem;letter-spacing:.26em}
+}
+@media(max-width:420px){.gates{grid-template-columns:1fr}.gate{min-height:78px}}
+
+/* 2カラムの見出し(旧サイトの OUR ORIGIN の組み方) */
+@media(min-width:980px){
+#values .wrap,#faq .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);grid-template-rows:auto auto auto auto 1fr;column-gap:72px}
+#values .wrap>*,#faq .wrap>*{grid-column:1}
+#values .values,#faq .faq{grid-column:2;grid-row:1/-1;margin-top:0}
+}
+.values{margin-top:44px;display:grid;gap:22px}
+.values li{position:relative;overflow:hidden;background:#fff;border:1px solid var(--line);border-left:4px solid var(--navy);padding:38px 36px 34px;box-shadow:0 10px 40px rgba(10,25,47,.06);transition:transform .35s,border-color .35s,box-shadow .35s;z-index:0}
+.values li:hover{transform:translateY(-6px);border-left-color:var(--pink);box-shadow:0 16px 50px rgba(10,25,47,.14)}
+.vno{position:absolute;top:-24px;right:12px;font:700 9rem/1 var(--en);color:rgba(0,178,178,.13);z-index:-1;pointer-events:none}
+.values h3{display:flex;align-items:center;gap:16px;font-size:1.25rem;font-weight:900;line-height:1.5;margin-bottom:12px}
+.values h3::before{content:"";width:30px;height:3px;background:var(--pink);flex:none}
+.values p{color:var(--txt)}
 
 /* projects */
-.band{background:#f1f6f2}
-.projects{display:grid;gap:22px}
-.proj{background:#fff;border-radius:var(--radius);border:2px solid var(--navy);box-shadow:0 6px 0 var(--navy);overflow:hidden;display:flex;flex-direction:column}
-.proj .art{padding:18px 20px 0}
-.proj .art svg{width:100%;border-radius:14px}
-.proj .body{padding:18px 20px 22px;display:flex;flex-direction:column;flex:1}
-.proj .kind{display:inline-block;font-family:var(--font-head);font-weight:700;font-size:.85rem;border-radius:999px;padding:1px 14px;color:#fff;width:fit-content;margin-bottom:8px}
-.proj h3{font-size:1.5rem;font-weight:900}
-.proj h3 small{display:block;font-size:.85rem;font-weight:700;color:var(--ink)}
-.proj .desc{color:var(--ink);font-size:.96rem;margin:10px 0 14px}
-.proj .chips{list-style:none;margin:0 0 14px;padding:0;display:flex;flex-wrap:wrap;gap:6px}
-.proj .chips li{border-radius:999px;padding:2px 12px;font-family:var(--font-head);font-weight:700;font-size:.85rem}
-.proj .status{border-radius:12px;padding:10px 14px;font-size:.9rem;margin-bottom:18px;line-height:1.6}
-.proj .status b{font-family:var(--font-head)}
-.proj .more{margin-top:auto;display:flex;align-items:center;justify-content:center;gap:8px;min-height:54px;border-radius:999px;color:#fff;text-decoration:none;font-family:var(--font-head);font-weight:700;font-size:1.02rem;padding:10px 20px;text-align:center}
-.tn .kind,.tn .more{background:var(--tn)}
-.tn .more:hover{background:var(--tn-deep)}
-.tn .chips li,.tn .status{background:var(--tn-soft);color:var(--tn-deep)}
-.pb .kind,.pb .more{background:var(--pb)}
-.pb .more:hover{background:var(--pb-deep)}
-.pb .chips li,.pb .status{background:var(--pb-soft);color:var(--pb-deep)}
-@media(min-width:820px){.projects{grid-template-columns:1fr 1fr}}
+.projects{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:52px}
+.proj{background:#fff;color:var(--navy);display:flex;flex-direction:column;transition:transform .35s}
+.proj:hover{transform:translateY(-6px)}
+.art{position:relative;height:260px;overflow:hidden}
+.proj.tn .art{background:linear-gradient(135deg,#FF2D55 0%,#B80C36 100%)}
+.proj.pb .art{background:linear-gradient(135deg,#00B2B2 0%,#00606C 100%)}
+.art::before{content:"";position:absolute;inset:-40% -10%;background:repeating-linear-gradient(90deg,transparent 0 118px,rgba(255,255,255,.26) 118px 120px),linear-gradient(transparent 49.6%,rgba(255,255,255,.26) 49.6% 50.4%,transparent 50.4%);transform:perspective(600px) rotateX(58deg) rotateZ(-14deg)}
+.art::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(5,11,22,.45))}
+.art .bigen{position:absolute;left:26px;bottom:10px;z-index:1;font:700 clamp(3.6rem,7.4vw,6rem)/1 var(--en);text-transform:uppercase;color:transparent;-webkit-text-stroke:1.5px #fff;letter-spacing:.01em}
+.art .yr{position:absolute;right:22px;top:20px;z-index:1;font:700 .85rem/1 var(--en);letter-spacing:.34em;color:#fff}
+.proj .body{display:flex;flex-direction:column;align-items:flex-start;flex:1;padding:34px 34px 38px}
+.kind{font-weight:900;font-size:.76rem;letter-spacing:.14em;color:#fff;padding:5px 12px;line-height:1.5}
+.tn .kind{background:var(--pink-d)}.pb .kind{background:var(--teal-d)}
+.proj h3{font-weight:900;font-size:1.65rem;line-height:1.3;margin-top:16px}
+.proj h3.e{font:700 2.8rem/1.05 var(--en);letter-spacing:.02em}
+.proj h3 small{display:block;font:700 .9rem/1.6 var(--jp);color:var(--mut);letter-spacing:.06em;margin-top:8px}
+.desc{margin-top:16px;color:var(--txt)}
+.proj .chips{margin-top:18px}
+.status{margin-top:20px;padding:14px 18px;background:var(--grey);border-left:4px solid var(--pink);font-size:.95rem;align-self:stretch}
+.pb .status{border-left-color:var(--teal)}
+.sp{flex:1;min-height:26px}
+.proj .btn{align-self:stretch}
+@media(max-width:860px){.projects{grid-template-columns:1fr}.art{height:200px}.proj .body{padding:28px 22px 30px}}
 
-/* news */
-.news{list-style:none;margin:0;padding:0;display:grid;gap:12px;max-width:760px}
-.news a{display:grid;grid-template-columns:1fr auto;gap:4px 12px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px;text-decoration:none;color:var(--navy)}
-.news a:hover{border-color:var(--navy)}
-.news .meta{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:.82rem;color:var(--ink)}
-.news .tag{font-family:var(--font-head);font-weight:700;color:#fff;border-radius:6px;padding:0 8px;line-height:1.7}
-.news .tag.t{background:var(--tn)}
-.news .tag.p{background:var(--pb)}
-.news strong{font-family:var(--font-head);font-size:1.02rem;line-height:1.5}
-.news .go{font-weight:700}
+/* news(旧サイトの LATEST NEWS) */
+#news .wrap{text-align:center}
+#news .eyebrow{justify-content:center}
+#news h2::after{margin-left:auto;margin-right:auto}
+.news{max-width:940px;margin:48px auto 0;text-align:left;border-top:2px solid var(--navy)}
+.news a{display:grid;grid-template-columns:270px 1fr auto;align-items:center;gap:20px;padding:26px 8px;min-height:44px;border-bottom:1px solid #C9D1DA;color:var(--navy);text-decoration:none;transition:transform .3s,color .3s}
+.news a:hover{transform:translateX(10px);color:var(--teal-d)}
+.news .meta{display:flex;flex-direction:row-reverse;justify-content:flex-end;align-items:center;gap:14px;font:700 1.15rem/1.3 var(--en);letter-spacing:.04em;color:var(--pink-d)}
+.tag{font:900 .72rem/1.5 var(--jp);letter-spacing:.08em;color:#fff;background:var(--navy);padding:4px 10px;white-space:nowrap}
+.news strong{font-weight:700;line-height:1.6}
+.news .go{font:500 1.4rem/1 var(--en);color:var(--pink-d)}
+@media(max-width:760px){.news a{grid-template-columns:1fr auto;gap:8px 14px}.news .meta{grid-column:1/-1}}
 
 /* partner */
-.partner{background:var(--navy);color:#fff}
-.partner .eyebrow{color:var(--sun)}
-.partner h2{color:#fff}
-.partner .lead{color:#e6eef4}
-.partner-box{background:#fff;color:var(--navy);border-radius:var(--radius);padding:22px 20px;max-width:620px}
-.partner-box p{font-size:.95rem;color:var(--ink)}
-.mailbtn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;margin-top:14px;padding:10px 22px;border-radius:999px;background:var(--sun);color:var(--navy);border:2px solid var(--navy);box-shadow:0 4px 0 var(--navy);text-decoration:none;font-family:var(--font-head);font-weight:700}
-.mailbtn:hover{transform:translateY(2px);box-shadow:0 2px 0 var(--navy)}
-.mail{display:block;font-weight:700;margin-top:14px;word-break:break-all}
-@media(max-width:480px){.mailbtn{width:100%}}
-
-/* sns */
-.sns{display:grid;gap:12px}
-.sns a{display:flex;align-items:center;gap:14px;background:#fff;border:2px solid var(--navy);border-radius:18px;padding:14px 18px;text-decoration:none;color:var(--navy);box-shadow:0 4px 0 var(--navy);min-height:68px}
-.sns a:hover{transform:translateY(2px);box-shadow:0 2px 0 var(--navy)}
-.sns svg{flex:none}
-.sns strong{display:block;font-family:var(--font-head);font-size:1.05rem;line-height:1.3}
-.sns div>span{display:block;font-size:.82rem;color:var(--ink);line-height:1.5}
-@media(min-width:820px){.sns{grid-template-columns:repeat(3,1fr)}}
-
-/* contact */
-.contact{background:linear-gradient(180deg,#fff6d8,#ffeab0)}
-.contact-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px 20px;max-width:620px}
-.contact-box p{color:var(--ink);font-size:.95rem}
-
-/* footer */
-footer{background:var(--navy);color:#fff;padding:36px 0 44px;font-size:.88rem}
-footer a{color:#fff}
-footer .fname{font-family:var(--font-head);font-weight:900;font-size:1.1rem}
-footer .cols{display:grid;gap:18px;margin:18px 0}
-footer h3{font-size:.8rem;font-weight:700;opacity:.8;letter-spacing:.08em;margin-bottom:6px}
-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:6px}
-footer .copy{opacity:.85;margin-top:14px}
-@media(min-width:820px){footer .cols{grid-template-columns:repeat(3,1fr)}}
+.partner-box{margin-top:40px;display:flex;flex-wrap:wrap;align-items:center;gap:18px 30px}
+.partner-box{max-width:46em}
+.partner-box p{flex:0 0 100%;color:var(--pale)}
+.partner .mail{color:#fff;margin-top:0;font-size:clamp(1.05rem,3.6vw,1.5rem)}
+.partner .mail:hover{color:var(--pink)}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">本文へ移動</a>
-
-<header class="site-header">
+<header class="hd">
   <div class="wrap">
     <a class="brand" href="#top" aria-label="OSL トップへ">
-      <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="16.5" fill="#ffd447" stroke="#12304a" stroke-width="2"/><path d="M4 21c4-3 7 3 11 0s7 3 11 0 5 1 7 0" fill="none" stroke="#12304a" stroke-width="2.5" stroke-linecap="round"/><path d="M6 27c3-2 6 2 9 0s6 2 9 0 4 1 6 0" fill="none" stroke="#08707c" stroke-width="2.5" stroke-linecap="round"/><circle cx="18" cy="12" r="4" fill="#c23b22"/></svg>
-      <span>OSL<small>Okinawa Sports Link</small></span>
+      <span class="wm"><b>OSL</b><small>OKINAWA SPORTS LINK</small></span>
     </a>
     <nav class="nav" aria-label="ページ内メニュー">
       <a href="#values">大切にしていること</a>
       <a href="#projects">プロジェクト</a>
       <a href="#news">お知らせ</a>
+      <a href="#faq">よくある質問</a>
       <a href="#partner">パートナー募集</a>
       <a href="#contact">問い合わせ</a>
     </nav>
-    <a class="head-cta" href="#projects">大会を見る</a>
+    <a class="hd-cta" href="#projects">大会を見る</a>
+    <details class="menu">
+      <summary aria-label="メニュー"><i></i></summary>
+      <nav class="panel" aria-label="ページ内メニュー(スマホ)">
+        <a href="#values"><span class="en">01</span>大切にしていること</a>
+        <a href="#projects"><span class="en">02</span>プロジェクト</a>
+        <a href="#news"><span class="en">03</span>お知らせ</a>
+        <a href="#faq"><span class="en">04</span>よくある質問</a>
+        <a href="#partner"><span class="en">05</span>パートナー募集</a>
+        <a href="#sns"><span class="en">06</span>SNS</a>
+        <a href="#contact"><span class="en">07</span>問い合わせ</a>
+        <div class="sw">
+          <a class="t" href="haisai-cup.html">テニス</a>
+          <a class="p" href="pickleball/">ピックルボール</a>
+        </div>
+      </nav>
+    </details>
   </div>
 </header>
 
@@ -207,51 +318,50 @@ footer .copy{opacity:.85;margin-top:14px}
 
 <!-- ===== ヒーロー ===== -->
 <div class="hero" id="top">
-  <div class="wrap">
-    <div>
-      <p class="badge"><i aria-hidden="true"></i>OKINAWA SPORTS LINK</p>
-      <h1><span>沖縄で、</span><span><span class="mark">だれもが主役</span>になれる</span><span>スポーツの大会を。</span></h1>
-      <p class="sub">OSL(Okinawa Sports Link)は、沖縄でスポーツの大会をひらくチームです。いまは、テニスとピックルボールの2つに取り組んでいます。</p>
-      <div class="btns">
-        <a class="btn btn-tn" href="haisai-cup.html">
-          <svg class="dot" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="16" fill="#d9ec4b" stroke="#12304a" stroke-width="2.5"/><path d="M6 8c7 4 7 16 0 20M30 8c-7 4-7 16 0 20" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/></svg>
-          <span><small>テニス</small>HAISAI CUP</span><span class="go" aria-hidden="true">→</span>
-        </a>
-        <a class="btn btn-pb" href="pickleball/">
-          <svg class="dot" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="16" fill="#ffd447" stroke="#12304a" stroke-width="2.5"/><g fill="#12304a"><circle cx="18" cy="9.5" r="2.2"/><circle cx="10.5" cy="15" r="2.2"/><circle cx="25.5" cy="15" r="2.2"/><circle cx="18" cy="18.5" r="2.2"/><circle cx="12.5" cy="24.5" r="2.2"/><circle cx="23.5" cy="24.5" r="2.2"/></g></svg>
-          <span><small>2027年4月スタート</small>ピックルボール</span><span class="go" aria-hidden="true">→</span>
-        </a>
-      </div>
+  <div class="hero-l">
+    <p class="hero-en" aria-hidden="true"><span>Okinawa</span><span>Sports</span><b>Link</b></p>
+    <h1><span>沖縄で、</span><span><i class="mark">だれもが主役</i><i>になれる</i></span><span>スポーツの大会を。</span></h1>
+    <p class="sub">OSL(Okinawa Sports Link)は、沖縄でスポーツの大会をひらくチームです。いまは、テニスとピックルボールの2つに取り組んでいます。</p>
+    <div class="gates">
+      <a class="gate t" href="haisai-cup.html">
+        <span><span class="lb">TENNIS<small>テニス</small></span><span class="nm e">HAISAI CUP</span></span>
+        <span class="arr" aria-hidden="true">→</span>
+      </a>
+      <a class="gate p" href="pickleball/">
+        <span><span class="lb">PICKLEBALL<small>2027年4月スタート</small></span><span class="nm">ピックルボール</span></span>
+        <span class="arr" aria-hidden="true">→</span>
+      </a>
     </div>
-    <figure class="hero-photo">
-      <img src="osl_sea.jpg" width="1024" height="519" alt="沖縄の青い海と白い砂浜、赤いハイビスカスの花">
-      <div class="balls" aria-hidden="true">
-        <svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="16" fill="#d9ec4b" stroke="#12304a" stroke-width="2.5"/><path d="M6 8c7 4 7 16 0 20M30 8c-7 4-7 16 0 20" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/></svg>
-        <svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="16" fill="#ffd447" stroke="#12304a" stroke-width="2.5"/><g fill="#12304a"><circle cx="18" cy="9.5" r="2.2"/><circle cx="10.5" cy="15" r="2.2"/><circle cx="25.5" cy="15" r="2.2"/><circle cx="18" cy="18.5" r="2.2"/><circle cx="12.5" cy="24.5" r="2.2"/><circle cx="23.5" cy="24.5" r="2.2"/></g></svg>
-      </div>
-    </figure>
   </div>
+  <figure class="hero-r">
+    <img src="osl_sea.jpg" width="1024" height="519" alt="沖縄の青い海と白い砂浜、赤いハイビスカスの花" fetchpriority="high">
+    <span class="hero-tag" aria-hidden="true">TENNIS × PICKLEBALL</span>
+  </figure>
 </div>
+<div class="ticker" aria-hidden="true"><div>
+  <span>PICKLEBALL | 2027年4月スタート(準備中)</span><span>TENNIS | 「HAISAI CUP: Origin Story」のエントリー受付は終了しました</span><span>OKINAWA SPORTS LINK</span><span>TENNIS × PICKLEBALL</span><span>PICKLEBALL | 2027年4月スタート(準備中)</span><span>TENNIS | 「HAISAI CUP: Origin Story」のエントリー受付は終了しました</span><span>OKINAWA SPORTS LINK</span><span>TENNIS × PICKLEBALL</span>
+</div></div>
 
 <!-- ===== 大切にしていること ===== -->
-<section id="values">
+<section id="values" class="sec">
   <div class="wrap">
-    <p class="eyebrow">私たちが大切にしていること</p>
+    <p class="eyebrow"><span class="no">01</span><span class="jp">私たちが大切にしていること</span></p>
+    <p class="ttl-en" aria-hidden="true">WHAT WE <span>VALUE</span></p>
     <h2>負けた人も、最後まで楽しめる大会へ。</h2>
     <p class="lead">決勝のころには、負けた人がもう帰っていて会場が静か。そんな大会を、私たちは少しさびしく感じてきました。だから、どの競技でも次の3つを大切にします。</p>
     <ul class="values">
-      <li>
-        <svg class="ico" viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="26" fill="#ffd447" stroke="#12304a" stroke-width="3"/><path d="M16 30a12 12 0 1 1 4 9" fill="none" stroke="#12304a" stroke-width="4" stroke-linecap="round"/><path d="M13 22l3 9 9-3" fill="none" stroke="#12304a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <li class="rv">
+        <span class="vno" aria-hidden="true">01</span>
         <h3>1回戦負けで終わらない</h3>
         <p>1回負けたらそこで終わり、にはしません。負けても次の試合がある形を、大会づくりの出発点にしています。</p>
       </li>
-      <li>
-        <svg class="ico" viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="26" fill="#bdebe8" stroke="#12304a" stroke-width="3"/><circle cx="18" cy="25" r="5" fill="#12304a"/><circle cx="38" cy="25" r="5" fill="#12304a"/><circle cx="28" cy="20" r="6" fill="#12304a"/><path d="M9 43c1-7 5-10 9-10 2 0 3 .5 4 1.200M47 43c-1-7-5-10-9-10-2 0-3 .5-4 1.200" fill="none" stroke="#12304a" stroke-width="4" stroke-linecap="round"/><path d="M17 45c1-9 6-13 11-13s10 4 11 13z" fill="#12304a"/></svg>
+      <li class="rv">
+        <span class="vno" aria-hidden="true">02</span>
         <h3>決勝まで、みんなで応援し合う</h3>
         <p>最後の試合こそ、たくさんの応援の中で。勝った人も負けた人も、最後までその場にいたくなる1日を目指します。</p>
       </li>
-      <li>
-        <svg class="ico" viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="26" fill="#ffc7b8" stroke="#12304a" stroke-width="3"/><path d="M28 12l4.700 9.600 10.600 1.500-7.700 7.500 1.800 10.500L28 36.200l-9.400 4.900 1.800-10.500-7.700-7.500 10.600-1.500z" fill="#12304a"/></svg>
+      <li class="rv">
+        <span class="vno" aria-hidden="true">03</span>
         <h3>誰もが主役になれる</h3>
         <p>経歴や実績は関係ありません。はじめての人も、ひさしぶりの人も、コートに立った人みんなが主役です。</p>
       </li>
@@ -260,33 +370,19 @@ footer .copy{opacity:.85;margin-top:14px}
 </section>
 
 <!-- ===== プロジェクト ===== -->
-<section id="projects" class="band">
+<section id="projects" class="sec dark">
   <div class="wrap">
-    <p class="eyebrow">プロジェクト</p>
+    <p class="eyebrow"><span class="no">02</span><span class="jp">プロジェクト</span></p>
+    <p class="ttl-en" aria-hidden="true">OUR <span>PROJECTS</span></p>
     <h2>2つの競技で、大会をつくっています。</h2>
     <p class="lead">大会ごとのくわしい内容は、それぞれの専用ページにまとめています。</p>
     <div class="projects">
 
-      <article class="proj tn">
-        <div class="art">
-          <svg viewBox="0 0 400 190" role="img" aria-label="テニスのラケットとボール、コートのイラスト">
-            <rect width="400" height="190" fill="#ffe9e2"/>
-            <rect x="0" y="128" width="400" height="62" fill="#e9836c"/>
-            <g stroke="#fff" stroke-width="4" fill="none"><path d="M0 150h400M130 128v62M270 128v62"/></g>
-            <g transform="rotate(28 150 95)">
-              <rect x="143" y="112" width="14" height="62" rx="6" fill="#12304a"/>
-              <path d="M150 112l-16-18M150 112l16-18" stroke="#12304a" stroke-width="6" stroke-linecap="round"/>
-              <ellipse cx="150" cy="60" rx="38" ry="46" fill="#fff" stroke="#12304a" stroke-width="7"/>
-              <g stroke="#12304a" stroke-width="1.500" opacity=".45"><path d="M126 30v60M138 20v80M150 16v88M162 20v80M174 30v60M116 44h68M113 60h74M116 76h68M124 92h52"/></g>
-            </g>
-            <circle cx="268" cy="72" r="34" fill="#d9ec4b" stroke="#12304a" stroke-width="5"/>
-            <path d="M243 50c14 8 14 36 0 44M293 50c-14 8-14 36 0 44" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
-            <g stroke="#12304a" stroke-width="4" stroke-linecap="round" opacity=".5"><path d="M318 46l14-8M324 72h18M318 98l14 8"/></g>
-          </svg>
-        </div>
+      <article class="proj tn rv">
+        <div class="art" aria-hidden="true"><span class="yr">OKINAWA</span><span class="bigen">Tennis</span></div>
         <div class="body">
           <span class="kind">テニス</span>
-          <h3>HAISAI CUP<small>ハイサイカップ</small></h3>
+          <h3 class="e">HAISAI CUP<small>ハイサイカップ</small></h3>
           <p class="desc">負けても試合が続く形式のテニス大会です。タイブレークの短い試合を、相手を変えながら何度も楽しめます。</p>
           <ul class="chips" aria-label="HAISAI CUP の特徴">
             <li>負けても試合が続く</li>
@@ -294,28 +390,13 @@ footer .copy{opacity:.85;margin-top:14px}
             <li>無限マッチング</li>
           </ul>
           <p class="status"><b>お知らせ:</b>「HAISAI CUP: Origin Story」(2026年7月26日)のエントリー受付は終了しました。</p>
-          <a class="more" href="haisai-cup.html">HAISAI CUP のページへ <span aria-hidden="true">→</span></a>
+          <span class="sp"></span>
+          <a class="btn" href="haisai-cup.html">HAISAI CUP のページへ <span class="arr" aria-hidden="true">→</span></a>
         </div>
       </article>
 
-      <article class="proj pb">
-        <div class="art">
-          <svg viewBox="0 0 400 190" role="img" aria-label="ピックルボールのパドルと穴のあいたボール、海のイラスト">
-            <rect width="400" height="190" fill="#e4f6f4"/>
-            <path d="M0 132c40-14 70 14 110 0s70 14 110 0 70 14 110 0 50 6 70 0v58H0z" fill="#5fcfd0"/>
-            <path d="M0 158c40-14 70 14 110 0s70 14 110 0 70 14 110 0 50 6 70 0v32H0z" fill="#08707c"/>
-            <g transform="rotate(-20 160 90)">
-              <rect x="150" y="118" width="20" height="54" rx="8" fill="#12304a"/>
-              <rect x="150" y="126" width="20" height="6" fill="#ffd447"/>
-              <rect x="150" y="140" width="20" height="6" fill="#ffd447"/>
-              <rect x="112" y="14" width="96" height="112" rx="32" fill="#ff8a6b" stroke="#12304a" stroke-width="6"/>
-              <rect x="126" y="28" width="68" height="84" rx="22" fill="none" stroke="#fff" stroke-width="3.500" opacity=".7"/>
-            </g>
-            <circle cx="272" cy="76" r="34" fill="#ffd447" stroke="#12304a" stroke-width="5"/>
-            <g fill="#12304a"><circle cx="272" cy="56" r="4.500"/><circle cx="254" cy="68" r="4.500"/><circle cx="290" cy="68" r="4.500"/><circle cx="272" cy="77" r="4.500"/><circle cx="259" cy="90" r="4.500"/><circle cx="285" cy="90" r="4.500"/></g>
-            <g stroke="#12304a" stroke-width="4" stroke-linecap="round" opacity=".5"><path d="M322 50l14-8M328 76h18M322 102l14 8"/></g>
-          </svg>
-        </div>
+      <article class="proj pb rv">
+        <div class="art" aria-hidden="true"><span class="yr">OKINAWA</span><span class="bigen">Pickleball</span></div>
         <div class="body">
           <span class="kind">ピックルボール</span>
           <h3>OSL ピックルボール<small>2027年4月スタート(準備中)</small></h3>
@@ -325,7 +406,8 @@ footer .copy{opacity:.85;margin-top:14px}
             <li>1人でも出やすい(予定)</li>
           </ul>
           <p class="status"><b>お知らせ:</b>2027年4月のスタートに向けて準備中です。くわしい内容は専用ページでお伝えします。</p>
-          <a class="more" href="pickleball/">ピックルボールのページへ <span aria-hidden="true">→</span></a>
+          <span class="sp"></span>
+          <a class="btn" href="pickleball/">ピックルボールのページへ <span class="arr" aria-hidden="true">→</span></a>
         </div>
       </article>
 
@@ -334,9 +416,10 @@ footer .copy{opacity:.85;margin-top:14px}
 </section>
 
 <!-- ===== お知らせ ===== -->
-<section id="news">
+<section id="news" class="sec">
   <div class="wrap">
-    <p class="eyebrow">お知らせ</p>
+    <p class="eyebrow"><span class="no">03</span><span class="jp">お知らせ</span></p>
+    <p class="ttl-en" aria-hidden="true">LATEST <span>NEWS</span></p>
     <h2>OSLからのお知らせ</h2>
     <ul class="news">
       <li>
@@ -357,37 +440,77 @@ footer .copy{opacity:.85;margin-top:14px}
   </div>
 </section>
 
-<!-- ===== パートナー募集 ===== -->
-<section id="partner" class="partner">
+<!-- ===== よくある質問 ===== -->
+<section id="faq" class="sec dark deep">
   <div class="wrap">
-    <p class="eyebrow">協賛・パートナー募集</p>
+    <p class="eyebrow"><span class="no">04</span><span class="jp">よくある質問</span></p>
+    <p class="ttl-en" aria-hidden="true">QUESTIONS <span>&amp; ANSWERS</span></p>
+    <h2>参加の前に、よくある質問</h2>
+    <p class="lead">支払いやキャンセルのきまりは、OSLの大会で共通です。</p>
+    <div class="faq">
+      <details open>
+        <summary><span class="q" aria-hidden="true">Q</span>参加費は、どうやって支払いますか?</summary>
+        <div class="a">銀行振込です。お申し込みから7日以内にお支払いください。振込の手数料は、ご負担をお願いします。参加費の金額は、それぞれの大会のページに書いています。</div>
+      </details>
+      <details>
+        <summary><span class="q" aria-hidden="true">Q</span>申し込んだあと、キャンセルできますか?お金は返ってきますか?</summary>
+        <div class="a">
+          <ul>
+            <li>開催日の7日前まで:全額返金します(返金の振込手数料はお客さまのご負担です)。</li>
+            <li>開催日の6日前から当日:返金はありません。代わりの方がご参加いただけます。</li>
+          </ul>
+        </div>
+      </details>
+      <details>
+        <summary><span class="q" aria-hidden="true">Q</span>雨などで大会が中止になったら、どうなりますか?</summary>
+        <div class="a">雨天や主催者の都合で中止になったときは、全額返金します。返金の振込手数料は主催者が負担します。</div>
+      </details>
+      <details>
+        <summary><span class="q" aria-hidden="true">Q</span>1人でも出られますか?</summary>
+        <div class="a">ピックルボールの大会は、1人でも申し込める形にする方向で準備しています(予定)。決まりしだい、<a href="pickleball/">ピックルボールのページ</a>でお知らせします。</div>
+      </details>
+      <details>
+        <summary><span class="q" aria-hidden="true">Q</span>わからないことは、どこに聞けばいいですか?</summary>
+        <div class="a">メールでご連絡ください。<a href="mailto:okinawa.sports.link@gmail.com">okinawa.sports.link@gmail.com</a><br>大会のお知らせは、<a href="https://www.instagram.com/okinawa_sports_link/" target="_blank" rel="noopener">Instagram</a> と <a href="https://x.com/osl_okinawa" target="_blank" rel="noopener">X</a> でもお伝えしています。</div>
+      </details>
+    </div>
+    <p class="faq-note">※ 支払いとキャンセルの正式な表記は、<a href="tokushoho.html">特定商取引法に基づく表記</a>をご覧ください。</p>
+  </div>
+</section>
+
+<!-- ===== パートナー募集 ===== -->
+<section id="partner" class="sec dark partner">
+  <div class="wrap">
+    <p class="eyebrow"><span class="no">05</span><span class="jp">協賛・パートナー募集</span></p>
+    <p class="ttl-en" aria-hidden="true">BECOME A <span>PARTNER</span></p>
     <h2>大会を、いっしょにつくりませんか。</h2>
     <p class="lead">OSLでは、協賛・パートナーとして大会づくりに関わってくださる企業・お店・団体の方を募集しています。</p>
     <div class="partner-box">
       <p>「どんな関わり方ができる?」という段階のご相談で大丈夫です。まずはメールでお気軽にご連絡ください。</p>
-      <a class="mailbtn" href="mailto:okinawa.sports.link@gmail.com?subject=%E5%8D%94%E8%B3%9B%E3%83%BB%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC%E3%81%AE%E7%9B%B8%E8%AB%87">メールで相談する</a>
+      <a class="btn btn-sun" href="mailto:okinawa.sports.link@gmail.com?subject=%E5%8D%94%E8%B3%9B%E3%83%BB%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC%E3%81%AE%E7%9B%B8%E8%AB%87">メールで相談する <span class="arr" aria-hidden="true">→</span></a>
       <a class="mail" href="mailto:okinawa.sports.link@gmail.com">okinawa.sports.link@gmail.com</a>
     </div>
   </div>
 </section>
 
 <!-- ===== SNS ===== -->
-<section id="sns">
+<section id="sns" class="sec">
   <div class="wrap">
-    <p class="eyebrow">SNS</p>
+    <p class="eyebrow"><span class="no">06</span><span class="jp">SNS</span></p>
+    <p class="ttl-en" aria-hidden="true">FOLLOW <span>US</span></p>
     <h2>新しいお知らせは、SNSでも。</h2>
     <p class="lead">大会のお知らせは、このページとSNSでお伝えします。</p>
     <div class="sns">
       <a href="https://www.instagram.com/okinawa_sports_link/" target="_blank" rel="noopener">
-        <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect x="5" y="5" width="30" height="30" rx="9" fill="none" stroke="#12304a" stroke-width="3"/><circle cx="20" cy="20" r="7" fill="none" stroke="#12304a" stroke-width="3"/><circle cx="29" cy="11" r="2" fill="#12304a"/></svg>
+        <svg viewBox="0 0 40 40" aria-hidden="true"><rect x="5" y="5" width="30" height="30" rx="9" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="20" cy="20" r="7" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="29" cy="11" r="2" fill="currentColor"/></svg>
         <div><strong>Instagram <span class="ext" aria-hidden="true">↗</span></strong><span>@okinawa_sports_link</span></div>
       </a>
       <a href="https://x.com/osl_okinawa" target="_blank" rel="noopener">
-        <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><path d="M9 8l22 24M31 8L9 32" stroke="#12304a" stroke-width="4" stroke-linecap="round"/></svg>
+        <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M9 8l22 24M31 8L9 32" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg>
         <div><strong>X <span class="ext" aria-hidden="true">↗</span></strong><span>@osl_okinawa</span></div>
       </a>
       <a href="https://www.youtube.com/@okinawasportslink" target="_blank" rel="noopener">
-        <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect x="4" y="9" width="32" height="22" rx="7" fill="none" stroke="#12304a" stroke-width="3"/><path d="M17 15l9 5-9 5z" fill="#12304a"/></svg>
+        <svg viewBox="0 0 40 40" aria-hidden="true"><rect x="4" y="9" width="32" height="22" rx="7" fill="none" stroke="currentColor" stroke-width="3"/><path d="M17 15l9 5-9 5z" fill="currentColor"/></svg>
         <div><strong>YouTube <span class="ext" aria-hidden="true">↗</span></strong><span>@okinawasportslink</span></div>
       </a>
     </div>
@@ -395,9 +518,10 @@ footer .copy{opacity:.85;margin-top:14px}
 </section>
 
 <!-- ===== 問い合わせ ===== -->
-<section id="contact" class="contact">
+<section id="contact" class="sec sand">
   <div class="wrap">
-    <p class="eyebrow">問い合わせ</p>
+    <p class="eyebrow"><span class="no">07</span><span class="jp">問い合わせ</span></p>
+    <p class="ttl-en" aria-hidden="true">GET IN <span>TOUCH</span></p>
     <h2>お問い合わせ</h2>
     <div class="contact-box">
       <p>大会のこと、取材のこと、そのほかのご質問は、メールでご連絡ください。</p>
@@ -408,8 +532,10 @@ footer .copy{opacity:.85;margin-top:14px}
 
 </main>
 
-<footer>
+<div class="minsa" aria-hidden="true"></div>
+<footer class="ft">
   <div class="wrap">
+    <p class="big" aria-hidden="true">Okinawa<br>Sports <b>Link</b></p>
     <p class="fname">OSL(Okinawa Sports Link)</p>
     <p>沖縄でスポーツの大会をひらくチームです。</p>
     <div class="cols">
@@ -440,5 +566,18 @@ footer .copy{opacity:.85;margin-top:14px}
     <p class="copy">© Okinawa Sports Link</p>
   </div>
 </footer>
+<script>
+/* なくても全部読めます: (1)メニューのリンクを押したら閉じる (2)スクロールでふわっと出す */
+(function(){
+  document.querySelectorAll('.menu').forEach(function(m){
+    m.addEventListener('click',function(e){ if(e.target.closest('a')) m.removeAttribute('open'); });
+    document.addEventListener('keydown',function(e){ if(e.key==='Escape') m.removeAttribute('open'); });
+  });
+  if(!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  document.documentElement.classList.add('js');
+  var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }); },{rootMargin:'0px 0px -8% 0px'});
+  document.querySelectorAll('.rv').forEach(function(el){ io.observe(el); });
+})();
+</script>
 </body>
 </html>
