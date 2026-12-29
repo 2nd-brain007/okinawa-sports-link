@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>沖縄のピックルボール大会|OSL(Okinawa Sports Link)2027年4月スタート</title>
 <meta property="og:title" content="OSL ピックルボール|2027年4月スタート">
 <meta property="og:description" content="OSL(Okinawa Sports Link)が、はじめての人〜初中級の人向けのピックルボール大会を、沖縄で2027年4月から始めます。負けても試合が続く形(予定)、1人でも出やすい大会(予定)です。">
@@ -14,7 +14,7 @@
 <meta name="theme-color" content="#050B16">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@700;900&family=Noto+Sans+JP:wght@400;700;900&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@900&family=Noto+Sans+JP:wght@400;700;900&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
 <style>
 :root{--teal:#00B2B2;--teal-d:#007C7C;--pink:#FF2D55;--pink-d:#D9123C;--navy:#0A192F;--ink:#050B16;
 --grey:#F3F5F8;--line:#E1E6EC;--txt:#2A3648;--mut:#566275;--tbd:#C8102E;--pale:#DCE3EC;
@@ -487,6 +487,77 @@ var(--dot-d) 0 0/26px 26px,var(--base)}
 @media(max-width:560px){.sec::before{font-size:.58rem;letter-spacing:.14em;bottom:16px}.ft::before{font-size:.56rem;letter-spacing:.1em;left:20px;right:auto;top:20px}}
 @media(prefers-reduced-motion:reduce){.okibg i{animation:none!important}}
 /* === OKI-TECH BG END === */
+/* === MOBILE TYPE POLISH START ===  スマホの改行・文字組み・タップのしやすさ。文章は変えていない(<wbr>=文節の切れ目, .nb=段落の最後を1文字だけ残さない) */
+body{line-break:strict}
+h1,h2,h3,.lead,.hero .sub,.keys dd,.spec td,.spec caption,.refund tbody th,.refund small,.price-list li,.note,.lose li,.toc a span,.ph{word-break:keep-all;overflow-wrap:anywhere}
+.nb{white-space:nowrap}
+.btn{text-align:center}
+h1,h2,h3,.btn .ph,.toc a span{text-wrap:balance}
+.wrap{padding-left:max(clamp(20px,5vw,56px),env(safe-area-inset-left));padding-right:max(clamp(20px,5vw,56px),env(safe-area-inset-right))}
+.ttl-en{font-size:clamp(min(2.7rem,11.5vw),7.2vw,5.8rem);overflow-wrap:normal}
+.sec p a:not([class]),.sec .a a:not([class]),.sec .price-list a{padding:.65em 0}
+.cols a{min-width:44px}
+.toc a::before{flex:none}
+.ft{padding-bottom:max(36px,calc(env(safe-area-inset-bottom) + 24px))}
+.court svg text{font-family:var(--jp)}
+@supports(height:100dvh){.menu .panel{max-height:calc(100dvh - 72px)}}
+.menu .panel{padding-bottom:max(28px,calc(env(safe-area-inset-bottom) + 16px))}
+@media(max-width:900px){.facts h3 small{display:table;margin:8px 0 4px}}
+@media(max-width:600px){
+.hero-en{font-size:17.2vw;margin-bottom:26px}
+}
+@media(max-width:560px){
+@supports(height:100dvh){.menu .panel{max-height:calc(100dvh - 64px)}}
+.ticker{padding:14px 0}
+.ticker span{font-size:.9rem;margin-right:44px}
+.hero h1>span:first-child{display:block}
+.hero .sub{font-size:1.02rem;line-height:1.85}
+.keys dl>div{padding:20px 12px 22px 16px}
+.keys dl>div:nth-child(odd){padding-left:20px}
+.keys dt{font-size:.95rem;letter-spacing:.24em;gap:10px;margin-bottom:10px}
+.keys dd{font-size:1.06rem;line-height:1.5}
+.keys dd small{font-size:.86rem;margin-top:3px}
+.toc ul{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.toc a{display:flex;min-height:52px;padding:6px 10px;gap:8px;font-size:.9rem;line-height:1.35}
+.ttl-en{margin-bottom:22px}
+.sec h2{letter-spacing:.02em;line-height:1.5}
+.lead{margin-top:22px;font-size:1.03rem;line-height:1.85}
+.facts li{padding:22px 0}
+.facts h3{font-size:1.14rem;line-height:1.5}
+.facts p,.card p,.faq .a,.steps p,.items p{font-size:1rem;line-height:1.85}
+.note,.court figcaption,.faq-note,.legend li,.refund small{font-size:.94rem;line-height:1.75}
+.notice{font-size:1rem;line-height:1.8;padding:16px 18px}
+.court{padding:14px 12px 16px}
+.lose{margin-top:40px;padding:28px 20px 30px}
+.lose h3{font-size:1.14rem;line-height:1.5;gap:12px;align-items:flex-start}
+.lose h3::before{width:22px;margin-top:.7em}
+.card{padding:28px 22px 30px}
+.card h3{font-size:1.24rem;padding-right:3.4em}
+.spec{margin-top:48px}
+.spec caption{font-size:1.06rem;line-height:1.5}
+.spec th{width:5.8em;padding:14px 8px 14px 12px}
+.faq summary{padding:18px 16px;gap:12px;font-size:1.02rem;line-height:1.55}
+.faq .a{padding:0 18px 22px}
+.items{grid-template-columns:1fr;gap:10px;margin-top:38px}
+.items li{display:grid;grid-template-columns:50px 1fr;column-gap:14px;align-items:start;padding:20px 18px 22px}
+.items li::before{grid-row:1/span 2;margin:2px 0 0;font-size:2.3rem}
+.items h3,.items p{grid-column:2}
+.items h3{margin-bottom:2px}
+.items-sub{gap:10px;margin-top:10px}
+.items-sub>div{padding:16px 18px;line-height:1.8}
+.price-list{margin-top:28px}
+.price-list li{padding:14px 0 14px 24px;line-height:1.8}
+.steps{gap:12px;margin-top:38px}
+.steps li{padding:24px 20px 26px}
+.refund{margin-top:36px}
+.refund tbody th{width:37%}
+.refund thead th{letter-spacing:.12em}
+.sns{margin-top:36px;gap:12px}
+.sns a{padding:22px 20px;gap:16px}
+.contact-box{margin-top:34px;padding-top:26px}
+}
+@media(max-width:350px){.toc ul{grid-template-columns:1fr}.toc a{min-height:48px}}
+/* === MOBILE TYPE POLISH END === */
 </style>
 </head>
 <body class="t-pb">
@@ -540,13 +611,13 @@ var(--dot-d) 0 0/26px 26px,var(--base)}
     <p class="kicker"><i aria-hidden="true"></i>2027年4月スタート(準備中)</p>
     <p class="hero-en" aria-hidden="true"><span>Pickle</span><b>ball</b><small>OKINAWA 2027.04</small></p>
     <h1><span><span class="mark">はじめての人も</span></span><span>出やすい大会を、</span><span>沖縄で。</span></h1>
-    <p class="sub">OSL(Okinawa Sports Link)が、はじめての人〜初中級の人がメインの、気軽に出られる大会を始めます。</p>
+    <p class="sub">OSL(Okinawa Sports <span class="nb">Link)が、</span><wbr>はじめての人〜<wbr>初中級の人が<wbr>メインの、<wbr>気軽に出られる<wbr>大会を始めます。</p>
     <ul class="chips" aria-label="大会の特徴">
       <li>負けても終わらない(予定)</li>
       <li>1人でも出やすい(予定)</li>
     </ul>
     <div class="btns">
-      <a class="btn btn-sun" href="https://www.instagram.com/okinawa_sports_link/" target="_blank" rel="noopener">Instagramでお知らせを受け取る<span class="sr" aria-hidden="true">↗</span></a>
+      <a class="btn btn-sun" href="https://www.instagram.com/okinawa_sports_link/" target="_blank" rel="noopener"><span class="ph">Instagramで<wbr>お知らせを<wbr>受け取る</span><span class="sr" aria-hidden="true">↗</span></a>
       <a class="btn btn-line" href="#taikai">どんな大会?<span class="arr" aria-hidden="true">↓</span></a>
     </div>
   </div>
@@ -559,9 +630,9 @@ var(--dot-d) 0 0/26px 26px,var(--base)}
 <div class="keys">
   <div class="wrap">
     <dl>
-      <div><dt>WHEN<small>時期</small></dt><dd>2027年4月スタート</dd></div>
+      <div><dt>WHEN<small>時期</small></dt><dd>2027年4月<wbr>スタート</dd></div>
       <div><dt>WHERE<small>場所</small></dt><dd>沖縄県内 <span class="tbd">【未定】</span></dd></div>
-      <div><dt>WHO<small>対象</small></dt><dd>はじめての人〜初中級の人がメイン</dd></div>
+      <div><dt>WHO<small>対象</small></dt><dd>はじめての人〜<wbr>初中級の人が<wbr>メイン</dd></div>
       <div><dt>FEE<small>参加費</small></dt><dd>1人 2,000円<small>(1ペア 4,000円)</small></dd></div>
     </dl>
   </div>
@@ -572,14 +643,14 @@ var(--dot-d) 0 0/26px 26px,var(--base)}
   <div class="wrap">
     <p>このページの目次</p>
     <ul>
-      <li><a href="#about">ピックルボールって?</a></li>
-      <li><a href="#rules">ルール早わかり</a></li>
-      <li><a href="#taikai">こんな大会</a></li>
-      <li><a href="#faq">不安と答え</a></li>
-      <li><a href="#items">持ち物と服装</a></li>
-      <li><a href="#fee">参加費</a></li>
-      <li><a href="#entry">申し込みの流れ</a></li>
-      <li><a href="#cancel">キャンセルと返金</a></li>
+      <li><a href="#about"><span>ピックルボール<wbr>って?</span></a></li>
+      <li><a href="#rules"><span>ルール<wbr>早わかり</span></a></li>
+      <li><a href="#taikai"><span>こんな大会</span></a></li>
+      <li><a href="#faq"><span>不安と答え</span></a></li>
+      <li><a href="#items"><span>持ち物と<wbr>服装</span></a></li>
+      <li><a href="#fee"><span>参加費</span></a></li>
+      <li><a href="#entry"><span>申し込みの<wbr>流れ</span></a></li>
+      <li><a href="#cancel"><span>キャンセルと<wbr>返金</span></a></li>
     </ul>
   </div>
 </nav>
@@ -590,15 +661,15 @@ var(--dot-d) 0 0/26px 26px,var(--base)}
     <p class="eyebrow"><span class="no">01</span><span class="jp">30秒でわかる</span></p>
     <p class="ttl-en" aria-hidden="true">WHAT IS <span>PICKLEBALL?</span></p>
     <h2>ピックルボールって?</h2>
-    <p class="lead">テニスと卓球のあいだくらいのスポーツです。</p>
+    <p class="lead">テニスと<wbr>卓球の<wbr>あいだくらいの<wbr>スポーツです。</p>
     <div class="about-grid">
       <ul class="facts">
-        <li><span class="num" aria-hidden="true">1</span><div><h3>道具は2つ</h3><p>板みたいなラケット(パドル)と、穴のあいたプラスチックのボールを使います。</p></div></li>
-        <li><span class="num" aria-hidden="true">2</span><div><h3>コートは小さめ</h3><p>バドミントンのダブルスと同じ大きさ。体育館でも屋外のコートでもできます。</p></div></li>
-        <li><span class="num" aria-hidden="true">3</span><div><h3>ルールはかんたん</h3><p>はじめての人も、年配の人も、すぐに試合ができます。</p></div></li>
+        <li><span class="num" aria-hidden="true">1</span><div><h3>道具は2つ</h3><p>板みたいなラケット(パドル)と、穴のあいたプラスチックのボールを<span class="nb">使います。</span></p></div></li>
+        <li><span class="num" aria-hidden="true">2</span><div><h3>コートは小さめ</h3><p>バドミントンのダブルスと同じ大きさ。体育館でも屋外のコートでも<span class="nb">できます。</span></p></div></li>
+        <li><span class="num" aria-hidden="true">3</span><div><h3>ルールはかんたん</h3><p>はじめての人も、年配の人も、すぐに<span class="nb">試合ができます。</span></p></div></li>
       </ul>
       <figure class="court rv">
-        <svg viewBox="0 0 320 180" role="img" aria-label="ピックルボールのコートの図。まん中にネットがあり、大きさはバドミントンのダブルスのコートと同じ">
+        <svg viewBox="0 0 320 188" role="img" aria-label="ピックルボールのコートの図。まん中にネットがあり、大きさはバドミントンのダブルスのコートと同じ">
           <rect x="10" y="20" width="300" height="140" rx="4" fill="#19a0a8"/>
           <rect x="118" y="20" width="84" height="140" fill="#ff8a6b"/>
           <g stroke="#fff" stroke-width="3" fill="none">
@@ -606,10 +677,10 @@ var(--dot-d) 0 0/26px 26px,var(--base)}
             <path d="M118 20v140M202 20v140M10 90h108M202 90h108"/>
           </g>
           <path d="M160 12v156" stroke="#0A192F" stroke-width="5" stroke-linecap="round"/>
-          <text x="160" y="178" text-anchor="middle" font-size="11" font-weight="700" fill="#0A192F" font-family="sans-serif">ネット</text>
+          <text x="160" y="185" text-anchor="middle" font-size="15" font-weight="700" fill="#0A192F" font-family="sans-serif">ネット</text>
           <circle cx="250" cy="60" r="8" fill="#ffd23f" stroke="#0A192F" stroke-width="2"/>
         </svg>
-        <figcaption>コートの図。バドミントンのダブルスと同じ大きさです。</figcaption>
+        <figcaption>コートの図。バドミントンのダブルスと同じ<span class="nb">大きさです。</span></figcaption>
       </figure>
     </div>
   </div>
@@ -620,15 +691,15 @@ var(--dot-d) 0 0/26px 26px,var(--base)}
   <div class="wrap">
     <p class="eyebrow"><span class="no">02</span><span class="jp">ルール早わかり</span></p>
     <p class="ttl-en" aria-hidden="true">5 BASIC <span>RULES</span></p>
-    <h2>まずは、この5つだけ。</h2>
-    <p class="lead">ピックルボールの一般的な基本ルールです。これだけ知っていれば、試合ができます。</p>
+    <h2>まずは、<wbr>この5つだけ。</h2>
+    <p class="lead">ピックルボールの<wbr>一般的な<wbr>基本ルールです。<wbr>これだけ<wbr>知っていれば、<wbr>試合が<wbr>できます。</p>
     <div class="rules-grid">
       <ol class="facts">
-        <li><span class="num" aria-hidden="true">1</span><div><h3>サーブは下から</h3><p>サーブは、腰より低いところで、下から上へふって打ちます。ななめ向かいのコートに入れます。</p></div></li>
-        <li><span class="num" aria-hidden="true">2</span><div><h3>はじめの2球は、バウンドさせてから <small>ツーバウンスルール</small></h3><p>サーブを受ける人は、1回バウンドさせてから返します。サーブをした側も、返ってきたボールを1回バウンドさせてから打ちます。そのあとは、ノーバウンドで打ってもOKです。</p></div></li>
-        <li><span class="num" aria-hidden="true">3</span><div><h3>キッチンでは、ノーバウンドで打たない <small>ノンボレーゾーン</small></h3><p>ネットの近く(両側に約2.1mずつ)を「キッチン」と呼びます。この中に立って、ノーバウンドで打つこと(ボレー)はできません。バウンドしたボールなら、中に入って打てます。</p></div></li>
-        <li><span class="num" aria-hidden="true">4</span><div><h3>点が入るのは、サーブ側だけ</h3><p>ラリーに勝って点が入るのは、サーブをした側だけです。受ける側が勝ったときは、点は入らず、サーブの番が移ります。</p></div></li>
-        <li><span class="num" aria-hidden="true">5</span><div><h3>ふつうは11点先取・2点差</h3><p>先に11点をとったほうの勝ちです。ただし、2点の差がつくまで続けます。</p></div></li>
+        <li><span class="num" aria-hidden="true">1</span><div><h3>サーブは下から</h3><p>サーブは、腰より低いところで、下から上へふって打ちます。ななめ向かいのコートに<span class="nb">入れます。</span></p></div></li>
+        <li><span class="num" aria-hidden="true">2</span><div><h3>はじめの2球は、<wbr>バウンドさせてから <small>ツーバウンスルール</small></h3><p>サーブを受ける人は、1回バウンドさせてから返します。サーブをした側も、返ってきたボールを1回バウンドさせてから打ちます。そのあとは、ノーバウンドで打っても<span class="nb">OKです。</span></p></div></li>
+        <li><span class="num" aria-hidden="true">3</span><div><h3>キッチンでは、<wbr>ノーバウンドで<wbr>打たない <small>ノンボレーゾーン</small></h3><p>ネットの近く(両側に約2.1mずつ)を「キッチン」と呼びます。この中に立って、ノーバウンドで打つこと(ボレー)はできません。バウンドしたボールなら、中に入って<span class="nb">打てます。</span></p></div></li>
+        <li><span class="num" aria-hidden="true">4</span><div><h3>点が入るのは、<wbr>サーブ側だけ</h3><p>ラリーに勝って点が入るのは、サーブをした側だけです。受ける側が勝ったときは、点は入らず、サーブの番が<span class="nb">移ります。</span></p></div></li>
+        <li><span class="num" aria-hidden="true">5</span><div><h3>ふつうは<wbr>11点先取・<wbr>2点差</h3><p>先に11点をとったほうの勝ちです。ただし、2点の差がつくまで<span class="nb">続けます。</span></p></div></li>
       </ol>
       <figure class="court">
         <svg viewBox="0 0 340 236" role="img" aria-label="ピックルボールのコートの図。まん中のネットの両側にあるオレンジ色の部分がキッチン(ノンボレーゾーン)。サーブは、ななめ向かいのコートへ打つ">
@@ -640,34 +711,34 @@ var(--dot-d) 0 0/26px 26px,var(--base)}
           </g>
           <path d="M170 34v156" stroke="#0A192F" stroke-width="5" stroke-linecap="round"/>
           <g font-family="sans-serif" font-weight="700" fill="#0A192F" text-anchor="middle">
-            <text x="170" y="16" font-size="14">キッチン(ノンボレーゾーン)</text>
-            <text x="170" y="208" font-size="13">ネット</text>
-            <text x="170" y="228" font-size="12">← 約2.1m →← 約2.1m →</text>
+            <text x="170" y="17" font-size="17">キッチン(ノンボレーゾーン)</text>
+            <text x="170" y="209" font-size="16">ネット</text>
+            <text x="170" y="230" font-size="14">← 約2.1m →← 約2.1m →</text>
           </g>
           <path d="M146 22v18M194 22v18" stroke="#0A192F" stroke-width="2" stroke-linecap="round"/>
           <path d="M34 148L262 78" stroke="#0A192F" stroke-width="3" stroke-dasharray="7 6" fill="none" stroke-linecap="round"/>
           <path d="M262 78l-14-3M262 78l-9 11" stroke="#0A192F" stroke-width="3" stroke-linecap="round" fill="none"/>
           <circle cx="32" cy="149" r="8" fill="#ffd23f" stroke="#0A192F" stroke-width="2"/>
-          <g font-family="sans-serif" font-weight="700" fill="#fff" font-size="12">
-            <text x="46" y="170">サーブ</text>
-            <text x="228" y="64">ここに入れる</text>
+          <g font-family="sans-serif" font-weight="700" fill="#fff" font-size="15">
+            <text x="46" y="171">サーブ</text>
+            <text x="224" y="66">ここに入れる</text>
           </g>
         </svg>
         <ul class="legend">
-          <li><i style="background:#ff8a6b" aria-hidden="true"></i>オレンジ色のところがキッチン。ここではノーバウンドで打てません。</li>
-          <li><i style="background:#ffd23f" aria-hidden="true"></i>サーブは、ななめ向かいのコートへ。</li>
+          <li><i style="background:#ff8a6b" aria-hidden="true"></i><span class="ph">オレンジ色の<wbr>ところが<wbr>キッチン。<wbr>ここでは<wbr>ノーバウンドで<wbr>打てません。</span></li>
+          <li><i style="background:#ffd23f" aria-hidden="true"></i><span class="ph">サーブは、<wbr>ななめ向かいの<wbr>コートへ。</span></li>
         </ul>
       </figure>
     </div>
     <div class="lose rv">
-      <h3>こうなったら、相手のラリー勝ち</h3>
+      <h3>こうなったら、<wbr>相手の<wbr>ラリー勝ち</h3>
       <ul>
-        <li>ボールをネットにかけた</li>
-        <li>ボールがコートの外に落ちた</li>
-        <li>2回バウンドする前に返せなかった</li>
+        <li>ボールを<wbr>ネットにかけた</li>
+        <li>ボールが<wbr>コートの外に<wbr>落ちた</li>
+        <li>2回バウンドする前に<wbr>返せなかった</li>
       </ul>
     </div>
-    <p class="notice">ここに書いたのは、ピックルボールの一般的なルールです。大会のくわしいルールは当日説明します(予定)。</p>
+    <p class="notice">ここに書いたのは、ピックルボールの一般的なルールです。大会のくわしいルールは当日<span class="nb">説明します(予定)。</span></p>
   </div>
 </section>
 
@@ -676,37 +747,37 @@ var(--dot-d) 0 0/26px 26px,var(--base)}
   <div class="wrap">
     <p class="eyebrow"><span class="no">03</span><span class="jp">こんな大会です</span></p>
     <p class="ttl-en" aria-hidden="true">THE <span>TOURNAMENT</span></p>
-    <h2>「出てみたい」を、いちばん大事に。</h2>
-    <p class="lead">プロの大会ではありません。だれでも申し込める、草の根の小さな大会(草トー)です。強い人を決めるより、はじめての人が「また出たい」と思えることを大事にします。</p>
+    <h2><span class="nb">「出てみたい」を、</span><wbr>いちばん<wbr>大事に。</h2>
+    <p class="lead">プロの大会では<wbr>ありません。<wbr>だれでも<wbr>申し込める、<wbr>草の根の<wbr>小さな大会<wbr><span class="nb">(草トー)です。</span><wbr>強い人を<wbr>決めるより、<wbr>はじめての人が<wbr><span class="nb">「また出たい」と</span><wbr>思えることを<wbr>大事にします。</p>
     <div class="cards">
       <article class="card rv">
-        <h3>負けても終わらない(予定)</h3>
-        <p>1回負けたら帰る「勝ち抜き戦」にはせず、負けても次の試合がある形にする予定です。</p>
+        <h3>負けても<wbr>終わらない<wbr>(予定)</h3>
+        <p>1回負けたら帰る「勝ち抜き戦」にはせず、負けても次の試合がある形に<span class="nb">する予定です。</span></p>
         <span class="plan">くわしい形は予定・調整中</span>
       </article>
       <article class="card rv">
-        <h3>1人でも出やすい</h3>
-        <p>ペアの相手がいなくても出られる大会を目指しています。1人での申し込みを受ける方向で準備中です。</p>
+        <h3>1人でも<wbr>出やすい</h3>
+        <p>ペアの相手がいなくても出られる大会を目指しています。1人での申し込みを受ける方向で<span class="nb">準備中です。</span></p>
         <span class="plan">予定</span>
       </article>
     </div>
 
     <table class="spec">
-      <caption>第1回の概要(いま決まっていること)</caption>
+      <caption>第1回の概要<wbr>(いま決まっていること)</caption>
       <tbody>
-        <tr><th scope="row">対象</th><td>はじめての人〜初中級の人がメイン</td></tr>
-        <tr><th scope="row">時期</th><td>2027年4月スタート</td></tr>
+        <tr><th scope="row">対象</th><td>はじめての人〜<wbr>初中級の人が<wbr>メイン</td></tr>
+        <tr><th scope="row">時期</th><td>2027年4月<wbr>スタート</td></tr>
         <tr><th scope="row">場所</th><td>沖縄県内 <span class="tbd">【未定】</span></td></tr>
-        <tr><th scope="row">参加費</th><td>1人 2,000円(1ペア 4,000円)</td></tr>
+        <tr><th scope="row">参加費</th><td>1人 2,000円<wbr><span class="nb">(1ペア 4,000円)</span></td></tr>
         <tr><th scope="row">大会名</th><td><span class="tbd">【未定】</span></td></tr>
         <tr><th scope="row">日時</th><td><span class="tbd">【未定】</span></td></tr>
         <tr><th scope="row">試合形式</th><td><span class="tbd">【未定】</span></td></tr>
         <tr><th scope="row">定員</th><td><span class="tbd">【未定】</span></td></tr>
-        <tr><th scope="row">申込方法</th><td><span class="tbd">【未定】</span> 受付開始はInstagramでお知らせします</td></tr>
+        <tr><th scope="row">申込方法</th><td><span class="tbd">【未定】</span> 受付開始は<wbr>Instagramで<wbr>お知らせします</td></tr>
         <tr><th scope="row">運営</th><td>OSL(Okinawa Sports Link)</td></tr>
       </tbody>
     </table>
-    <p class="note">※ 【未定】のところは、決まりしだいこのページとInstagramでお知らせします。</p>
+    <p class="note">※ 【未定】の<wbr>ところは、<wbr>決まりしだい<wbr>このページと<wbr>Instagramで<wbr>お知らせします。</p>
   </div>
 </section>
 
@@ -715,28 +786,28 @@ var(--dot-d) 0 0/26px 26px,var(--base)}
   <div class="wrap">
     <p class="eyebrow"><span class="no">04</span><span class="jp">よくある不安と答え</span></p>
     <p class="ttl-en" aria-hidden="true">QUESTIONS <span>&amp; ANSWERS</span></p>
-    <h2>「大会はまだ早いかも」と思う人へ</h2>
-    <p class="lead">不安になりそうなことを、先に書いておきます。「予定」と書いたものは、いま準備している内容です。</p>
+    <h2>「大会は<wbr><span class="nb">まだ早いかも」と</span><wbr>思う人へ</h2>
+    <p class="lead">不安に<wbr>なりそうなことを、<wbr>先に<wbr>書いておきます。<wbr><span class="nb">「予定」と</span><wbr>書いたものは、<wbr>いま<wbr>準備している<wbr>内容です。</p>
     <div class="faq">
       <details open>
-        <summary><span class="q" aria-hidden="true">Q</span>下手で、迷惑をかけそうです。</summary>
-        <div class="a">はじめての人〜初中級の人がメインの大会です。近いレベルの人どうしで試合ができるように、申し込みのときにレベルを選べる形にする予定です。</div>
+        <summary><span class="q" aria-hidden="true">Q</span><span class="ph">下手で、<wbr>迷惑を<wbr>かけそうです。</span></summary>
+        <div class="a">はじめての人〜初中級の人がメインの大会です。近いレベルの人どうしで試合ができるように、申し込みのときにレベルを選べる形に<span class="nb">する予定です。</span></div>
       </details>
       <details>
-        <summary><span class="q" aria-hidden="true">Q</span>ペアの相手がいません。1人で行くのも気まずいです。</summary>
-        <div class="a">1人でも申し込める形にする方向で準備しています。当日、1人で来た人がぽつんとしないような受付の工夫も考えています(予定)。</div>
+        <summary><span class="q" aria-hidden="true">Q</span><span class="ph">ペアの相手が<wbr>いません。<wbr>1人で行くのも<wbr>気まずいです。</span></summary>
+        <div class="a">1人でも申し込める形にする方向で準備しています。当日、1人で来た人がぽつんとしないような受付の工夫も<span class="nb">考えています(予定)。</span></div>
       </details>
       <details>
-        <summary><span class="q" aria-hidden="true">Q</span>ルールや点の数え方が不安です。</summary>
-        <div class="a">試合の前に、ルールを説明する時間をとる予定です。わからないことは、当日いつでも運営に聞いてください。基本のルールは、このページの<a href="#rules">ルール早わかり</a>にまとめています。</div>
+        <summary><span class="q" aria-hidden="true">Q</span><span class="ph">ルールや<wbr>点の数え方が<wbr>不安です。</span></summary>
+        <div class="a">試合の前に、ルールを説明する時間をとる予定です。わからないことは、当日いつでも運営に聞いてください。基本のルールは、このページの<span class="nb"><a href="#rules">ルール早わかり</a>に</span><span class="nb">まとめています。</span></div>
       </details>
       <details>
-        <summary><span class="q" aria-hidden="true">Q</span>すぐ負けて、すぐ終わりませんか?</summary>
-        <div class="a">1回負けたら終わりの形にはせず、負けても試合が続く形にする予定です。何試合できるかなど、くわしい試合形式は <span class="tbd">【未定】</span> です。</div>
+        <summary><span class="q" aria-hidden="true">Q</span><span class="ph">すぐ負けて、<wbr>すぐ<wbr>終わりませんか?</span></summary>
+        <div class="a">1回負けたら終わりの形にはせず、負けても試合が続く形に<span class="nb">する予定です。</span>何試合できるかなど、くわしい試合形式は <span class="nb"><span class="tbd">【未定】</span> です。</span></div>
       </details>
       <details>
-        <summary><span class="q" aria-hidden="true">Q</span>道具を持っていません。</summary>
-        <div class="a">ボールは運営が用意する予定です。パドルの貸し出しができるかは <span class="tbd">【未定】</span> です。決まりしだいお知らせします。</div>
+        <summary><span class="q" aria-hidden="true">Q</span><span class="ph">道具を<wbr>持っていません。</span></summary>
+        <div class="a">ボールは運営が用意する予定です。パドルの貸し出しができるかは <span class="tbd">【未定】</span> です。決まりしだい<span class="nb">お知らせします。</span></div>
       </details>
     </div>
   </div>
@@ -747,27 +818,27 @@ var(--dot-d) 0 0/26px 26px,var(--base)}
   <div class="wrap">
     <p class="eyebrow"><span class="no">05</span><span class="jp">持ち物と服装</span></p>
     <p class="ttl-en" aria-hidden="true">WHAT TO <span>BRING</span></p>
-    <h2>いつもの運動のかっこうで大丈夫</h2>
-    <p class="lead">スポーツをするときの、一般的な目安です。</p>
+    <h2>いつもの<wbr>運動のかっこうで<wbr>大丈夫</h2>
+    <p class="lead">スポーツを<wbr>するときの、<wbr>一般的な<wbr>目安です。</p>
     <ul class="items">
       <li class="rv">
-        <h3>会場に合ったシューズ</h3><p>体育館か屋外かは、会場が決まりしだいお知らせします。</p>
+        <h3>会場に合った<wbr>シューズ</h3><p>体育館か屋外かは、会場が決まりしだい<span class="nb">お知らせします。</span></p>
       </li>
       <li class="rv">
-        <h3>動きやすい服</h3><p>Tシャツと短パンなど、運動できる服。</p>
+        <h3>動きやすい服</h3><p>Tシャツと短パンなど、<span class="nb">運動できる服。</span></p>
       </li>
       <li class="rv">
-        <h3>飲み物</h3><p>水やスポーツドリンク。多めにあると安心です。</p>
+        <h3>飲み物</h3><p>水やスポーツドリンク。多めにあると<span class="nb">安心です。</span></p>
       </li>
       <li class="rv">
         <h3>タオル</h3><p>汗をふくタオル。</p>
       </li>
     </ul>
     <div class="items-sub">
-      <div><b>パドル</b>貸し出しができるかは <span class="tbd">【未定】</span> です。決まりしだいお知らせします。</div>
+      <div><b>パドル</b>貸し出しができるかは <span class="tbd">【未定】</span> です。決まりしだい<span class="nb">お知らせします。</span></div>
       <div><b>ボール</b>運営が用意する予定です。</div>
     </div>
-    <p class="note">※ 会場は <span class="tbd">【未定】</span> です。会場が決まったら、持ち物もあらためてお知らせします。</p>
+    <p class="note">※ 会場は <span class="tbd">【未定】</span> です。<wbr>会場が<wbr>決まったら、<wbr>持ち物も<wbr>あらためて<wbr>お知らせします。</p>
   </div>
 </section>
 
@@ -776,14 +847,14 @@ var(--dot-d) 0 0/26px 26px,var(--base)}
   <div class="wrap">
     <p class="eyebrow"><span class="no">06</span><span class="jp">参加費</span></p>
     <p class="ttl-en" aria-hidden="true">ENTRY <span>FEE</span></p>
-    <h2>沖縄の大会の参加費</h2>
+    <h2>沖縄の大会の<wbr>参加費</h2>
     <div class="price-box">
       <p class="yen">2,000<small>円 / 1人</small></p>
       <p class="pair">1ペアなら 4,000円</p>
       <ul class="price-list">
-        <li>支払い方法:銀行振込(お申し込みから7日以内)</li>
-        <li>振込の手数料は、ご負担をお願いします</li>
-        <li>キャンセル・中止のときの扱い:<a href="#cancel">キャンセルと返金の表</a>をご覧ください</li>
+        <li>支払い方法:<wbr>銀行振込<wbr><span class="nb">(お申し込みから7日以内)</span></li>
+        <li>振込の手数料は、<wbr>ご負担を<wbr>お願いします</li>
+        <li>キャンセル・<wbr>中止のときの<wbr>扱い:<wbr><a href="#cancel">キャンセルと<wbr>返金の表</a>を<wbr>ご覧ください</li>
       </ul>
     </div>
   </div>
@@ -794,14 +865,14 @@ var(--dot-d) 0 0/26px 26px,var(--base)}
   <div class="wrap">
     <p class="eyebrow"><span class="no">07</span><span class="jp">申し込みから当日まで</span></p>
     <p class="ttl-en" aria-hidden="true">HOW TO <span>JOIN</span></p>
-    <h2>参加までの3ステップ</h2>
-    <p class="lead">まだ申し込みの受付は始まっていません。受付が始まったあとの流れです。</p>
+    <h2>参加までの<wbr>3ステップ</h2>
+    <p class="lead">まだ<wbr>申し込みの<wbr>受付は<wbr>始まっていません。<wbr>受付が<wbr>始まったあとの<wbr>流れです。</p>
     <ol class="steps h">
-      <li><h3>申し込む</h3><p>申込方法は <span class="tbd">【未定】</span> です。受付の開始といっしょに、Instagramでお知らせします。</p></li>
-      <li><h3>7日以内に、銀行振込で支払う</h3><p>お申し込みから7日以内に、参加費を銀行振込でお支払いください。振込の手数料は、ご負担をお願いします。</p></li>
-      <li><h3>当日、会場で受付</h3><p>受付の時間は <span class="tbd">【未定】</span> です。試合の前に、ルールを説明する時間をとる予定です。</p></li>
+      <li><h3>申し込む</h3><p>申込方法は <span class="tbd">【未定】</span> です。受付の開始といっしょに、Instagramで<span class="nb">お知らせします。</span></p></li>
+      <li><h3>7日以内に、<wbr>銀行振込で<wbr>支払う</h3><p>お申し込みから7日以内に、参加費を銀行振込でお支払いください。振込の手数料は、ご負担を<span class="nb">お願いします。</span></p></li>
+      <li><h3>当日、<wbr>会場で受付</h3><p>受付の時間は <span class="tbd">【未定】</span> です。試合の前に、ルールを説明する時間を<span class="nb">とる予定です。</span></p></li>
     </ol>
-    <p class="notice">申し込んだあとに都合が悪くなったときは、下の<a href="#cancel">キャンセルと返金</a>をご覧ください。</p>
+    <p class="notice">申し込んだあとに都合が悪くなったときは、下の<span class="nb"><a href="#cancel">キャンセルと返金</a>を</span><span class="nb">ご覧ください。</span></p>
   </div>
 </section>
 
@@ -810,19 +881,19 @@ var(--dot-d) 0 0/26px 26px,var(--base)}
   <div class="wrap">
     <p class="eyebrow"><span class="no">08</span><span class="jp">キャンセルと返金</span></p>
     <p class="ttl-en" aria-hidden="true">CANCEL <span>&amp; REFUND</span></p>
-    <h2>キャンセルと返金のきまり</h2>
-    <p class="lead">「いつ」キャンセルするかで、返金が変わります。</p>
+    <h2>キャンセルと<wbr>返金のきまり</h2>
+    <p class="lead">「いつ」<wbr>キャンセルするかで、<wbr>返金が<wbr>変わります。</p>
     <table class="refund">
       <thead>
         <tr><th scope="col">いつ</th><th scope="col">返金</th></tr>
       </thead>
       <tbody>
-        <tr><th scope="row">開催日の7日前まで</th><td><span class="yes">全額返金</span><small>返金の振込手数料は、お客さまのご負担です。</small></td></tr>
-        <tr><th scope="row">開催日の6日前から当日</th><td><span class="no">返金なし</span><small>代わりの方がご参加いただけます。</small></td></tr>
-        <tr><th scope="row">雨天や主催者の都合で中止</th><td><span class="yes">全額返金</span><small>返金の振込手数料は、主催者が負担します。</small></td></tr>
+        <tr><th scope="row">開催日の<wbr>7日前まで</th><td><span class="yes">全額返金</span><small>返金の<wbr>振込手数料は、<wbr>お客さまの<wbr>ご負担です。</small></td></tr>
+        <tr><th scope="row">開催日の<wbr>6日前から<wbr>当日</th><td><span class="no">返金なし</span><small>代わりの方が<wbr>ご参加<wbr>いただけます。</small></td></tr>
+        <tr><th scope="row">雨天や<wbr>主催者の<wbr>都合で<wbr>中止</th><td><span class="yes">全額返金</span><small>返金の<wbr>振込手数料は、<wbr>主催者が<wbr>負担します。</small></td></tr>
       </tbody>
     </table>
-    <p class="note">※ 正式な表記は<a href="../tokushoho.html">特定商取引法に基づく表記</a>をご覧ください。わからないことは、<a href="mailto:okinawa.sports.link@gmail.com">okinawa.sports.link@gmail.com</a> までどうぞ。</p>
+    <p class="note">※ 正式な表記は<wbr><a href="../tokushoho.html">特定商取引法に<wbr>基づく表記</a>を<wbr>ご覧ください。<wbr>わからないことは、<wbr><a href="mailto:okinawa.sports.link@gmail.com">okinawa.sports.link@gmail.com</a> までどうぞ。</p>
   </div>
 </section>
 
@@ -831,12 +902,12 @@ var(--dot-d) 0 0/26px 26px,var(--base)}
   <div class="wrap">
     <p class="eyebrow"><span class="no">09</span><span class="jp">スタートまでの流れ</span></p>
     <p class="ttl-en" aria-hidden="true">ROAD TO <span>2027.04</span></p>
-    <h2>2027年4月に向けて、準備しています</h2>
+    <h2>2027年4月に向けて、<wbr>準備しています</h2>
     <ol class="steps h">
-      <li><h3>準備中 <span class="now">いまここ</span></h3><p>会場さがしと、大会のルールづくりを進めています。</p></li>
-      <li><h3>第1回の日時・会場を発表</h3><p>時期は <span class="tbd">【未定】</span>。決まったらInstagramでお知らせします。</p></li>
-      <li><h3>申し込みの受付開始</h3><p>受付の開始と申込方法も、Instagramでお知らせします。</p></li>
-      <li><h3>2027年4月 スタート</h3><p>沖縄で、ピックルボールの大会を始めます。</p></li>
+      <li><h3>準備中 <span class="now">いまここ</span></h3><p>会場さがしと、大会のルールづくりを<span class="nb">進めています。</span></p></li>
+      <li><h3>第1回の<wbr>日時・会場を<wbr>発表</h3><p>時期は <span class="tbd">【未定】</span>。決まったらInstagramで<span class="nb">お知らせします。</span></p></li>
+      <li><h3>申し込みの<wbr>受付開始</h3><p>受付の開始と申込方法も、Instagramで<span class="nb">お知らせします。</span></p></li>
+      <li><h3>2027年4月 スタート</h3><p>沖縄で、ピックルボールの大会を<span class="nb">始めます。</span></p></li>
     </ol>
   </div>
 </section>
@@ -846,8 +917,8 @@ var(--dot-d) 0 0/26px 26px,var(--base)}
   <div class="wrap">
     <p class="eyebrow"><span class="no">10</span><span class="jp">お知らせを受け取る</span></p>
     <p class="ttl-en" aria-hidden="true">FOLLOW <span>US</span></p>
-    <h2>受付開始は、Instagramでお知らせします</h2>
-    <p class="lead">日時・会場・申込方法が決まったら、OSLのSNSでお知らせします。フォローして待っていてください。</p>
+    <h2>受付開始は、<wbr>Instagramで<wbr>お知らせします</h2>
+    <p class="lead">日時・<wbr>会場・<wbr>申込方法が<wbr>決まったら、<wbr>OSLのSNSで<wbr>お知らせします。<wbr>フォローして<wbr>待っていてください。</p>
     <div class="sns">
       <a href="https://www.instagram.com/okinawa_sports_link/" target="_blank" rel="noopener">
         <svg viewBox="0 0 40 40" aria-hidden="true"><rect x="5" y="5" width="30" height="30" rx="9" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="20" cy="20" r="7" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="29" cy="11" r="2" fill="currentColor"/></svg>
@@ -866,11 +937,11 @@ var(--dot-d) 0 0/26px 26px,var(--base)}
   <div class="wrap">
     <p class="eyebrow"><span class="no">11</span><span class="jp">問い合わせ</span></p>
     <p class="ttl-en" aria-hidden="true">GET IN <span>TOUCH</span></p>
-    <h2>わからないことは、メールでどうぞ</h2>
+    <h2>わからないことは、<wbr>メールでどうぞ</h2>
     <div class="contact-box">
-      <p>大会についての質問は、下のメールアドレスまでお送りください。</p>
+      <p class="ph">大会についての<wbr>質問は、<wbr>下の<wbr>メールアドレスまで<wbr>お送りください。</p>
       <a class="mail" href="mailto:okinawa.sports.link@gmail.com">okinawa.sports.link@gmail.com</a>
-      <p class="note">※ まだ申し込みの受付は始まっていません。</p>
+      <p class="note">※ まだ<wbr>申し込みの<wbr>受付は<wbr>始まっていません。</p>
     </div>
   </div>
 </section>
@@ -882,7 +953,7 @@ var(--dot-d) 0 0/26px 26px,var(--base)}
   <div class="wrap">
     <p class="big" aria-hidden="true">Okinawa<br>Sports <b>Link</b></p>
     <p class="fname">OSL(Okinawa Sports Link)</p>
-    <p>沖縄のピックルボール大会 2027年4月スタート</p>
+    <p class="ph">沖縄の<wbr>ピックルボール大会 <span class="nb">2027年4月スタート</span></p>
     <div class="cols">
       <div>
         <h3>プロジェクト</h3>
