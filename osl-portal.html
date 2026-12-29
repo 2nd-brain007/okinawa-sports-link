@@ -546,6 +546,118 @@ var(--shore) left bottom/max(100%,900px) var(--sh) no-repeat,
 linear-gradient(180deg,#BFF3EE 0,#BDEBF6 38%,#B5E3F6 62%,#BFF3EE 100%)}
 }
 /* === BRIGHT-BEACH END === */
+
+/* === TECH-LINES START ===  海と砂浜の上に足した、テクノロジー感の細い線。すべて自作のSVG/CSS。色・写真・文章は変えていない。
+   海=等深線・緯度経度のマス目・ソナー / 砂浜=測量の目盛り・寸法線・回路の線 / 見出し=角括弧と SEC ラベル・目盛りつき区切り線 / 波打ちぎわ=走る点線とデータの波形
+   線は余白・帯・背景の端だけ(本文の文字の後ろには置かない)。この START〜END と、class が tl- で始まる空要素を消せば元に戻る */
+:root{--tl:rgba(14,143,168,.85);--tl-w:rgba(255,255,255,.85);
+--tl-sh:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1440' height='132' viewBox='0 0 1440 132' preserveAspectRatio='none'%3E%3Cg fill='none' stroke-linecap='round'%3E%3Cpath d='M0 72.4L36 67.7L72 64.0L108 62.6L144 63.7L180 66.4L216 69.2L252 71.0L288 71.5L324 71.8L360 72.9L396 75.6L432 79.6L468 83.5L504 85.8L540 85.5L576 82.8L612 79.1L648 75.9L684 74.0L720 73.5L756 73.1L792 71.7L828 69.0L864 65.6L900 62.9L936 62.3L972 64.3L1008 68.2L1044 72.5L1080 75.7L1116 77.2L1152 77.4L1188 77.7L1224 78.9L1260 81.2L1296 83.8L1332 85.0L1368 83.9L1404 80.4L1440 75.6' transform='translate(0 -7)' stroke='%230E8FA8' stroke-opacity='.95' stroke-width='1.4' stroke-dasharray='1 6' vector-effect='non-scaling-stroke'/%3E%3Cpath d='M72 52.0v10M144 51.7v10M288 59.5v10M360 60.9v10M432 67.6v10M504 73.8v10M576 70.8v10M648 63.9v10M720 61.5v10M792 59.7v10M864 53.6v10M1008 56.2v10M1080 63.7v10M1152 65.4v10M1224 66.9v10M1296 71.8v10M1368 71.9v10' stroke='%230E8FA8' stroke-opacity='.9' stroke-width='1' vector-effect='non-scaling-stroke'/%3E%3Cpath d='M207 62.2h18M216 53.2v18M927 55.3h18M936 46.3v18' stroke='%230E8FA8' stroke-width='1.2' vector-effect='non-scaling-stroke'/%3E%3Cpath d='M0 11q12.0 -8 24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0' stroke='%230E8FA8' stroke-opacity='.95' stroke-width='1.3' vector-effect='non-scaling-stroke'/%3E%3Cpath d='M0 21h1440' stroke='%230E8FA8' stroke-opacity='.8' stroke-width='1' stroke-dasharray='1 11' vector-effect='non-scaling-stroke'/%3E%3C/g%3E%3Cellipse cx='216' cy='62.2' rx='3.4' ry='3' fill='%23FF2D55'/%3E%3Cellipse cx='936' cy='55.3' rx='3.4' ry='3' fill='%23FF2D55'/%3E%3C/svg%3E");
+--tl-sh-up:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1440' height='132' viewBox='0 0 1440 132' preserveAspectRatio='none'%3E%3Cg transform='translate(0 132) scale(1 -1)'%3E%3Cg fill='none' stroke-linecap='round'%3E%3Cpath d='M0 72.4L36 67.7L72 64.0L108 62.6L144 63.7L180 66.4L216 69.2L252 71.0L288 71.5L324 71.8L360 72.9L396 75.6L432 79.6L468 83.5L504 85.8L540 85.5L576 82.8L612 79.1L648 75.9L684 74.0L720 73.5L756 73.1L792 71.7L828 69.0L864 65.6L900 62.9L936 62.3L972 64.3L1008 68.2L1044 72.5L1080 75.7L1116 77.2L1152 77.4L1188 77.7L1224 78.9L1260 81.2L1296 83.8L1332 85.0L1368 83.9L1404 80.4L1440 75.6' transform='translate(0 -7)' stroke='%230E8FA8' stroke-opacity='.95' stroke-width='1.4' stroke-dasharray='1 6' vector-effect='non-scaling-stroke'/%3E%3Cpath d='M72 52.0v10M144 51.7v10M288 59.5v10M360 60.9v10M432 67.6v10M504 73.8v10M576 70.8v10M648 63.9v10M720 61.5v10M792 59.7v10M864 53.6v10M1008 56.2v10M1080 63.7v10M1152 65.4v10M1224 66.9v10M1296 71.8v10M1368 71.9v10' stroke='%230E8FA8' stroke-opacity='.9' stroke-width='1' vector-effect='non-scaling-stroke'/%3E%3Cpath d='M207 62.2h18M216 53.2v18M927 55.3h18M936 46.3v18' stroke='%230E8FA8' stroke-width='1.2' vector-effect='non-scaling-stroke'/%3E%3Cpath d='M0 11q12.0 -8 24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0' stroke='%230E8FA8' stroke-opacity='.95' stroke-width='1.3' vector-effect='non-scaling-stroke'/%3E%3Cpath d='M0 21h1440' stroke='%230E8FA8' stroke-opacity='.8' stroke-width='1' stroke-dasharray='1 11' vector-effect='non-scaling-stroke'/%3E%3C/g%3E%3Cellipse cx='216' cy='62.2' rx='3.4' ry='3' fill='%23FF2D55'/%3E%3Cellipse cx='936' cy='55.3' rx='3.4' ry='3' fill='%23FF2D55'/%3E%3C/g%3E%3C/svg%3E");
+--tl-sh-w:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1440' height='132' viewBox='0 0 1440 132' preserveAspectRatio='none'%3E%3Cg fill='none' stroke-linecap='round'%3E%3Cpath d='M0 72.4L36 67.7L72 64.0L108 62.6L144 63.7L180 66.4L216 69.2L252 71.0L288 71.5L324 71.8L360 72.9L396 75.6L432 79.6L468 83.5L504 85.8L540 85.5L576 82.8L612 79.1L648 75.9L684 74.0L720 73.5L756 73.1L792 71.7L828 69.0L864 65.6L900 62.9L936 62.3L972 64.3L1008 68.2L1044 72.5L1080 75.7L1116 77.2L1152 77.4L1188 77.7L1224 78.9L1260 81.2L1296 83.8L1332 85.0L1368 83.9L1404 80.4L1440 75.6' transform='translate(0 -7)' stroke='%230E8FA8' stroke-opacity='.95' stroke-width='1.4' stroke-dasharray='1 6' vector-effect='non-scaling-stroke'/%3E%3Cpath d='M72 52.0v10M144 51.7v10M288 59.5v10M360 60.9v10M432 67.6v10M504 73.8v10M576 70.8v10M648 63.9v10M720 61.5v10M792 59.7v10M864 53.6v10M1008 56.2v10M1080 63.7v10M1152 65.4v10M1224 66.9v10M1296 71.8v10M1368 71.9v10' stroke='%230E8FA8' stroke-opacity='.9' stroke-width='1' vector-effect='non-scaling-stroke'/%3E%3Cpath d='M207 62.2h18M216 53.2v18M927 55.3h18M936 46.3v18' stroke='%230E8FA8' stroke-width='1.2' vector-effect='non-scaling-stroke'/%3E%3Cpath d='M0 11q12.0 -8 24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0t24.0 0' stroke='%23fff' stroke-opacity='.95' stroke-width='1.3' vector-effect='non-scaling-stroke'/%3E%3Cpath d='M0 21h1440' stroke='%23fff' stroke-opacity='.8' stroke-width='1' stroke-dasharray='1 11' vector-effect='non-scaling-stroke'/%3E%3C/g%3E%3Cellipse cx='216' cy='62.2' rx='3.4' ry='3' fill='%23FF2D55'/%3E%3Cellipse cx='936' cy='55.3' rx='3.4' ry='3' fill='%23FF2D55'/%3E%3C/svg%3E");
+--tl-sonar-w:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200' viewBox='0 0 200 200'%3E%3Cg fill='none' stroke='%23fff' stroke-opacity='.92' stroke-width='1.2'%3E%3Ccircle cx='100' cy='100' r='96'/%3E%3Ccircle cx='100' cy='100' r='72' stroke-dasharray='2 5'/%3E%3Ccircle cx='100' cy='100' r='48'/%3E%3Ccircle cx='100' cy='100' r='24' stroke-dasharray='2 5'/%3E%3Cpath d='M0 100h200M100 0v200' stroke-width='1'/%3E%3Cpath d='M196.0 100.0L190.0 100.0M194.5 116.7L191.6 116.1M190.2 132.8L187.4 131.8M183.1 148.0L177.9 145.0M173.5 161.7L171.2 159.8M161.7 173.5L159.8 171.2M148.0 183.1L145.0 177.9M132.8 190.2L131.8 187.4M116.7 194.5L116.1 191.6M100.0 196.0L100.0 190.0M83.3 194.5L83.9 191.6M67.2 190.2L68.2 187.4M52.0 183.1L55.0 177.9M38.3 173.5L40.2 171.2M26.5 161.7L28.8 159.8M16.9 148.0L22.1 145.0M9.8 132.8L12.6 131.8M5.5 116.7L8.4 116.1M4.0 100.0L10.0 100.0M5.5 83.3L8.4 83.9M9.8 67.2L12.6 68.2M16.9 52.0L22.1 55.0M26.5 38.3L28.8 40.2M38.3 26.5L40.2 28.8M52.0 16.9L55.0 22.1M67.2 9.8L68.2 12.6M83.3 5.5L83.9 8.4M100.0 4.0L100.0 10.0M116.7 5.5L116.1 8.4M132.8 9.8L131.8 12.6M148.0 16.9L145.0 22.1M161.7 26.5L159.8 28.8M173.5 38.3L171.2 40.2M183.1 52.0L177.9 55.0M190.2 67.2L187.4 68.2M194.5 83.3L191.6 83.9'/%3E%3C/g%3E%3Ccircle cx='138' cy='62' r='3' fill='%23FF2D55'/%3E%3Ccircle cx='138' cy='62' r='7.5' fill='none' stroke='%23FF2D55' stroke-width='1.2'/%3E%3Ccircle cx='66' cy='128' r='2' fill='%23fff'/%3E%3C/svg%3E");
+--tl-sonar:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200' viewBox='0 0 200 200'%3E%3Cg fill='none' stroke='%230E8FA8' stroke-opacity='.9' stroke-width='1.2'%3E%3Ccircle cx='100' cy='100' r='96'/%3E%3Ccircle cx='100' cy='100' r='72' stroke-dasharray='2 5'/%3E%3Ccircle cx='100' cy='100' r='48'/%3E%3Ccircle cx='100' cy='100' r='24' stroke-dasharray='2 5'/%3E%3Cpath d='M0 100h200M100 0v200' stroke-width='1'/%3E%3Cpath d='M196.0 100.0L190.0 100.0M194.5 116.7L191.6 116.1M190.2 132.8L187.4 131.8M183.1 148.0L177.9 145.0M173.5 161.7L171.2 159.8M161.7 173.5L159.8 171.2M148.0 183.1L145.0 177.9M132.8 190.2L131.8 187.4M116.7 194.5L116.1 191.6M100.0 196.0L100.0 190.0M83.3 194.5L83.9 191.6M67.2 190.2L68.2 187.4M52.0 183.1L55.0 177.9M38.3 173.5L40.2 171.2M26.5 161.7L28.8 159.8M16.9 148.0L22.1 145.0M9.8 132.8L12.6 131.8M5.5 116.7L8.4 116.1M4.0 100.0L10.0 100.0M5.5 83.3L8.4 83.9M9.8 67.2L12.6 68.2M16.9 52.0L22.1 55.0M26.5 38.3L28.8 40.2M38.3 26.5L40.2 28.8M52.0 16.9L55.0 22.1M67.2 9.8L68.2 12.6M83.3 5.5L83.9 8.4M100.0 4.0L100.0 10.0M116.7 5.5L116.1 8.4M132.8 9.8L131.8 12.6M148.0 16.9L145.0 22.1M161.7 26.5L159.8 28.8M173.5 38.3L171.2 40.2M183.1 52.0L177.9 55.0M190.2 67.2L187.4 68.2M194.5 83.3L191.6 83.9'/%3E%3C/g%3E%3Ccircle cx='138' cy='62' r='3' fill='%23FF2D55'/%3E%3Ccircle cx='138' cy='62' r='7.5' fill='none' stroke='%23FF2D55' stroke-width='1.2'/%3E%3Ccircle cx='66' cy='128' r='2' fill='%230E8FA8'/%3E%3C/svg%3E");
+--tl-chart:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='430' height='240' viewBox='0 0 430 240'%3E%3Cg fill='none' stroke='%230E8FA8'%3E%3Cpath d='M40 20v200M100 20v200M160 20v200M220 20v200M280 20v200M340 20v200M400 20v200M30 40h390M30 100h390M30 160h390M30 220h390' stroke-opacity='.5'/%3E%3Cpath d='M40 20v5M52 20v5M64 20v5M76 20v5M88 20v5M100 20v5M112 20v5M124 20v5M136 20v5M148 20v5M160 20v5M172 20v5M184 20v5M196 20v5M208 20v5M220 20v5M232 20v5M244 20v5M256 20v5M268 20v5M280 20v5M292 20v5M304 20v5M316 20v5M328 20v5M340 20v5M352 20v5M364 20v5M376 20v5M388 20v5M400 20v5M412 20v5M30 40h5M30 52h5M30 64h5M30 76h5M30 88h5M30 100h5M30 112h5M30 124h5M30 136h5M30 148h5M30 160h5M30 172h5M30 184h5M30 196h5M30 208h5M30 220h5' stroke-opacity='.9'/%3E%3Cpath d='M404 150C392 116 356 96 318 104C284 111 262 136 268 162C274 190 312 204 350 198C384 192 412 176 404 150Z' stroke-opacity='.9' stroke-width='1.2'/%3E%3Cpath d='M430 140C420 86 368 56 308 66C254 75 214 114 222 164C229 208 286 236 350 230' stroke-opacity='.8' stroke-width='1.2'/%3E%3Cpath d='M430 62C398 32 346 22 296 30C222 42 168 96 176 166C181 204 204 228 236 240' stroke-opacity='.7' stroke-width='1.2' stroke-dasharray='2 6'/%3E%3Cpath d='M213 160h14M220 153v14' stroke-width='1.2'/%3E%3C/g%3E%3Ccircle cx='340' cy='160' r='3' fill='%23FF2D55'/%3E%3Ccircle cx='340' cy='160' r='8' fill='none' stroke='%23FF2D55' stroke-width='1.2'/%3E%3Cg font-family='ui-monospace,Menlo,Consolas,monospace' font-size='9' fill='%230A7A90' letter-spacing='1'%3E%3Ctext x='100' y='12' text-anchor='middle'%3E127.66°E%3C/text%3E%3Ctext x='340' y='12' text-anchor='middle'%3E127.70°E%3C/text%3E%3Ctext x='24' y='43' text-anchor='end' transform='rotate(-90 24 43)'%3E%3C/text%3E%3Ctext x='46' y='94'%3E26.22°N%3C/text%3E%3Ctext x='46' y='154'%3E26.21°N%3C/text%3E%3Ctext x='46' y='214'%3E26.20°N%3C/text%3E%3Ctext x='330' y='118'%3E-10%3C/text%3E%3Ctext x='262' y='72'%3E-20%3C/text%3E%3Ctext x='196' y='196'%3E-40%3C/text%3E%3C/g%3E%3C/svg%3E");
+--tl-cir:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='44' viewBox='0 0 320 44'%3E%3Cg fill='none' stroke='%230E8FA8' stroke-opacity='.9' stroke-width='1.2'%3E%3Cpath d='M5 34H58V10H128V30H196V8H262V22H315M154 30V40H226M58 34H96'/%3E%3C/g%3E%3Cg fill='%23FFFBF2' stroke='%230E8FA8' stroke-width='1.2'%3E%3Ccircle cx='5' cy='34' r='2.6'/%3E%3Ccircle cx='58' cy='34' r='2.6'/%3E%3Ccircle cx='58' cy='10' r='2.6'/%3E%3Ccircle cx='128' cy='10' r='2.6'/%3E%3Ccircle cx='128' cy='30' r='2.6'/%3E%3Ccircle cx='196' cy='30' r='2.6'/%3E%3Ccircle cx='262' cy='8' r='2.6'/%3E%3Ccircle cx='154' cy='30' r='2.6'/%3E%3Ccircle cx='154' cy='40' r='2.6'/%3E%3Ccircle cx='226' cy='40' r='2.6'/%3E%3Ccircle cx='315' cy='22' r='2.6'/%3E%3Ccircle cx='262' cy='22' r='2.6'/%3E%3C/g%3E%3Ccircle cx='96' cy='34' r='2' fill='%230E8FA8'/%3E%3Ccircle cx='196' cy='8' r='3.2' fill='%23FF2D55'/%3E%3C/svg%3E");
+--tl-dim:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='44' viewBox='0 0 320 44'%3E%3Cg fill='none' stroke='%230E8FA8' stroke-opacity='.9' stroke-width='1.2'%3E%3Cpath d='M10 30h250M10 30v-8M20 30v-4M30 30v-4M40 30v-4M50 30v-4M60 30v-8M70 30v-4M80 30v-4M90 30v-4M100 30v-4M110 30v-8M120 30v-4M130 30v-4M140 30v-4M150 30v-4M160 30v-8M170 30v-4M180 30v-4M190 30v-4M200 30v-4M210 30v-8M220 30v-4M230 30v-4M240 30v-4M250 30v-4M260 30v-8'/%3E%3Cpath d='M10 12h250M10 6v12M260 6v12M10 12l7-3.5M10 12l7 3.5M260 12l-7-3.5M260 12l-7 3.5' stroke-width='1'/%3E%3Ccircle cx='294' cy='22' r='8'/%3E%3Cpath d='M280 22h28M294 8v28'/%3E%3C/g%3E%3Ccircle cx='135' cy='12' r='2.8' fill='%23FF2D55'/%3E%3Cg font-family='ui-monospace,Menlo,Consolas,monospace' font-size='8' fill='%230A7A90' letter-spacing='1'%3E%3Ctext x='10' y='42'%3E0%3C/text%3E%3Ctext x='110' y='42' text-anchor='middle'%3E50%3C/text%3E%3Ctext x='210' y='42' text-anchor='middle'%3E100%3C/text%3E%3Ctext x='250' y='42'%3EM%3C/text%3E%3C/g%3E%3C/svg%3E");
+--tl-sine-w:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='16' viewBox='0 0 96 16'%3E%3Cpath d='M0 8q12 -10 24 0t24 0t24 0t24 0' fill='none' stroke='%23fff' stroke-opacity='.9' stroke-width='1.2'/%3E%3C/svg%3E");
+--tl-sine:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='16' viewBox='0 0 96 16'%3E%3Cpath d='M0 8q12 -10 24 0t24 0t24 0t24 0' fill='none' stroke='%230E8FA8' stroke-opacity='.9' stroke-width='1.2'/%3E%3C/svg%3E")}
+.tl{position:absolute;z-index:-1;pointer-events:none}
+/* ティッカーの帯: ふちに目盛り */
+.ticker{background-image:repeating-linear-gradient(90deg,var(--tl-w) 0 1px,transparent 1px 8px),repeating-linear-gradient(90deg,var(--tl-w) 0 1px,transparent 1px 40px),repeating-linear-gradient(90deg,var(--tl-w) 0 1px,transparent 1px 8px);background-size:100% 4px,100% 8px,100% 4px;background-position:left top,left top,left bottom;background-repeat:no-repeat}
+
+/* ヒーロー(海): 左と上に緯度経度のマス目と目盛り、写真の海の上にソナー */
+.tl-gt,.tl-gl{position:absolute;left:0;top:0;pointer-events:none}
+.tl-gt{right:5%;height:40px;background:repeating-linear-gradient(90deg,var(--tl) 0 1px,transparent 1px 8px) left top/100% 4px no-repeat,repeating-linear-gradient(90deg,var(--tl) 0 1px,transparent 1px 40px) left top/100% 8px no-repeat,
+repeating-linear-gradient(90deg,rgba(14,143,168,.5) 0 1px,transparent 1px 40px) left top/100% 100% no-repeat;
+-webkit-mask-image:linear-gradient(180deg,#000 0,#000 9px,rgba(0,0,0,.55) 10px,transparent 100%);mask-image:linear-gradient(180deg,#000 0,#000 9px,rgba(0,0,0,.55) 10px,transparent 100%)}
+.tl-gl{bottom:64px;width:calc(clamp(24px,7.4vw,108px) - 18px);background:repeating-linear-gradient(180deg,var(--tl) 0 1px,transparent 1px 8px) left top/5px 100% no-repeat,repeating-linear-gradient(180deg,var(--tl) 0 1px,transparent 1px 40px) left top/9px 100% no-repeat,
+repeating-linear-gradient(180deg,rgba(14,143,168,.5) 0 1px,transparent 1px 40px) left top/100% 100% no-repeat;
+-webkit-mask-image:linear-gradient(90deg,#000 0,#000 9px,rgba(0,0,0,.55) 10px,transparent 100%);mask-image:linear-gradient(90deg,#000 0,#000 9px,rgba(0,0,0,.55) 10px,transparent 100%)}
+.okibg::before{content:"LAT 26.21°N — LON 127.68°E" / "";position:absolute;left:clamp(24px,7.4vw,108px);top:20px;font:500 .62rem/1 var(--mono);letter-spacing:.2em;color:var(--sea4);white-space:nowrap}
+.tl-sonar{position:absolute;z-index:1;pointer-events:none;aspect-ratio:1;background:var(--tl-sonar-w) center/100% 100% no-repeat}
+.tl-sonar i{position:absolute;inset:2%;border-radius:50%;background:conic-gradient(from 0deg,rgba(255,255,255,0) 0 290deg,rgba(255,255,255,.3) 360deg);animation:tl-scan 10s linear infinite}
+.tl-sonar i::after{content:"";position:absolute;left:calc(50% - .6px);top:0;width:1.2px;height:50%;background:#fff}
+@keyframes tl-scan{to{transform:rotate(360deg)}}
+.hero-r .tl-sonar{right:5%;top:calc(6% + 34px);width:clamp(170px,19vw,250px)}
+.hero-r .tl-sonar::before{content:"";position:absolute;right:50%;top:calc(50% - 4px);width:min(150%,32vw);height:8px;
+background:linear-gradient(#fff,#fff) left 50%/100% 1px no-repeat,repeating-linear-gradient(90deg,#fff 0 1px,transparent 1px 10px) left 50%/100% 7px no-repeat;
+-webkit-mask-image:linear-gradient(270deg,transparent 0,transparent calc(100% / 3),#000 calc(100% / 3 + 1px),transparent 100%);mask-image:linear-gradient(270deg,transparent 0,transparent calc(100% / 3),#000 calc(100% / 3 + 1px),transparent 100%)}
+.hero-r .tl-sonar::after{content:"SONAR — 26.21°N 127.68°E" / "";position:absolute;right:0;bottom:calc(100% + 12px);padding:0 10px 8px 0;font:500 .62rem/1 var(--mono);letter-spacing:.2em;color:#fff;white-space:nowrap;
+background:linear-gradient(#fff,#fff) right bottom/100% 1px no-repeat,linear-gradient(#fff,#fff) right bottom/1px 8px no-repeat}
+
+/* 見出しまわり: 角括弧つきの SEC ラベルと座標、区切り線の目盛り */
+.sec .eyebrow{position:relative}
+.sec .eyebrow::before{content:"SEC 01 / 07 — 26.21°N 127.68°E" / "";position:absolute;left:0;bottom:calc(100% + 10px);padding:7px 11px 1px;
+font:500 .62rem/1 var(--mono);letter-spacing:.18em;color:var(--sea4);white-space:nowrap;pointer-events:none;
+background:linear-gradient(var(--tl),var(--tl)) left top/9px 1.5px no-repeat,linear-gradient(var(--tl),var(--tl)) left top/1.5px 9px no-repeat,
+linear-gradient(var(--tl),var(--tl)) right top/9px 1.5px no-repeat,linear-gradient(var(--tl),var(--tl)) right top/1.5px 9px no-repeat}
+#projects .eyebrow::before{content:"SEC 02 / 07 — 26.21°N 127.68°E" / ""}
+#news .eyebrow::before{content:"SEC 03 / 07 — 26.21°N 127.68°E" / "";left:50%;transform:translateX(-50%)}
+#faq .eyebrow::before{content:"SEC 04 / 07 — 26.21°N 127.68°E" / ""}
+#partner .eyebrow::before{content:"SEC 05 / 07 — 26.21°N 127.68°E" / ""}
+#sns .eyebrow::before{content:"SEC 06 / 07 — 26.21°N 127.68°E" / ""}
+#contact .eyebrow::before{content:"SEC 07 / 07 — 26.21°N 127.68°E" / ""}
+.sec h2{position:relative}
+.sec h2::before{content:"";position:absolute;left:76px;bottom:0;width:min(236px,calc(100% - 76px));height:8px;pointer-events:none;
+background:radial-gradient(circle,#FF2D55 0 2px,rgba(255,45,85,0) 2.6px) right bottom/6px 6px no-repeat,
+linear-gradient(var(--tl),var(--tl)) left bottom/calc(100% - 9px) 1px no-repeat,repeating-linear-gradient(90deg,var(--tl) 0 1px,transparent 1px 8px) left bottom/calc(100% - 9px) 4px no-repeat,repeating-linear-gradient(90deg,var(--tl) 0 1px,transparent 1px 40px) left bottom/calc(100% - 9px) 8px no-repeat}
+#news h2::before{left:50%;width:min(520px,100%);transform:translateX(-50%);
+background:linear-gradient(var(--tl),var(--tl)) left bottom/calc(50% - 44px) 1px no-repeat,linear-gradient(var(--tl),var(--tl)) right bottom/calc(50% - 44px) 1px no-repeat,
+repeating-linear-gradient(90deg,var(--tl) 0 1px,transparent 1px 8px) left bottom/calc(50% - 44px) 4px no-repeat,repeating-linear-gradient(270deg,var(--tl) 0 1px,transparent 1px 8px) right bottom/calc(50% - 44px) 4px no-repeat,
+repeating-linear-gradient(90deg,var(--tl) 0 1px,transparent 1px 40px) left bottom/calc(50% - 44px) 8px no-repeat,repeating-linear-gradient(270deg,var(--tl) 0 1px,transparent 1px 40px) right bottom/calc(50% - 44px) 8px no-repeat}
+/* 細い区切り線に目盛り */
+.news{background:repeating-linear-gradient(90deg,var(--tl) 0 1px,transparent 1px 8px) left top/100% 4px no-repeat,repeating-linear-gradient(90deg,var(--tl) 0 1px,transparent 1px 40px) left top/100% 8px no-repeat}
+.contact-box{background:repeating-linear-gradient(90deg,var(--tl) 0 1px,transparent 1px 8px) left top/100% 4px no-repeat,repeating-linear-gradient(90deg,var(--tl) 0 1px,transparent 1px 40px) left top/100% 8px no-repeat}
+.cols{background:repeating-linear-gradient(90deg,var(--tl) 0 1px,transparent 1px 8px) left top/100% 4px no-repeat,repeating-linear-gradient(90deg,var(--tl) 0 1px,transparent 1px 40px) left top/100% 8px no-repeat}
+
+/* 波打ちぎわ: 波の線に沿って走る点線と測点、データの波形 */
+.tl-sh{left:0;right:0;height:var(--sh);background:var(--tl-sh) left top/max(100%,900px) 100% no-repeat}
+.tl-sh.t{top:0}.tl-sh.b{bottom:0}
+.tl-sh.up{background-image:var(--tl-sh-up)}
+.tl-sh.w{background-image:var(--tl-sh-w)}
+.ft .tl-sh{bottom:150px}
+
+/* 面の端: 砂浜は左に測量の目盛り、海は右に緯度の目盛り */
+.tl-edge{left:0;top:0;bottom:0;width:9px;background:repeating-linear-gradient(180deg,var(--tl) 0 1px,transparent 1px 8px) left top/5px 100% no-repeat,repeating-linear-gradient(180deg,var(--tl) 0 1px,transparent 1px 40px) left top/9px 100% no-repeat}
+.tl-edge.r{left:auto;right:0;top:var(--sh);bottom:var(--sh);background:repeating-linear-gradient(180deg,var(--tl) 0 1px,transparent 1px 8px) right top/5px 100% no-repeat,repeating-linear-gradient(180deg,var(--tl) 0 1px,transparent 1px 40px) right top/9px 100% no-repeat}
+#values .tl-edge{top:var(--sh)}
+.ft .tl-edge{bottom:calc(var(--sh) + 150px)}
+
+/* 砂浜の下の余白: 回路の線(点は小さな丸、角は直角)/ 測量の寸法線と十字の基準点 */
+.tl-base{left:clamp(20px,5vw,56px);bottom:16px;height:44px;width:min(320px,calc(100% - clamp(20px,5vw,56px)*2 - 196px));background:var(--tl-cir) left center/320px 44px no-repeat}
+.tl-base.dim{background-image:var(--tl-dim)}
+.tl-top{right:clamp(20px,5vw,56px);top:30px;width:320px;height:44px;background:var(--tl-dim) right center/320px 44px no-repeat;display:none}
+#values .tl-top{top:calc(var(--sh) + 6px);background-image:var(--tl-cir)}
+@media(min-width:1000px){.tl-top{display:block}}
+
+/* 海: 見出しの右に海図(緯度経度のマス目・座標・等深線)とソナー。広い画面だけ */
+.tl-chart{display:none;right:clamp(20px,5vw,56px);top:calc(var(--sh) + 26px);width:430px;height:240px;background:var(--tl-chart) right top/430px 240px no-repeat;
+-webkit-mask-image:linear-gradient(270deg,#000 0,#000 52%,transparent 100%);mask-image:linear-gradient(270deg,#000 0,#000 52%,transparent 100%)}
+@media(min-width:1100px){.tl-chart{display:block}}
+#sns .tl-sonar{display:none;z-index:-1;right:calc(clamp(20px,5vw,56px) + 3%);top:calc(var(--sh) + 34px);width:clamp(190px,19vw,236px);background-image:var(--tl-sonar)}
+#sns .tl-sonar i{background:conic-gradient(from 0deg,rgba(255,255,255,0) 0 290deg,rgba(255,255,255,.6) 360deg);animation-duration:14s}
+#sns .tl-sonar i::after{background:#0E8FA8}
+@media(min-width:1000px){#sns .tl-sonar{display:block}}
+
+/* フッターの海: 白い波形と目盛り、座標 */
+.tl-ftsea{left:0;right:0;bottom:0;height:64px;background:var(--tl-sine-w) left top/96px 16px repeat-x,repeating-linear-gradient(90deg,var(--tl-w) 0 1px,transparent 1px 8px) left bottom/100% 4px no-repeat,repeating-linear-gradient(90deg,var(--tl-w) 0 1px,transparent 1px 40px) left bottom/100% 8px no-repeat}
+.tl-ftsea::after{content:"26.21°N 127.68°E — SEA LEVEL" / "";position:absolute;right:clamp(20px,5vw,56px);bottom:18px;font:500 .62rem/1 var(--mono);letter-spacing:.2em;color:#fff;white-space:nowrap}
+
+@media(max-width:900px){
+.tl-gt{height:9px;right:0;-webkit-mask-image:none;mask-image:none}
+.tl-gl{width:12px;bottom:0}
+.okibg::before{display:none}
+.hero-r .tl-sonar{top:6%;right:4%;width:clamp(112px,30vw,170px)}
+.hero-r .tl-sonar::after{display:none}
+.sec.partner .tl-edge{top:50.7vw}
+#contact .tl-base{bottom:54px;width:min(320px,calc(100% - 230px))}
+}
+@media(max-width:560px){
+.sec .eyebrow::before{font-size:.56rem;letter-spacing:.12em;padding:6px 9px 1px}
+.tl-ftsea::after{font-size:.56rem;letter-spacing:.12em}
+}
+@media(prefers-reduced-motion:reduce){.tl-sonar i{animation:none!important;transform:rotate(38deg)}}
+/* === TECH-LINES END === */
 </style>
 </head>
 <body>
@@ -587,7 +699,7 @@ linear-gradient(180deg,#BFF3EE 0,#BDEBF6 38%,#B5E3F6 62%,#BFF3EE 100%)}
 
 <!-- ===== ヒーロー ===== -->
 <div class="hero" id="top">
-<div class="okibg half" aria-hidden="true"><i></i><i></i><b>26.21°N 127.68°E — DEPTH 00–40M</b></div>
+<div class="okibg half" aria-hidden="true"><i></i><i></i><b>26.21°N 127.68°E — DEPTH 00–40M</b><span class="tl-gt"></span><span class="tl-gl"></span></div>
   <div class="hero-l">
     <p class="hero-en" aria-hidden="true"><span>Okinawa</span><span>Sports</span><b>Link</b></p>
     <h1><span>沖縄で、</span><span><i class="mark">だれもが主役</i><i>になれる</i></span><span>スポーツの大会を。</span></h1>
@@ -605,6 +717,7 @@ linear-gradient(180deg,#BFF3EE 0,#BDEBF6 38%,#B5E3F6 62%,#BFF3EE 100%)}
   </div>
   <figure class="hero-r">
     <img src="osl_sea.jpg" width="1024" height="519" alt="沖縄の青い海と白い砂浜、赤いハイビスカスの花" fetchpriority="high">
+    <span class="tl-sonar" aria-hidden="true"><i></i></span>
     <span class="hero-tag" aria-hidden="true">TENNIS × PICKLEBALL</span>
   </figure>
 </div>
@@ -614,6 +727,7 @@ linear-gradient(180deg,#BFF3EE 0,#BDEBF6 38%,#B5E3F6 62%,#BFF3EE 100%)}
 
 <!-- ===== 大切にしていること ===== -->
 <section id="values" class="sec">
+  <span class="tl tl-sh t w" aria-hidden="true"></span><span class="tl tl-edge" aria-hidden="true"></span><span class="tl tl-top" aria-hidden="true"></span><span class="tl tl-base" aria-hidden="true"></span>
   <div class="wrap">
     <p class="eyebrow"><span class="no">01</span><span class="jp">私たちが大切にしていること</span></p>
     <p class="ttl-en" aria-hidden="true">WHAT WE <span>VALUE</span></p>
@@ -641,6 +755,7 @@ linear-gradient(180deg,#BFF3EE 0,#BDEBF6 38%,#B5E3F6 62%,#BFF3EE 100%)}
 
 <!-- ===== プロジェクト ===== -->
 <section id="projects" class="sec dark">
+  <span class="tl tl-sh t up" aria-hidden="true"></span><span class="tl tl-sh b" aria-hidden="true"></span><span class="tl tl-edge r" aria-hidden="true"></span><span class="tl tl-chart" aria-hidden="true"></span>
   <div class="wrap">
     <p class="eyebrow"><span class="no">02</span><span class="jp">プロジェクト</span></p>
     <p class="ttl-en" aria-hidden="true">OUR <span>PROJECTS</span></p>
@@ -687,6 +802,7 @@ linear-gradient(180deg,#BFF3EE 0,#BDEBF6 38%,#B5E3F6 62%,#BFF3EE 100%)}
 
 <!-- ===== お知らせ ===== -->
 <section id="news" class="sec">
+  <span class="tl tl-edge" aria-hidden="true"></span><span class="tl tl-top" aria-hidden="true"></span><span class="tl tl-base dim" aria-hidden="true"></span>
   <div class="wrap">
     <p class="eyebrow"><span class="no">03</span><span class="jp">お知らせ</span></p>
     <p class="ttl-en" aria-hidden="true">LATEST <span>NEWS</span></p>
@@ -712,6 +828,7 @@ linear-gradient(180deg,#BFF3EE 0,#BDEBF6 38%,#B5E3F6 62%,#BFF3EE 100%)}
 
 <!-- ===== よくある質問 ===== -->
 <section id="faq" class="sec dark deep">
+  <span class="tl tl-sh t up" aria-hidden="true"></span><span class="tl tl-sh b" aria-hidden="true"></span><span class="tl tl-edge r" aria-hidden="true"></span>
   <div class="wrap">
     <p class="eyebrow"><span class="no">04</span><span class="jp">よくある質問</span></p>
     <p class="ttl-en" aria-hidden="true">QUESTIONS <span>&amp; ANSWERS</span></p>
@@ -750,6 +867,7 @@ linear-gradient(180deg,#BFF3EE 0,#BDEBF6 38%,#B5E3F6 62%,#BFF3EE 100%)}
 
 <!-- ===== パートナー募集 ===== -->
 <section id="partner" class="sec dark partner">
+  <span class="tl tl-edge" aria-hidden="true"></span><span class="tl tl-base" aria-hidden="true"></span>
   <div class="wrap">
     <p class="eyebrow"><span class="no">05</span><span class="jp">協賛・パートナー募集</span></p>
     <p class="ttl-en" aria-hidden="true">BECOME A <span>PARTNER</span></p>
@@ -765,6 +883,7 @@ linear-gradient(180deg,#BFF3EE 0,#BDEBF6 38%,#B5E3F6 62%,#BFF3EE 100%)}
 
 <!-- ===== SNS ===== -->
 <section id="sns" class="sec">
+  <span class="tl tl-sh t up" aria-hidden="true"></span><span class="tl tl-sh b" aria-hidden="true"></span><span class="tl tl-edge r" aria-hidden="true"></span><span class="tl tl-sonar" aria-hidden="true"><i></i></span>
   <div class="wrap">
     <p class="eyebrow"><span class="no">06</span><span class="jp">SNS</span></p>
     <p class="ttl-en" aria-hidden="true">FOLLOW <span>US</span></p>
@@ -789,6 +908,7 @@ linear-gradient(180deg,#BFF3EE 0,#BDEBF6 38%,#B5E3F6 62%,#BFF3EE 100%)}
 
 <!-- ===== 問い合わせ ===== -->
 <section id="contact" class="sec sand">
+  <span class="tl tl-edge" aria-hidden="true"></span><span class="tl tl-base dim" aria-hidden="true"></span>
   <div class="wrap">
     <p class="eyebrow"><span class="no">07</span><span class="jp">問い合わせ</span></p>
     <p class="ttl-en" aria-hidden="true">GET IN <span>TOUCH</span></p>
@@ -804,6 +924,7 @@ linear-gradient(180deg,#BFF3EE 0,#BDEBF6 38%,#B5E3F6 62%,#BFF3EE 100%)}
 
 <div class="minsa" aria-hidden="true"></div>
 <footer class="ft">
+  <span class="tl tl-sh up" aria-hidden="true"></span><span class="tl tl-edge" aria-hidden="true"></span><span class="tl tl-ftsea" aria-hidden="true"></span>
   <div class="wrap">
     <p class="big" aria-hidden="true">Okinawa<br>Sports <b>Link</b></p>
     <p class="fname">OSL(Okinawa Sports Link)</p>
