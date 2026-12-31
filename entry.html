@@ -4,6 +4,14 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>HAISAI CUP: Origin Story | Entry Form</title>
+<link rel="canonical" href="https://2nd-brain007.github.io/okinawa-sports-link/entry.html">
+<link rel="icon" type="image/png" href="images/icon-180.png">
+<link rel="apple-touch-icon" href="images/icon-180.png">
+<meta property="og:title" content="HAISAI CUP: Origin Story | Entry Form">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://2nd-brain007.github.io/okinawa-sports-link/entry.html">
+<meta property="og:image" content="https://2nd-brain007.github.io/okinawa-sports-link/images/og-haisai.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#FBF8F1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -624,6 +632,15 @@ linear-gradient(180deg,#FFFBF2 0,#FFFBF2 62%,#F6EBD3 100%)}
 @media(max-width:340px){.e-cl{width:1.2em}}
 /* フォーム(いまは非表示)の後ろ: 柄は敷かない */
 /* === OKI-PATTERN END === */
+/* === SP-READ START === スマホの読みやすさ: 小さい文字を13px以上に、リンクを指で押しやすく、変な所で改行しない */
+.nb{white-space:nowrap}
+@supports(height:100dvh){@media(max-width:900px){.menu .panel{max-height:calc(100dvh - 64px)}}}
+@media(max-width:900px){
+.cols h3,.copy,.ft small,footer p,.kind,.rule,.now,.tbd,.facts h3 small,.keys dt small,.lb,.lb small,.news .tag,.hd .tagp,.menu .en{font-size:13px}
+.cols a{min-width:44px}
+.a a[href^="mailto"],td a[href^="mailto"],p a[href^="mailto"],.a a[target="_blank"]{display:inline-block;padding:8px 0;min-width:44px}
+}
+/* === SP-READ END === */
 </style>
 </head>
 <body>
@@ -820,7 +837,8 @@ linear-gradient(180deg,#FFFBF2 0,#FFFBF2 62%,#F6EBD3 100%)}
       <div>
         <h3>プロジェクト</h3>
         <ul>
-          <li><a href="haisai-cup.html">テニス|HAISAI CUP</a></li>
+          <li><a href="tennis/">テニス|タイブレークの大会</a></li>
+          <li><a href="haisai-cup.html">HAISAI CUP</a></li>
           <li><a href="pickleball/">ピックルボール</a></li>
         </ul>
       </div>

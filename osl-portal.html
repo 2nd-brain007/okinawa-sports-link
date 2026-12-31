@@ -4,19 +4,25 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>OSL(Okinawa Sports Link)|沖縄でスポーツの大会をひらくチーム</title>
+<link rel="canonical" href="https://2nd-brain007.github.io/okinawa-sports-link/osl-portal.html">
+<link rel="icon" type="image/png" href="images/icon-180.png">
+<link rel="apple-touch-icon" href="images/icon-180.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SportsOrganization","name":"OSL(Okinawa Sports Link)","url":"https://2nd-brain007.github.io/okinawa-sports-link/osl-portal.html","logo":"https://2nd-brain007.github.io/okinawa-sports-link/images/icon-180.png","email":"okinawa.sports.link@gmail.com","sport":["Tennis","Pickleball"],"areaServed":"Okinawa, Japan","sameAs":["https://www.instagram.com/okinawa_sports_link/","https://x.com/osl_okinawa","https://www.youtube.com/@okinawasportslink"]}</script>
 <meta name="description" content="OSL(Okinawa Sports Link)は、沖縄でスポーツの大会をひらくチームです。テニスの「HAISAI CUP(ハイサイカップ)」と、2027年4月スタートのピックルボール大会。1回戦負けで終わらない、誰もが主役になれる大会を目指しています。">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="OSL(Okinawa Sports Link)">
 <meta property="og:title" content="OSL(Okinawa Sports Link)|沖縄でスポーツの大会をひらくチーム">
 <meta property="og:description" content="テニスの「HAISAI CUP」と、2027年4月スタートのピックルボール大会。1回戦負けで終わらない、誰もが主役になれる大会を沖縄で。">
 <meta property="og:url" content="https://2nd-brain007.github.io/okinawa-sports-link/">
-<meta property="og:image" content="https://2nd-brain007.github.io/okinawa-sports-link/osl_og.png">
+<meta property="og:image" content="https://2nd-brain007.github.io/okinawa-sports-link/images/og-osl.jpg">
 <meta property="og:locale" content="ja_JP">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@osl_okinawa">
 <meta name="twitter:title" content="OSL(Okinawa Sports Link)|沖縄でスポーツの大会をひらくチーム">
 <meta name="twitter:description" content="テニスの「HAISAI CUP」と、2027年4月スタートのピックルボール大会。1回戦負けで終わらない、誰もが主役になれる大会を沖縄で。">
-<meta name="twitter:image" content="https://2nd-brain007.github.io/okinawa-sports-link/osl_og.png">
+<meta name="twitter:image" content="https://2nd-brain007.github.io/okinawa-sports-link/images/og-osl.jpg">
 <meta name="theme-color" content="#E8FBFA">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -558,6 +564,15 @@ var(--shore-up) left bottom 150px/max(100%,900px) var(--sh) no-repeat,
 linear-gradient(0deg,#0A7A90 0,#1FB8C4 44px,#5FD9CF 104px,#BFF3EE 172px,#BFF3EE calc(var(--sh) + 148px),rgba(255,251,242,0) calc(var(--sh) + 149px)),
 var(--grain) left bottom calc(var(--sh) + 120px)/180px 180px repeat-x,var(--sand)}
 /* === OKI-PATTERN END === */
+/* === SP-READ START === スマホの読みやすさ: 小さい文字を13px以上に、リンクを指で押しやすく、変な所で改行しない */
+.nb{white-space:nowrap}
+@supports(height:100dvh){@media(max-width:900px){.menu .panel{max-height:calc(100dvh - 64px)}}}
+@media(max-width:900px){
+.cols h3,.copy,.ft small,footer p,.kind,.rule,.now,.tbd,.facts h3 small,.keys dt small,.lb,.lb small,.news .tag,.hd .tagp,.menu .en{font-size:13px}
+.cols a{min-width:44px}
+.a a[href^="mailto"],td a[href^="mailto"],p a[href^="mailto"],.a a[target="_blank"]{display:inline-block;padding:8px 0;min-width:44px}
+}
+/* === SP-READ END === */
 </style>
 </head>
 <body>
@@ -587,7 +602,7 @@ var(--grain) left bottom calc(var(--sh) + 120px)/180px 180px repeat-x,var(--sand
         <a href="#sns"><span class="en">06</span>SNS</a>
         <a href="#contact"><span class="en">07</span>問い合わせ</a>
         <div class="sw">
-          <a class="t" href="haisai-cup.html">テニス</a>
+          <a class="t" href="tennis/">テニス</a>
           <a class="p" href="pickleball/">ピックルボール</a>
         </div>
       </nav>
@@ -605,8 +620,8 @@ var(--grain) left bottom calc(var(--sh) + 120px)/180px 180px repeat-x,var(--sand
     <h1><span>沖縄で、</span><span><i class="mark">だれもが主役</i><i>になれる</i></span><span>スポーツの大会を。</span></h1>
     <p class="sub">OSL(Okinawa Sports Link)は、沖縄でスポーツの大会をひらくチームです。<span class="nb">いまは、</span>テニスとピックルボールの2つに取り組ん<span class="nb">でいます。</span></p>
     <div class="gates">
-      <a class="gate t" href="haisai-cup.html">
-        <span><span class="lb">TENNIS<small>テニス</small></span><span class="nm e">HAISAI CUP</span></span>
+      <a class="gate t" href="tennis/">
+        <span><span class="lb">TENNIS<small>タイブレークの大会</small></span><span class="nm">テニス</span></span>
         <span class="arr" aria-hidden="true">→</span>
       </a>
       <a class="gate p" href="pickleball/">
@@ -667,16 +682,16 @@ var(--grain) left bottom calc(var(--sh) + 120px)/180px 180px repeat-x,var(--sand
         <div class="art" aria-hidden="true"><span class="yr">OKINAWA</span><span class="bigen">Tennis</span></div>
         <div class="body">
           <span class="kind">テニス</span>
-          <h3 class="e">HAISAI CUP<small>ハイサイカップ</small></h3>
-          <p class="desc">負けても試合が続く形式のテニス大会です。タイブレークの短い試合を、相手を変えながら何度も楽<span class="nb">しめます。</span></p>
-          <ul class="chips" aria-label="HAISAI CUP の特徴">
+          <h3>OSL テニス<small>タイブレークの大会|HAISAI CUP</small></h3>
+          <p class="desc">タイブレークの短い試合を、相手を変えながら何度も楽しむテニス大会です。<span class="nb">負けても</span>試合が続きます。</p>
+          <ul class="chips" aria-label="テニス大会の特徴">
             <li>負けても試合が続く</li>
             <li>タイブレーク形式</li>
             <li>無限マッチング</li>
           </ul>
           <p class="status"><b>お知らせ:</b>「HAISAI CUP: Origin Story」(2026年7月26日)のエントリー受付は終了<span class="nb">しました。</span></p>
           <span class="sp"></span>
-          <a class="btn" href="haisai-cup.html">HAISAI CUP のページへ <span class="arr" aria-hidden="true">→</span></a>
+          <a class="btn" href="tennis/">テニスのページへ <span class="arr" aria-hidden="true">→</span></a>
         </div>
       </article>
 
@@ -831,7 +846,8 @@ var(--grain) left bottom calc(var(--sh) + 120px)/180px 180px repeat-x,var(--sand
       <div>
         <h3>プロジェクト</h3>
         <ul>
-          <li><a href="haisai-cup.html">テニス|HAISAI CUP</a></li>
+          <li><a href="tennis/">テニス|タイブレークの大会</a></li>
+          <li><a href="haisai-cup.html">HAISAI CUP</a></li>
           <li><a href="pickleball/">ピックルボール</a></li>
         </ul>
       </div>
