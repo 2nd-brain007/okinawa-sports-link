@@ -1,0 +1,1404 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>タイブレーク|短い試合を何度もする、沖縄の大会|OSL(Okinawa Sports Link)</title>
+<link rel="canonical" href="https://2nd-brain007.github.io/okinawa-sports-link/tiebreak/">
+<link rel="icon" type="image/png" href="../images/icon-180.png">
+<link rel="apple-touch-icon" href="../images/icon-180.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:title" content="OSL タイブレーク|短い試合を、何度も">
+<meta property="og:description" content="OSL(Okinawa Sports Link)の、タイブレークの大会のサイトです。テニスの「タイブレーク」という短い試合を、沖縄で、いろいろな相手と何度もします。負けても次の試合がある形を目指しています。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://2nd-brain007.github.io/okinawa-sports-link/tiebreak/">
+<meta property="og:image" content="https://2nd-brain007.github.io/okinawa-sports-link/images/og-osl.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="OSL(Okinawa Sports Link)の、タイブレークの大会のサイトです。テニスの「タイブレーク」という短い試合を、沖縄で、いろいろな相手と何度もします。負けても次の試合がある形を目指しています。">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Space+Grotesk:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--teal:#00B2B2;--teal-d:#007C7C;--pink:#FF2D55;--pink-d:#D9123C;--navy:#0B4A68;--ink:#0A7A90;
+--grey:#F3F5F8;--line:#E1E6EC;--txt:#0B4A68;--mut:#3D6E85;--tbd:#C8102E;--pale:#DCE3EC;
+--en:'Oswald','Arial Narrow',Impact,sans-serif;
+--jp:'Zen Kaku Gothic New',-apple-system,BlinkMacSystemFont,'Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif;
+--ui:'Space Grotesk','Zen Kaku Gothic New',-apple-system,BlinkMacSystemFont,'Hiragino Kaku Gothic ProN',sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;background:var(--ink)}
+body{margin:0;background:#fff;color:var(--navy);font-family:var(--jp);font-size:16px;line-height:1.9;
+-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;overflow-wrap:anywhere}
+h1,h2,h3,p,ul,ol,dl,dd,figure,table{margin:0}
+ul,ol{padding:0;list-style:none}
+img,svg{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--pink);color:var(--navy);padding:12px 18px;z-index:999;font-weight:900}
+.skip:focus{left:8px;top:8px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(20px,5vw,56px)}
+[id]{scroll-margin-top:84px}
+
+/* ---------- header ---------- */
+.hd{position:sticky;top:0;z-index:100;background:rgba(10,122,144,.96);color:#fff;border-bottom:1px solid rgba(255,255,255,.12)}
+.hd .wrap{display:flex;align-items:center;gap:26px;height:72px;max-width:1440px}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none;color:#fff;margin-right:auto;min-height:44px}
+.wm{display:flex;align-items:center;gap:14px}
+.wm b{font:700 1.8rem/1 var(--en);letter-spacing:.06em}
+.wm small{font:900 .7rem/1 var(--ui);letter-spacing:.32em;padding-left:14px;border-left:2px solid var(--pink)}
+.tagp{font:900 .74rem/1 var(--jp);background:var(--teal);color:var(--navy);padding:7px 10px;letter-spacing:.08em;white-space:nowrap}
+.nav{display:flex;gap:24px}
+.nav a{font-weight:700;font-size:.82rem;letter-spacing:.08em;color:#fff;text-decoration:none;padding:14px 0;position:relative;white-space:nowrap}
+.nav a::after{content:"";position:absolute;left:0;right:100%;bottom:8px;height:2px;background:var(--pink);transition:right .25s}
+.nav a:hover::after{right:0}
+.hd-cta{display:inline-flex;align-items:center;height:44px;padding:0 22px;background:var(--pink);color:var(--navy);font-weight:900;font-size:.85rem;letter-spacing:.08em;text-decoration:none;white-space:nowrap;transition:background .2s}
+.hd-cta:hover{background:#fff}
+.menu{display:none}
+.menu summary{list-style:none;width:48px;height:48px;display:grid;place-items:center;cursor:pointer;margin-right:-10px}
+.menu summary::-webkit-details-marker{display:none}
+.menu summary i{display:block;width:26px;height:2px;background:#fff;box-shadow:0 -8px 0 #fff,0 8px 0 #fff}
+.menu[open] summary i{background:var(--pink);box-shadow:none}
+.menu .panel{position:absolute;left:0;right:0;top:100%;background:var(--ink);padding:8px clamp(20px,5vw,56px) 28px;max-height:calc(100vh - 72px);overflow:auto;border-top:3px solid var(--pink)}
+.panel>a{display:flex;gap:18px;align-items:center;min-height:54px;color:#fff;font-weight:700;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.13)}
+.panel .en{font:700 .95rem/1 var(--en);color:var(--teal);letter-spacing:.12em;width:1.8em}
+.sw{display:flex;gap:10px;margin-top:20px}
+.sw a{flex:1;min-height:50px;display:grid;place-items:center;font-weight:900;text-decoration:none;color:var(--navy);background:#fff}
+.sw .t{background:var(--pink)}.sw .p{background:var(--teal)}
+@media(max-width:1180px){.nav,.hd-cta{display:none}.menu{display:block}}
+@media(max-width:560px){.hd .wrap{height:64px}.wm small{display:none}.menu .panel{max-height:calc(100vh - 64px)}}
+
+/* ---------- ticker ---------- */
+.ticker{background:var(--teal);color:var(--navy);overflow:hidden;padding:15px 0}
+.ticker>div{display:flex;width:max-content;animation:tk 46s linear infinite}
+.ticker span{display:inline-flex;align-items:center;margin-right:56px;font:900 .86rem/1.4 var(--ui);letter-spacing:.1em;white-space:nowrap}
+.ticker span::before{content:"";width:9px;height:9px;background:var(--navy);margin-right:16px;transform:skewX(-18deg);flex:none}
+@keyframes tk{to{transform:translateX(-50%)}}
+
+/* ---------- section ---------- */
+.sec{padding:clamp(76px,10vw,136px) 0;background:#fff;position:relative;overflow:hidden}
+.sec.sand,.sec.rules{background:var(--grey)}
+.sec.dark,.sec.price,.sec.follow,.sec.partner{background:var(--navy);color:#fff}
+.sec.deep{background:var(--ink)}
+.sec.dark::after,.sec.price::after{content:"";position:absolute;top:-80px;right:6%;width:220px;height:520px;pointer-events:none;
+background:linear-gradient(90deg,var(--teal) 0 10px,transparent 10px 34px,var(--pink) 34px 44px,transparent 44px);transform:skewX(-22deg);opacity:.9}
+.sec.dark>.wrap,.sec.price>.wrap{position:relative;z-index:1}
+.eyebrow{display:flex;align-items:center;flex-wrap:wrap;gap:14px;margin-bottom:16px;font-weight:900;font-size:.9rem;letter-spacing:.22em;color:var(--teal-d)}
+.eyebrow .no{font:700 1rem/1 var(--en);letter-spacing:.2em;color:var(--pink-d);display:inline-flex;align-items:center;gap:14px}
+.eyebrow .no::after{content:"";width:34px;height:2px;background:currentColor}
+.dark .eyebrow,.price .eyebrow,.follow .eyebrow,.partner .eyebrow{color:var(--teal)}
+.dark .eyebrow .no,.price .eyebrow .no,.follow .eyebrow .no,.partner .eyebrow .no{color:var(--pink)}
+.ttl-en{font:700 clamp(2.7rem,7.2vw,5.8rem)/1 var(--en);text-transform:uppercase;letter-spacing:.012em;color:var(--navy);margin-bottom:26px}
+.ttl-en span{color:transparent;-webkit-text-stroke:1.5px var(--navy)}
+.dark .ttl-en,.price .ttl-en,.follow .ttl-en,.partner .ttl-en{color:#fff}
+.dark .ttl-en span,.price .ttl-en span,.follow .ttl-en span,.partner .ttl-en span{-webkit-text-stroke-color:#fff}
+.sec h2{font-weight:900;font-size:clamp(1.4rem,2.9vw,2rem);line-height:1.55;letter-spacing:.03em}
+.sec h2::after{content:"";display:block;width:64px;height:4px;background:var(--pink);margin-top:22px}
+.lead{margin-top:26px;max-width:44em;font-size:1.05rem;color:var(--txt)}
+.dark .lead,.price .lead,.follow .lead,.partner .lead{color:var(--pale)}
+.note{margin-top:20px;font-size:.92rem;color:var(--mut)}
+.dark .note{color:#C3CCD8}
+.notice{margin-top:30px;padding:16px 20px;border-left:4px solid var(--teal);background:rgba(0,178,178,.09);font-size:.97rem}
+.sec p a:not([class]),.sec .a a:not([class]),.sec td a:not([class]),.sec .price-list a{color:var(--teal-d);font-weight:700;text-underline-offset:3px}
+.dark>.wrap>p a:not([class]),.sec.price .price-list a{color:var(--teal)}
+.sec.deep::after{height:300px}
+.tbd{display:inline-block;font-weight:900;font-size:.86em;color:var(--tbd);border:1.5px solid currentColor;padding:0 5px;line-height:1.55;letter-spacing:.02em;white-space:nowrap}
+
+/* ---------- buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:56px;padding:10px 30px;background:var(--navy);color:#fff;
+font-weight:900;font-size:.98rem;letter-spacing:.08em;text-decoration:none;line-height:1.4;transition:background .2s,color .2s,transform .2s}
+.btn:hover{background:var(--pink-d)}
+.btn .arr,.btn .sr{font-family:var(--en);font-size:1.2rem;transition:transform .2s}
+.btn:hover .arr{transform:translateX(5px)}
+.btn-sun{background:var(--pink);color:var(--navy)}
+.btn-sun:hover{background:#fff;color:var(--navy)}
+.btn-line{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #fff}
+.btn-line:hover{background:#fff;color:var(--navy)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips li{border:1px solid currentColor;padding:3px 14px;font-weight:700;font-size:.88rem;line-height:1.8;letter-spacing:.06em}
+
+/* ---------- FAQ ---------- */
+.faq{margin-top:40px}
+.faq details{background:#fff;color:var(--navy);border-left:4px solid var(--navy);margin-bottom:12px;box-shadow:0 2px 14px rgba(11,74,104,.06)}
+.dark .faq details{border-left-color:var(--teal)}
+.faq details[open]{border-left-color:var(--pink)}
+.faq summary{display:flex;align-items:flex-start;gap:16px;padding:20px 22px;min-height:44px;font-weight:900;font-size:1.04rem;line-height:1.6;cursor:pointer;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";margin-left:auto;font:500 1.7rem/1 var(--en);color:var(--pink-d);flex:none;padding-left:8px}
+.faq details[open] summary::after{content:"–"}
+.faq .q{font:700 1.5rem/1.15 var(--en);color:var(--teal-d);flex:none}
+.faq .a{padding:0 22px 24px 58px;color:var(--txt)}
+.faq .a ul{list-style:disc;padding-left:1.2em}
+.faq-note{margin-top:22px;font-size:.92rem;color:var(--mut)}
+.dark .faq-note{color:#C3CCD8}
+@media(max-width:560px){.faq .a{padding-left:22px}}
+
+/* ---------- SNS ---------- */
+.sns{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-top:44px}
+.sns a{display:flex;align-items:center;gap:20px;padding:28px 24px;min-height:44px;background:var(--navy);color:#fff;text-decoration:none;border-bottom:4px solid var(--teal);transition:background .2s,color .2s,transform .2s,border-color .2s}
+.sns a:hover{background:var(--ink);border-bottom-color:var(--pink);transform:translateY(-4px)}
+.sns svg{width:44px;height:44px;flex:none}
+.sns strong{display:block;font:700 1.55rem/1.2 var(--en);letter-spacing:.06em;text-transform:uppercase}
+.sns span{display:block;font-size:.9rem;line-height:1.6;color:var(--pale)}
+.sns .ext{display:inline;font-size:1rem;color:var(--pink)}
+.follow .sns a{background:rgba(10,122,144,.72);box-shadow:inset 0 0 0 1px rgba(255,255,255,.35)}
+.follow .sns a:hover{background:var(--ink)}
+
+/* ---------- contact ---------- */
+.contact-box{margin-top:40px;border-top:4px solid var(--navy);padding-top:30px}
+.contact-box p{color:var(--txt)}
+.mail{display:inline-flex;align-items:center;min-height:48px;margin-top:14px;font:700 clamp(1.2rem,4.6vw,2.5rem)/1.3 var(--en);letter-spacing:.02em;color:var(--navy);
+text-decoration:underline;text-decoration-color:var(--pink);text-decoration-thickness:3px;text-underline-offset:8px;padding:6px 0 12px;overflow-wrap:anywhere}
+.mail:hover{color:var(--pink-d)}
+
+/* ---------- photo band ---------- */
+.sec.partner,.sec.follow{background:linear-gradient(100deg,rgba(10,122,144,.97) 0%,rgba(11,74,104,.9) 50%,rgba(11,74,104,.5) 100%),var(--sea) center/cover no-repeat,var(--navy)}
+
+/* ---------- footer ---------- */
+.ft{background:var(--ink);color:#BAC4D1;padding:clamp(64px,9vw,110px) 0 36px;overflow:hidden}
+.ft .big{font:700 clamp(3.1rem,11.5vw,9rem)/.9 var(--en);text-transform:uppercase;color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.42);margin-bottom:44px}
+.ft .big b{color:var(--teal);-webkit-text-stroke:0;font-weight:700}
+.fname{color:#fff;font-weight:900;font-size:1.05rem}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin-top:48px;padding-top:40px;border-top:1px solid rgba(255,255,255,.14)}
+.cols h3{font-size:.8rem;font-weight:900;letter-spacing:.24em;color:var(--teal);margin-bottom:10px}
+.cols a{display:inline-block;padding:9px 0;color:#fff;text-decoration:none;font-weight:700;font-size:.95rem;line-height:1.6;min-height:44px}
+.cols a:hover{color:var(--pink);text-decoration:underline}
+.copy{margin-top:48px;font:500 .8rem/1 var(--en);letter-spacing:.3em;text-transform:uppercase;color:#96A2B3}
+@media(max-width:760px){.cols{grid-template-columns:1fr;gap:26px}}
+
+@media(max-width:760px){
+.sec.dark::after,.sec.price::after,.lg-hero::after{right:-150px;width:160px;height:280px;opacity:.75}
+.btn{padding:10px 18px;letter-spacing:.04em;font-size:.95rem}
+.vno{font-size:6rem;top:-14px}
+}
+/* ---------- motion ---------- */
+.js .rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s cubic-bezier(.16,1,.3,1)}
+.js .rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+html{scroll-behavior:auto}
+*,*::before,*::after{animation:none!important;transition:none!important}
+.js .rv{opacity:1;transform:none}
+}
+
+:root{--sea:url(../osl_sea.jpg)}
+@media(max-width:1380px){.t-pb .wm small{display:none}.nav{gap:20px}}
+/* hero: 全幅の写真 × 暗い重ね × 白抜きの大見出し */
+.hero{position:relative;display:flex;align-items:center;min-height:min(90vh,860px);background:var(--ink);color:#fff;overflow:hidden}
+.hero-bgimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% center;animation:kb 22s ease-out both}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(100deg,rgba(10,122,144,.97) 0%,rgba(11,74,104,.9) 44%,rgba(11,74,104,.3) 100%)}
+.hero::after{content:"";position:absolute;z-index:1;top:-60px;right:9%;width:200px;height:140%;pointer-events:none;
+background:linear-gradient(90deg,var(--teal) 0 10px,transparent 10px 34px,var(--pink) 34px 44px,transparent 44px);transform:skewX(-22deg);opacity:.9}
+.hero-in{position:relative;z-index:2;width:100%;padding-top:64px;padding-bottom:72px}
+.kicker{display:inline-flex;align-items:center;gap:10px;background:var(--pink);color:var(--navy);font-weight:900;font-size:.9rem;letter-spacing:.08em;padding:5px 14px;margin-bottom:26px;animation:up .9s cubic-bezier(.16,1,.3,1) both}
+.kicker i{width:8px;height:8px;border-radius:50%;background:var(--navy);animation:blink 1.6s ease-in-out infinite}
+.hero-en{font:700 clamp(3.3rem,13.2vw,10.8rem)/.9 var(--en);text-transform:uppercase;color:#fff;margin-bottom:30px;white-space:nowrap;animation:up .9s .08s cubic-bezier(.16,1,.3,1) both}
+.hero-en span{color:transparent;-webkit-text-stroke:1.5px #fff}
+.hero-en b{font-weight:700;color:var(--teal)}
+.hero-en small{display:flex;align-items:center;gap:16px;margin-top:20px;font:500 clamp(.9rem,2vw,1.35rem)/1 var(--en);letter-spacing:.46em;color:#fff;white-space:normal}
+.hero-en small::before{content:"";width:48px;height:2px;background:var(--pink);flex:none}
+.hero h1{font-weight:900;font-size:clamp(1.4rem,2.7vw,2.1rem);line-height:1.6;letter-spacing:.05em;animation:up .9s .16s cubic-bezier(.16,1,.3,1) both}
+.hero h1>span{display:inline-block}
+.hero h1 .mark{background:linear-gradient(transparent 64%,rgba(0,178,178,.7) 64%)}
+.hero .sub{margin-top:16px;max-width:33em;color:var(--pale);font-size:1.04rem;animation:up .9s .22s cubic-bezier(.16,1,.3,1) both}
+.hero .chips{margin-top:22px}
+.btns{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+@keyframes up{from{opacity:0;transform:translateY(28px)}}
+@keyframes kb{from{transform:scale(1.12)}}
+@keyframes blink{50%{opacity:.25}}
+@media(max-width:760px){
+.hero{min-height:0}
+.hero::before{background:linear-gradient(180deg,rgba(10,122,144,.94),rgba(11,74,104,.86) 60%,rgba(11,74,104,.72))}
+.hero::after{right:-90px;opacity:.5}
+.hero-in{padding-top:48px;padding-bottom:56px}
+.btns .btn{width:100%}
+}
+
+/* いま決まっていること */
+.keys{background:var(--ink);color:#fff;--tbd:#FF5C7C}
+.keys dl{display:grid;grid-template-columns:repeat(4,1fr)}
+.keys dl>div{padding:30px 26px 32px;border-left:1px solid rgba(255,255,255,.14)}
+.keys dl>div:last-child{border-right:1px solid rgba(255,255,255,.14)}
+.keys dt{font:700 1.05rem/1 var(--en);letter-spacing:.3em;color:var(--teal);display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.keys dt small{font:700 .78rem/1 var(--jp);letter-spacing:.1em;color:#C3CCD8}
+.keys dd{font-weight:900;font-size:1.18rem;line-height:1.55}
+.keys dd small{display:block;font-size:.86rem;font-weight:700;color:#C3CCD8}
+@media(max-width:860px){.keys dl{grid-template-columns:1fr 1fr}.keys dl>div{padding:22px 16px;border-bottom:1px solid rgba(255,255,255,.14)}.keys .wrap{padding:0}}
+
+/* 目次 */
+.toc{background:var(--navy);color:#fff;padding:30px 0 36px}
+.toc p{font-weight:900;font-size:.9rem;letter-spacing:.24em;color:var(--teal);margin-bottom:14px}
+.toc ul{display:flex;flex-wrap:wrap;gap:10px;counter-reset:t}
+.toc a{counter-increment:t;display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:6px 16px;border:1px solid rgba(255,255,255,.45);color:#fff;font-weight:700;font-size:.93rem;text-decoration:none;transition:background .2s,color .2s}
+.toc a::before{content:counter(t,decimal-leading-zero);font:700 .95rem/1 var(--en);color:var(--pink);letter-spacing:.06em}
+.toc a:hover{background:#fff;color:var(--navy)}
+.toc a:hover::before{color:var(--pink-d)}
+
+/* 番号つきの説明 */
+.facts li{display:flex;gap:22px;padding:24px 0;border-bottom:1px solid var(--line)}
+.facts li:first-child{border-top:2px solid var(--navy)}
+.rules .facts li{border-bottom-color:#D5DCE4}
+.facts .num{font:700 3.3rem/1 var(--en);color:transparent;-webkit-text-stroke:1.5px var(--teal-d);width:54px;flex:none}
+.facts h3{font-size:1.18rem;font-weight:900;line-height:1.6;margin-bottom:6px}
+.facts h3 small{display:inline-block;font-size:.76rem;font-weight:900;letter-spacing:.06em;background:var(--navy);color:#fff;padding:2px 9px;margin-left:6px;vertical-align:middle;line-height:1.6}
+.facts p{color:var(--txt)}
+.about-grid,.rules-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:56px;margin-top:48px;align-items:start}
+.court{background:#fff;border-top:4px solid var(--navy);padding:24px;box-shadow:0 10px 40px rgba(11,74,104,.08)}
+.court svg{width:100%;height:auto}
+.court figcaption{margin-top:12px;font-size:.92rem;color:var(--mut)}
+.rules-grid .court{position:sticky;top:100px}
+.legend{margin-top:14px;display:grid;gap:8px}
+.legend li{display:flex;gap:10px;font-size:.93rem;line-height:1.7;color:var(--txt)}
+.legend i{width:16px;height:16px;flex:none;margin-top:5px;border:1.5px solid var(--navy)}
+.lose{margin-top:52px;background:var(--navy);color:#fff;padding:34px clamp(22px,4vw,44px) 38px}
+.lose h3{display:flex;align-items:center;gap:16px;font-size:1.2rem;font-weight:900;margin-bottom:20px}
+.lose h3::before{content:"";width:30px;height:3px;background:var(--pink);flex:none}
+.lose ul{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.lose li{border-left:3px solid var(--teal);padding:4px 0 4px 16px;font-weight:700}
+@media(max-width:900px){.about-grid,.rules-grid{grid-template-columns:1fr;gap:34px}.rules-grid .court{position:static}.lose ul{grid-template-columns:1fr}.court{padding:16px}}
+@media(max-width:480px){.facts li{gap:14px}.facts .num{font-size:2.7rem;width:38px}}
+
+/* こんな大会 */
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:48px;counter-reset:c}
+.card{counter-increment:c;position:relative;overflow:hidden;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.2);border-top:4px solid var(--teal);padding:36px 32px 36px;transition:transform .35s,border-color .35s}
+.card:nth-child(even){border-top-color:var(--pink)}
+.card::before{content:counter(c,decimal-leading-zero);position:absolute;right:16px;top:-8px;font:700 4.6rem/1 var(--en);color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.2);pointer-events:none}
+.card:hover{transform:translateY(-6px)}
+.card h3{position:relative;font-size:1.35rem;font-weight:900;line-height:1.5;margin-bottom:10px;padding-right:2.4em}
+.card p{position:relative;color:var(--pale)}
+.plan{display:inline-block;margin-top:18px;border:1.5px solid var(--teal);color:var(--teal);font-weight:900;font-size:.86rem;padding:2px 12px;letter-spacing:.06em}
+.spec{width:100%;border-collapse:collapse;margin-top:60px;background:#fff;color:var(--navy)}
+.spec caption{caption-side:top;text-align:left;font-weight:900;font-size:1.12rem;color:#fff;padding:0 0 16px;background:var(--navy)}
+.spec th,.spec td{text-align:left;padding:17px 22px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.7}
+.spec th{width:10em;background:var(--grey);font-weight:900;border-left:4px solid var(--teal)}
+.spec td{font-weight:700}
+@media(max-width:700px){.cards{grid-template-columns:1fr}.spec th{width:6.4em;padding:14px 12px}.spec td{padding:14px 12px}}
+
+/* 持ち物 */
+.items{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:46px;counter-reset:i}
+.items li{counter-increment:i;background:var(--navy);color:#fff;border-top:4px solid var(--teal);padding:26px 24px 28px;transition:transform .3s,border-color .3s}
+.items li::before{content:counter(i,decimal-leading-zero);display:block;font:700 2.6rem/1 var(--en);color:transparent;-webkit-text-stroke:1.5px var(--teal);margin-bottom:18px}
+.items li:hover{transform:translateY(-5px);border-top-color:var(--pink)}
+.items h3{font-size:1.1rem;font-weight:900;line-height:1.5;margin-bottom:6px}
+.items p{font-size:.97rem;color:var(--pale);line-height:1.8}
+.items-sub{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+.items-sub>div{background:var(--grey);border-left:4px solid var(--teal);padding:18px 22px}
+.items-sub b{display:block;font-weight:900;font-size:1.05rem}
+@media(max-width:900px){.items{grid-template-columns:1fr 1fr}.items-sub{grid-template-columns:1fr}}
+@media(max-width:400px){.items li{padding:22px 16px}}
+
+/* 参加費 */
+.sec.price{background:var(--ink)}
+.price-box{margin-top:30px;max-width:780px}
+.yen{font:700 clamp(5.4rem,19vw,11.5rem)/1 var(--en);letter-spacing:.01em;color:#fff;display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 16px}
+.yen small{font:900 clamp(1.05rem,2.4vw,1.5rem)/1.4 var(--jp);color:var(--teal)}
+.pair{display:inline-block;background:var(--pink);color:var(--navy);font-weight:900;font-size:1.08rem;padding:5px 18px;margin-top:12px}
+.price-list{margin-top:34px}
+.price-list li{padding:15px 0 15px 26px;border-top:1px solid rgba(255,255,255,.2);color:#EDF1F6;position:relative}
+.price-list li:last-child{border-bottom:1px solid rgba(255,255,255,.2)}
+.price-list li::before{content:"";position:absolute;left:2px;top:1.75em;width:10px;height:2px;background:var(--pink)}
+
+/* ステップ */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:46px;counter-reset:s}
+.steps li{counter-increment:s;background:var(--grey);border-top:4px solid var(--navy);padding:28px 24px 30px;position:relative}
+.steps li::before{content:"STEP " counter(s,decimal-leading-zero);display:block;font:700 1rem/1 var(--en);letter-spacing:.22em;color:var(--pink-d);margin-bottom:16px}
+.steps h3{font-size:1.12rem;font-weight:900;line-height:1.55;margin-bottom:8px}
+.steps p{color:var(--txt);font-size:.98rem;line-height:1.85}
+.now{display:inline-block;background:var(--pink);color:var(--navy);font-size:.76rem;font-weight:900;padding:1px 9px;margin-left:6px;vertical-align:middle;letter-spacing:.06em}
+#flow .steps li:first-child{background:var(--navy);color:#fff;border-top-color:var(--pink)}
+#flow .steps li:first-child p{color:var(--pale)}
+#flow .steps li:first-child::before{color:var(--teal)}
+
+/* 返金 */
+.refund{width:100%;border-collapse:collapse;margin-top:44px;background:#fff;box-shadow:0 10px 40px rgba(11,74,104,.07)}
+.refund thead th{background:var(--navy);color:#fff;text-align:left;padding:14px 22px;font-weight:900;letter-spacing:.16em;font-size:.9rem}
+.refund tbody th,.refund td{text-align:left;padding:20px 22px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.7}
+.refund tbody th{width:42%;font-weight:900}
+.refund .yes,.refund .no{display:inline-block;font-weight:900;color:#fff;padding:2px 14px;letter-spacing:.06em}
+.refund .yes{background:var(--teal-d)}.refund .no{background:var(--navy)}
+.refund small{display:block;margin-top:8px;font-size:.92rem;color:var(--mut)}
+@media(max-width:560px){.refund thead th,.refund tbody th,.refund td{padding:14px 12px}}
+
+/* === 面の土台 ===  (計器ふうの線・座標ラベル・点のマスは外した。柄は下の OKI-PATTERN) */
+.sec{isolation:isolate;--base:#fff}
+.sec.sand,.sec.rules{--base:#F3F5F8}
+.ft{position:relative;isolation:isolate}
+.ft .copy{position:relative}
+/* === MOBILE TYPE POLISH START ===  スマホの改行・文字組み・タップのしやすさ。文章は変えていない(<wbr>=文節の切れ目, .nb=段落の最後を1文字だけ残さない) */
+body{line-break:strict}
+h1,h2,h3,.lead,.hero .sub,.keys dd,.spec td,.spec caption,.refund tbody th,.refund small,.price-list li,.note,.lose li,.toc a span,.ph{word-break:keep-all;overflow-wrap:anywhere}
+.nb{white-space:nowrap}
+.btn{text-align:center}
+h1,h2,h3,.btn .ph,.toc a span{text-wrap:balance}
+.wrap{padding-left:max(clamp(20px,5vw,56px),env(safe-area-inset-left));padding-right:max(clamp(20px,5vw,56px),env(safe-area-inset-right))}
+.ttl-en{font-size:clamp(min(2.7rem,11.5vw),7.2vw,5.8rem);overflow-wrap:normal}
+.sec p a:not([class]),.sec .a a:not([class]),.sec .price-list a{padding:.65em 0}
+.cols a{min-width:44px}
+.toc a::before{flex:none}
+.ft{padding-bottom:max(36px,calc(env(safe-area-inset-bottom) + 24px))}
+.court svg text{font-family:var(--jp)}
+@supports(height:100dvh){.menu .panel{max-height:calc(100dvh - 72px)}}
+.menu .panel{padding-bottom:max(28px,calc(env(safe-area-inset-bottom) + 16px))}
+@media(max-width:900px){.facts h3 small{display:table;margin:8px 0 4px}}
+@media(max-width:600px){
+.hero-en{font-size:17.2vw;margin-bottom:26px}
+}
+@media(max-width:560px){
+@supports(height:100dvh){.menu .panel{max-height:calc(100dvh - 64px)}}
+.ticker{padding:14px 0}
+.ticker span{font-size:.9rem;margin-right:44px}
+.hero h1>span:first-child{display:block}
+.hero .sub{font-size:1.02rem;line-height:1.85}
+.keys dl>div{padding:20px 12px 22px 16px}
+.keys dl>div:nth-child(odd){padding-left:20px}
+.keys dt{font-size:.95rem;letter-spacing:.24em;gap:10px;margin-bottom:10px}
+.keys dd{font-size:1.06rem;line-height:1.5}
+.keys dd small{font-size:.86rem;margin-top:3px}
+.toc ul{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.toc a{display:flex;min-height:52px;padding:6px 10px;gap:8px;font-size:.9rem;line-height:1.35}
+.ttl-en{margin-bottom:22px}
+.sec h2{letter-spacing:.02em;line-height:1.5}
+.lead{margin-top:22px;font-size:1.03rem;line-height:1.85}
+.facts li{padding:22px 0}
+.facts h3{font-size:1.14rem;line-height:1.5}
+.facts p,.card p,.faq .a,.steps p,.items p{font-size:1rem;line-height:1.85}
+.note,.court figcaption,.faq-note,.legend li,.refund small{font-size:.94rem;line-height:1.75}
+.notice{font-size:1rem;line-height:1.8;padding:16px 18px}
+.court{padding:14px 12px 16px}
+.lose{margin-top:40px;padding:28px 20px 30px}
+.lose h3{font-size:1.14rem;line-height:1.5;gap:12px;align-items:flex-start}
+.lose h3::before{width:22px;margin-top:.7em}
+.card{padding:28px 22px 30px}
+.card h3{font-size:1.24rem;padding-right:3.4em}
+.spec{margin-top:48px}
+.spec caption{font-size:1.06rem;line-height:1.5}
+.spec th{width:5.8em;padding:14px 8px 14px 12px}
+.faq summary{padding:18px 16px;gap:12px;font-size:1.02rem;line-height:1.55}
+.faq .a{padding:0 18px 22px}
+.items{grid-template-columns:1fr;gap:10px;margin-top:38px}
+.items li{display:grid;grid-template-columns:50px 1fr;column-gap:14px;align-items:start;padding:20px 18px 22px}
+.items li::before{grid-row:1/span 2;margin:2px 0 0;font-size:2.3rem}
+.items h3,.items p{grid-column:2}
+.items h3{margin-bottom:2px}
+.items-sub{gap:10px;margin-top:10px}
+.items-sub>div{padding:16px 18px;line-height:1.8}
+.price-list{margin-top:28px}
+.price-list li{padding:14px 0 14px 24px;line-height:1.8}
+.steps{gap:12px;margin-top:38px}
+.steps li{padding:24px 20px 26px}
+.refund{margin-top:36px}
+.refund tbody th{width:37%}
+.refund thead th{letter-spacing:.12em}
+.sns{margin-top:36px;gap:12px}
+.sns a{padding:22px 20px;gap:16px}
+.contact-box{margin-top:34px;padding-top:26px}
+}
+@media(max-width:350px){.toc ul{grid-template-columns:1fr}.toc a{min-height:48px}}
+/* === MOBILE TYPE POLISH END === */
+/* === BRIGHT SEA × HIBISCUS START ===  明るいテクノロジー × ハイビスカスと沖縄の海。
+   暗い面をやめ、白 / 白砂 #FFFBF2 / 浅瀬のターコイズ #E8FBFA を土台に。花と波はすべて自作のSVG/CSS。文章は変えていない */
+:root{--navy:#0B4A68;--ink:#0B4A68;--grey:#FFFBF2;--sand:#FFFBF2;--aq:#E8FBFA;--line:#DCE5E7;--txt:#0B4A68;--mut:#3D6E85;--pale:#0B4A68;--tbd:#C8102E;
+--wv-t:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1440' height='60' viewBox='0 0 1440 60'%3E%3Cpath d='M0 0H1440V16C1370 34 1300 6 1215 20S1080 40 990 24 850 4 750 20 595 42 495 26 355 4 245 20 85 38 0 18z' fill='%23fff'/%3E%3Cpath d='M0 30C85 50 245 32 355 16S495 38 595 54 750 32 850 16 990 36 1080 52 1215 32 1300 18 1370 46 1440 28' fill='none' stroke='%23fff' stroke-opacity='.75' stroke-width='2'/%3E%3C/svg%3E");
+--wv-b:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1440' height='60' viewBox='0 0 1440 60'%3E%3Cg transform='translate(1440 60) scale(-1 -1)'%3E%3Cpath d='M0 0H1440V16C1370 34 1300 6 1215 20S1080 40 990 24 850 4 750 20 595 42 495 26 355 4 245 20 85 38 0 18z' fill='%23fff'/%3E%3Cpath d='M0 30C85 50 245 32 355 16S495 38 595 54 750 32 850 16 990 36 1080 52 1215 32 1300 18 1370 46 1440 28' fill='none' stroke='%23fff' stroke-opacity='.75' stroke-width='2'/%3E%3C/g%3E%3C/svg%3E")}
+html{background:#BFEFEA}
+/* ---------- 書体: Zen Kaku Gothic New / Oswald / Space Grotesk ---------- */
+body{font-weight:500;letter-spacing:.02em;line-height:1.85;color:var(--navy)}
+h1,h2,h3,.hero h1,.sec h2{letter-spacing:-.01em}
+.note,.faq-note,.court figcaption,.legend li,.refund small{font-weight:400}
+.wm small{font:700 .7rem/1 var(--ui);letter-spacing:.3em}
+.ticker span{font:700 .86rem/1.4 var(--ui);letter-spacing:.14em;text-transform:uppercase}
+.eyebrow .no{font:700 .95rem/1 var(--ui);letter-spacing:.2em}
+.panel .en{font:700 .9rem/1 var(--ui);letter-spacing:.12em}
+.keys dt{font:700 .92rem/1 var(--ui);letter-spacing:.26em;text-transform:uppercase}
+.keys dt small{font:700 .78rem/1 var(--jp);letter-spacing:.1em}
+.toc a::before{font:700 .88rem/1 var(--ui);letter-spacing:.08em}
+.steps li::before{font:700 .9rem/1 var(--ui);letter-spacing:.22em}
+.copy{font:500 .78rem/1 var(--ui);letter-spacing:.3em}
+.hero-en small{font:500 clamp(.86rem,1.9vw,1.25rem)/1 var(--ui);letter-spacing:.4em;text-transform:uppercase}
+.yen{letter-spacing:0;font-variant-numeric:lining-nums tabular-nums;gap:10px 14px}
+.yen small{font:900 clamp(1.05rem,2.4vw,1.5rem)/1.4 var(--jp);letter-spacing:.04em}
+.pair{letter-spacing:.04em;font-variant-numeric:tabular-nums}
+.keys dd,.spec td{font-variant-numeric:lining-nums}
+.mail{letter-spacing:.02em}
+
+/* ---------- ヘッダー: 白 ---------- */
+.hd{background:rgba(255,255,255,.96);color:var(--navy);border-bottom:1px solid rgba(11,74,104,.14)}
+.brand,.nav a{color:var(--navy)}
+.hd-cta:hover{background:var(--navy);color:#fff}
+.menu summary i{background:var(--navy);box-shadow:0 -8px 0 var(--navy),0 8px 0 var(--navy)}
+.menu[open] summary i{background:var(--pink-d);box-shadow:none}
+.menu .panel{background:#fff;box-shadow:0 22px 40px rgba(11,74,104,.16)}
+.panel>a{color:var(--navy);border-bottom-color:rgba(11,74,104,.13)}
+.panel .en{color:var(--teal-d)}
+.sw .o{box-shadow:inset 0 0 0 1.5px var(--navy)}
+
+/* ---------- ヒーロー: 写真(海とハイビスカス)を明るく見せる ---------- */
+.hero{background:var(--aq);color:var(--navy)}
+.hero-bgimg{object-position:100% center;transform:scaleX(-1);animation:kb2 22s ease-out both}
+@keyframes kb2{from{transform:scale(-1.1,1.1)}}
+.hero::before{background:
+linear-gradient(98deg,rgba(255,255,255,.84) 0%,rgba(255,255,255,.78) 38%,rgba(255,255,255,.42) 56%,rgba(255,255,255,0) 74%)}
+.hero::after{display:none}
+.hero-en{color:var(--navy)}
+.hero-en span{-webkit-text-stroke:1.5px var(--navy)}
+.hero-en b{color:var(--navy)}
+.hero-en small{color:var(--navy)}
+.hero h1 .mark{background:linear-gradient(transparent 62%,rgba(0,178,178,.4) 62%)}
+.hero .sub{color:var(--txt)}
+.btn-sun:hover{background:var(--navy);color:#fff}
+.btn-line{background:rgba(255,255,255,.82);color:var(--navy);box-shadow:inset 0 0 0 2px var(--navy)}
+.btn-line:hover{background:var(--navy);color:#fff}
+@media(max-width:760px){
+.hero{display:block;padding-top:min(50vw,250px)}
+.hero-bgimg{inset:0 0 auto 0;height:min(60vw,300px);object-position:0% center}
+.hero::before{background:linear-gradient(180deg,rgba(232,251,250,0) 0,rgba(232,251,250,0) calc(min(50vw,250px) - 64px),#F3FDFC min(57vw,285px),#fff 100%)}
+.hero-in{padding-top:0;padding-bottom:52px}
+}
+
+/* ---------- 帯 ---------- */
+.keys{background:var(--sand);color:var(--navy);--tbd:#C8102E;border-bottom:1px solid rgba(11,74,104,.12)}
+.keys dl>div,.keys dl>div:last-child{border-color:rgba(11,74,104,.15)}
+.keys dt{color:var(--teal-d)}
+.keys dt small,.keys dd small{color:var(--mut)}
+.toc{color:var(--navy);background:
+linear-gradient(90deg,var(--aq) 0,var(--aq) 52%,rgba(232,251,250,0) 100%),
+linear-gradient(180deg,#E8FBFA,#D9F7F3)}
+.toc p{color:var(--navy)}
+.toc a{background:#fff;color:var(--navy);border-color:rgba(11,74,104,.3)}
+.toc a::before{color:var(--pink-d)}
+.toc a:hover{background:var(--navy);color:#fff}
+.toc a:hover::before{color:#FF8FA6}
+
+/* ---------- 面の色 ---------- */
+.sec.sand,.sec.rules{--base:#FFFBF2}
+.sec.dark,.sec.price,.sec.follow{color:var(--navy)}
+.sec.dark::after{display:none}
+.dark .eyebrow,.follow .eyebrow{color:var(--teal-d)}
+.dark .eyebrow .no,.follow .eyebrow .no{color:var(--pink-d)}
+.dark .ttl-en,.price .ttl-en,.follow .ttl-en{color:var(--navy)}
+.dark .ttl-en span,.price .ttl-en span,.follow .ttl-en span{-webkit-text-stroke-color:var(--navy)}
+.dark .note,.dark .faq-note{color:var(--mut)}
+.dark>.wrap>p a:not([class]){color:var(--teal-d)}
+
+/* こんな大会: 浅瀬 */
+#taikai{--base:#E8FBFA}
+.card{background:#fff;border-color:var(--teal) rgba(11,74,104,.1) rgba(11,74,104,.1);box-shadow:0 12px 34px rgba(0,124,124,.12)}
+.card::before{-webkit-text-stroke-color:rgba(11,74,104,.22)}
+.plan{border-color:var(--teal-d);color:var(--teal-d)}
+.spec{box-shadow:0 12px 34px rgba(0,124,124,.1)}
+.spec caption{color:var(--navy);background:transparent}
+
+/* 持ち物・ラリー負け・いまここ: 濃紺の箱をやめる */
+.items li{background:var(--aq);color:var(--navy);box-shadow:inset 0 0 0 1px rgba(0,124,124,.16)}
+.items li::before{-webkit-text-stroke-color:var(--teal-d)}
+.lose{background:var(--aq);color:var(--navy);box-shadow:inset 0 0 0 1px rgba(0,124,124,.18),inset 5px 0 0 var(--pink)}
+#flow .steps li:first-child{background:var(--aq);color:var(--navy)}
+#flow .steps li:first-child::before{color:var(--teal-d)}
+
+/* 参加費: エメラルドの海 */
+.sec.price{--base:#8FE6DE;background:
+var(--wv-t) left top/1440px 60px repeat-x,
+var(--wv-b) left bottom/1440px 60px repeat-x,
+radial-gradient(34% 26% at 74% 22%,rgba(255,255,255,.5),transparent 70%),
+radial-gradient(26% 20% at 92% 78%,rgba(255,255,255,.34),transparent 70%),
+linear-gradient(166deg,#D2F6F1 0%,#9BE9E1 32%,#58D6D0 68%,#2CC3C6 100%)}
+.sec.price::after{display:none}
+.price .eyebrow,.price .eyebrow .no{color:var(--navy)}
+.sec.price h2::after{background:var(--navy)}
+.yen,.yen small{color:var(--navy)}
+.price-list li{color:var(--navy);border-top-color:rgba(11,74,104,.28)}
+.price-list li:last-child{border-bottom-color:rgba(11,74,104,.28)}
+.price-list li::before{background:var(--navy)}
+.sec.price .price-list a{color:var(--navy)}
+
+/* お知らせ: 海の写真を明るく */
+.sec.follow{--base:#fff;background:
+linear-gradient(100deg,rgba(255,255,255,.97) 0%,rgba(246,253,252,.94) 46%,rgba(232,251,250,.3) 76%,rgba(232,251,250,0) 100%),
+var(--sea) center/cover no-repeat,var(--aq)}
+.sns a,.follow .sns a{background:#fff;color:var(--navy);box-shadow:0 10px 30px rgba(11,74,104,.14)}
+.sns a:hover,.follow .sns a:hover{background:var(--aq);color:var(--navy)}
+
+/* フッター: 白砂 → 浅瀬 */
+.ft{color:var(--txt);padding-bottom:max(150px,calc(env(safe-area-inset-bottom) + 138px));background:
+linear-gradient(180deg,#FFFBF2 0,#F3FBF8 34%,#D3F5F0 74%,#A6EAE3 100%)}
+.ft .big{-webkit-text-stroke:1.5px rgba(11,74,104,.6)}
+.fname,.cols a{color:var(--navy)}
+.cols{border-top-color:rgba(11,74,104,.16)}
+.cols h3{color:var(--teal-d)}
+.cols a:hover{color:var(--pink-d)}
+.copy{color:var(--navy)}
+
+/* ---------- ハイビスカス(自作SVG。花びらの重なりが透ける) ---------- */
+.hb-defs{position:absolute}
+.hb{position:absolute;z-index:-1;pointer-events:none;overflow:visible;max-width:none;--p1:#FF2D55;--p2:#B00E2E;--ps:none;--pv:rgba(255,255,255,.55);--l1:#00A3A3;--ls:none;--lv:rgba(255,255,255,.5);--sc:#D9123C;--sa:#FFD23F;--po:.84}
+.hp{fill:var(--p1);fill-opacity:var(--po);stroke:var(--ps);stroke-width:1}
+.he{fill:var(--p2);fill-opacity:.55}
+.hv{fill:none;stroke:var(--pv);stroke-width:.7;stroke-linecap:round}
+.hc{fill:none;stroke:var(--sc);stroke-width:var(--cw,3.2);stroke-linecap:round}
+.hfl{fill:none;stroke:var(--sc);stroke-width:.9}
+.ha{fill:var(--sa)}.hs{fill:var(--sc)}
+.hl{fill:var(--l1);fill-opacity:.82;stroke:var(--ls);stroke-width:1;stroke-linejoin:round}
+.hlv{fill:none;stroke:var(--lv);stroke-width:.8}
+.hst{fill:none;stroke:var(--stc,#00A3A3);stroke-width:var(--stw,3);stroke-linecap:round}
+.hb.line{--p1:none;--p2:none;--ps:#D9123C;--pv:rgba(217,18,60,.5);--l1:none;--ls:#007C7C;--lv:rgba(0,124,124,.6);--sc:#D9123C;--sa:#D9123C;--stc:#007C7C;--stw:1.2;--cw:1.6}
+.hb-about{width:440px;height:440px;top:-96px;right:-70px;transform:rotate(-76deg)}
+.hb-taikai{width:520px;height:520px;top:-120px;right:-90px;transform:rotate(-70deg)}
+.hb-fee{width:470px;height:470px;top:50%;right:max(3%,calc(50% - 600px));margin-top:-225px;transform:rotate(14deg);z-index:0;--l1:#007C7C;--stc:#007C7C;--po:.9}
+.hb-ft{width:300px;height:300px;right:-34px;bottom:-66px;transform:rotate(8deg)}
+.sec.price>.wrap{z-index:2}
+@media(max-width:1100px){.hb-fee{width:360px;height:360px;margin-top:-170px;right:-40px}}
+@media(max-width:760px){
+.sec.price{background:
+var(--wv-t) left top/900px 38px repeat-x,
+var(--wv-b) left bottom/900px 38px repeat-x,
+linear-gradient(172deg,#D2F6F1 0%,#9BE9E1 30%,#58D6D0 72%,#2CC3C6 100%)}
+.sec.follow{padding-bottom:calc(clamp(76px,10vw,136px) + 150px);background:
+linear-gradient(180deg,#fff 0,rgba(255,255,255,.97) calc(100% - 250px),rgba(255,255,255,0) calc(100% - 120px)),
+var(--sea) right bottom/auto 270px no-repeat,#fff}
+.hb-about{width:188px;height:188px;top:-58px;right:-52px}
+.hb-taikai{width:200px;height:200px;top:-62px;right:-56px}
+.hb-fee{width:176px;height:176px;top:-34px;right:-50px;margin-top:0;transform:rotate(-74deg)}
+.hb-ft{width:190px;height:190px;right:-30px;bottom:-46px}
+}
+@media(min-width:761px) and (max-width:960px){.cols{grid-template-columns:1fr 1.5fr 1.25fr;gap:24px}}
+@media(max-width:400px){.hb-about,.hb-taikai{width:150px;height:150px;top:-50px;right:-46px}}
+/* === BRIGHT SEA × HIBISCUS END === */
+/* === BRIGHT BEACH START ===  沖縄の昼の明るい海と白い砂浜を、ページ全体で。
+   空 → 水平線 → 海 → 波打ちぎわ → 砂浜 の順に面をつなぐ。暗い面は使わない。文字は深い海の青。
+   柄は OKI-PATTERN(沖縄の織りと染めの粒)だけ。文章は変えていない */
+:root{--navy:#0B4A68;--ink:#0B4A68;--txt:#0B4A68;--mut:#3D6E85;--pale:#0B4A68;
+--teal:#1FB8C4;--teal-d:#0A7A90;--sea-d:#0A7A90;--sea-t:#0A7A90;--pink:#FF2D55;--pink-d:#D9123C;--tbd:#C8102E;
+--sh:#BFF3EE;--em:#5FD9CF;--tq:#1FB8C4;--co:#2E86C8;--s0:#FFFBF2;--s1:#F6EBD3;--s2:#E9D9B8;
+--line:#CFE4E8;--grey:#FFFBF2;--sand:#FFFBF2;--aq:#E6FAF7;
+--grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140' viewBox='0 0 140 140'%3E%3Ccircle cx='46.0' cy='22.5' r='0.45' fill='%23B4935A' fill-opacity='.22'/%3E%3Ccircle cx='113.7' cy='14.8' r='0.45' fill='%23B4935A' fill-opacity='.38'/%3E%3Ccircle cx='31.2' cy='13.7' r='0.9' fill='%23B4935A' fill-opacity='.22'/%3E%3Ccircle cx='34.7' cy='76.9' r='0.45' fill='%23B4935A' fill-opacity='.38'/%3E%3Ccircle cx='18.8' cy='32.4' r='0.45' fill='%23B4935A' fill-opacity='.38'/%3E%3Ccircle cx='81.6' cy='8.7' r='0.55' fill='%23B4935A' fill-opacity='.22'/%3E%3Ccircle cx='77.7' cy='20.1' r='0.9' fill='%23B4935A' fill-opacity='.22'/%3E%3Ccircle cx='75.5' cy='79.6' r='0.55' fill='%23B4935A' fill-opacity='.22'/%3E%3Ccircle cx='81.1' cy='88.9' r='0.7' fill='%23B4935A' fill-opacity='.22'/%3E%3Ccircle cx='76.5' cy='10.5' r='0.45' fill='%23B4935A' fill-opacity='.38'/%3E%3Ccircle cx='30.0' cy='94.5' r='0.9' fill='%23B4935A' fill-opacity='.3'/%3E%3Ccircle cx='65.3' cy='127.6' r='0.7' fill='%23B4935A' fill-opacity='.3'/%3E%3Ccircle cx='35.8' cy='26.4' r='0.55' fill='%23B4935A' fill-opacity='.22'/%3E%3Ccircle cx='80.1' cy='73.4' r='0.7' fill='%23B4935A' fill-opacity='.38'/%3E%3Ccircle cx='63.0' cy='84.8' r='0.45' fill='%23B4935A' fill-opacity='.22'/%3E%3Ccircle cx='71.6' cy='24.4' r='0.7' fill='%23B4935A' fill-opacity='.22'/%3E%3Ccircle cx='128.9' cy='59.4' r='0.45' fill='%23B4935A' fill-opacity='.38'/%3E%3Ccircle cx='79.9' cy='121.1' r='0.7' fill='%23B4935A' fill-opacity='.3'/%3E%3Ccircle cx='96.6' cy='82.8' r='0.9' fill='%23B4935A' fill-opacity='.22'/%3E%3Ccircle cx='116.2' cy='130.5' r='0.9' fill='%23B4935A' fill-opacity='.38'/%3E%3Ccircle cx='92.3' cy='10.3' r='0.7' fill='%23B4935A' fill-opacity='.38'/%3E%3Ccircle cx='80.6' cy='94.6' r='0.9' fill='%23B4935A' fill-opacity='.3'/%3E%3Ccircle cx='99.5' cy='122.6' r='0.7' fill='%23B4935A' fill-opacity='.22'/%3E%3Ccircle cx='129.9' cy='50.3' r='0.45' fill='%23B4935A' fill-opacity='.3'/%3E%3Ccircle cx='10.0' cy='106.5' r='0.55' fill='%23B4935A' fill-opacity='.38'/%3E%3Ccircle cx='35.7' cy='55.2' r='0.9' fill='%23B4935A' fill-opacity='.22'/%3E%3Ccircle cx='24.6' cy='56.6' r='0.7' fill='%23B4935A' fill-opacity='.22'/%3E%3Ccircle cx='113.4' cy='119.5' r='0.7' fill='%23B4935A' fill-opacity='.38'/%3E%3Ccircle cx='58.5' cy='50.8' r='0.9' fill='%23B4935A' fill-opacity='.22'/%3E%3Ccircle cx='22.5' cy='26.0' r='0.55' fill='%23B4935A' fill-opacity='.38'/%3E%3Ccircle cx='33.7' cy='68.0' r='0.55' fill='%23B4935A' fill-opacity='.3'/%3E%3Ccircle cx='40.3' cy='21.8' r='0.7' fill='%23B4935A' fill-opacity='.38'/%3E%3Ccircle cx='79.0' cy='131.6' r='0.45' fill='%23B4935A' fill-opacity='.3'/%3E%3Ccircle cx='124.3' cy='108.1' r='0.9' fill='%23B4935A' fill-opacity='.3'/%3E%3Ccircle cx='56.3' cy='16.1' r='1' fill='%23fff' fill-opacity='.95'/%3E%3Ccircle cx='56.5' cy='27.9' r='0.6' fill='%23fff' fill-opacity='.95'/%3E%3Ccircle cx='61.9' cy='17.0' r='1' fill='%23fff' fill-opacity='.95'/%3E%3Ccircle cx='9.2' cy='2.0' r='0.6' fill='%23fff' fill-opacity='.95'/%3E%3Ccircle cx='75.0' cy='131.1' r='1' fill='%23fff' fill-opacity='.95'/%3E%3Ccircle cx='5.5' cy='120.9' r='1' fill='%23fff' fill-opacity='.95'/%3E%3Ccircle cx='53.2' cy='88.3' r='0.8' fill='%23fff' fill-opacity='.95'/%3E%3Ccircle cx='83.9' cy='66.5' r='0.6' fill='%23fff' fill-opacity='.95'/%3E%3Ccircle cx='117.5' cy='137.1' r='0.8' fill='%23fff' fill-opacity='.95'/%3E%3Ccircle cx='67.3' cy='44.4' r='0.6' fill='%23fff' fill-opacity='.95'/%3E%3Ccircle cx='15.9' cy='48.6' r='0.8' fill='%23fff' fill-opacity='.95'/%3E%3Ccircle cx='67.1' cy='96.1' r='1' fill='%23fff' fill-opacity='.95'/%3E%3Ccircle cx='5.1' cy='131.3' r='1' fill='%23fff' fill-opacity='.95'/%3E%3Ccircle cx='51.2' cy='95.8' r='0.6' fill='%23fff' fill-opacity='.95'/%3E%3Ccircle cx='105.1' cy='42.5' r='1' fill='%23fff' fill-opacity='.95'/%3E%3Ccircle cx='119.4' cy='96.7' r='0.8' fill='%23fff' fill-opacity='.95'/%3E%3C/svg%3E");
+--glint:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='720' height='50' viewBox='0 0 720 50'%3E%3Cg fill='none' stroke='%23fff' stroke-linecap='round'%3E%3Cpath d='M9 27.2q13.0 -1.4 26 0' stroke-opacity='.65' stroke-width='1.8'/%3E%3Cpath d='M63 13.8q18.0 -1.4 36 0' stroke-opacity='.65' stroke-width='1.8'/%3E%3Cpath d='M103 13.7q13.0 -1.4 26 0' stroke-opacity='.65' stroke-width='1.1'/%3E%3Cpath d='M136 36.1q4.0 -1.4 8 0' stroke-opacity='.9' stroke-width='1.4'/%3E%3Cpath d='M201 30.5q18.0 -1.4 36 0' stroke-opacity='.9' stroke-width='1.1'/%3E%3Cpath d='M238 36.9q4.0 -1.4 8 0' stroke-opacity='.45' stroke-width='1.1'/%3E%3Cpath d='M274 15.7q4.0 -1.4 8 0' stroke-opacity='.65' stroke-width='1.4'/%3E%3Cpath d='M324 37.3q18.0 -1.4 36 0' stroke-opacity='.45' stroke-width='1.8'/%3E%3Cpath d='M366 7.2q4.0 -1.4 8 0' stroke-opacity='.65' stroke-width='1.8'/%3E%3Cpath d='M411 42.9q4.0 -1.4 8 0' stroke-opacity='.9' stroke-width='1.4'/%3E%3Cpath d='M456 15.3q9.0 -1.4 18 0' stroke-opacity='.45' stroke-width='1.1'/%3E%3Cpath d='M507 10.9q4.0 -1.4 8 0' stroke-opacity='.65' stroke-width='1.4'/%3E%3Cpath d='M541 7.6q4.0 -1.4 8 0' stroke-opacity='.45' stroke-width='1.1'/%3E%3Cpath d='M605 8.9q13.0 -1.4 26 0' stroke-opacity='.9' stroke-width='1.4'/%3E%3Cpath d='M639 27.4q6.0 -1.4 12 0' stroke-opacity='.9' stroke-width='1.4'/%3E%3Cpath d='M682 18.2q4.0 -1.4 8 0' stroke-opacity='.65' stroke-width='1.1'/%3E%3C/g%3E%3C/svg%3E");
+--wv-tick:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1440' height='60' viewBox='0 0 1440 60'%3E%3Cpath d='M0 0H1440V18C1370 36 1300 6 1215 20S1080 40 990 24 850 4 750 20 595 42 495 26 355 4 245 20 85 38 0 18z' fill='%235FD9CF'/%3E%3Cpath d='M1440 18C1370 36 1300 6 1215 20S1080 40 990 24 850 4 750 20 595 42 495 26 355 4 245 20 85 38 0 18' fill='none' stroke='%23fff' stroke-width='5' stroke-linecap='round'/%3E%3Cpath d='M0 32C85 52 245 34 355 18S495 40 595 55 750 34 850 18 990 38 1080 53 1215 34 1300 20 1370 48 1440 32' fill='none' stroke='%23fff' stroke-opacity='.7' stroke-width='1.6'/%3E%3C/svg%3E");
+--wv-sea:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1440' height='60' viewBox='0 0 1440 60'%3E%3Cpath d='M0 0H1440V18C1370 36 1300 6 1215 20S1080 40 990 24 850 4 750 20 595 42 495 26 355 4 245 20 85 38 0 18z' fill='%23B4F1EA'/%3E%3Cpath d='M1440 18C1370 36 1300 6 1215 20S1080 40 990 24 850 4 750 20 595 42 495 26 355 4 245 20 85 38 0 18' fill='none' stroke='%23fff' stroke-width='5' stroke-linecap='round'/%3E%3Cpath d='M0 32C85 52 245 34 355 18S495 40 595 55 750 34 850 18 990 38 1080 53 1215 34 1300 20 1370 48 1440 32' fill='none' stroke='%23fff' stroke-opacity='.7' stroke-width='1.6'/%3E%3C/svg%3E");
+--wv-s1:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1440' height='60' viewBox='0 0 1440 60'%3E%3Cpath d='M0 0H1440V18C1370 36 1300 6 1215 20S1080 40 990 24 850 4 750 20 595 42 495 26 355 4 245 20 85 38 0 18z' fill='%23F6EBD3'/%3E%3Cpath d='M1440 18C1370 36 1300 6 1215 20S1080 40 990 24 850 4 750 20 595 42 495 26 355 4 245 20 85 38 0 18' fill='none' stroke='%23fff' stroke-width='5' stroke-linecap='round'/%3E%3Cpath d='M0 32C85 52 245 34 355 18S495 40 595 55 750 34 850 18 990 38 1080 53 1215 34 1300 20 1370 48 1440 32' fill='none' stroke='%23fff' stroke-opacity='.7' stroke-width='1.6'/%3E%3C/svg%3E");
+--wv-wet:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1440' height='60' viewBox='0 0 1440 60'%3E%3Cpath d='M0 0H1440V18C1370 36 1300 6 1215 20S1080 40 990 24 850 4 750 20 595 42 495 26 355 4 245 20 85 38 0 18z' fill='%23E9D9B8'/%3E%3Cpath d='M1440 18C1370 36 1300 6 1215 20S1080 40 990 24 850 4 750 20 595 42 495 26 355 4 245 20 85 38 0 18' fill='none' stroke='%23fff' stroke-width='5' stroke-linecap='round'/%3E%3Cpath d='M0 32C85 52 245 34 355 18S495 40 595 55 750 34 850 18 990 38 1080 53 1215 34 1300 20 1370 48 1440 32' fill='none' stroke='%23fff' stroke-opacity='.7' stroke-width='1.6'/%3E%3C/svg%3E");
+--wvb-wet:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1440' height='60' viewBox='0 0 1440 60'%3E%3Cg transform='translate(1440 60) scale(-1 -1)'%3E%3Cpath d='M0 0H1440V18C1370 36 1300 6 1215 20S1080 40 990 24 850 4 750 20 595 42 495 26 355 4 245 20 85 38 0 18z' fill='%23EFE2C5'/%3E%3Cpath d='M1440 18C1370 36 1300 6 1215 20S1080 40 990 24 850 4 750 20 595 42 495 26 355 4 245 20 85 38 0 18' fill='none' stroke='%23fff' stroke-width='5' stroke-linecap='round'/%3E%3Cpath d='M0 32C85 52 245 34 355 18S495 40 595 55 750 34 850 18 990 38 1080 53 1215 34 1300 20 1370 48 1440 32' fill='none' stroke='%23fff' stroke-opacity='.7' stroke-width='1.6'/%3E%3C/g%3E%3C/svg%3E");
+--wvb-s0:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1440' height='60' viewBox='0 0 1440 60'%3E%3Cg transform='translate(1440 60) scale(-1 -1)'%3E%3Cpath d='M0 0H1440V18C1370 36 1300 6 1215 20S1080 40 990 24 850 4 750 20 595 42 495 26 355 4 245 20 85 38 0 18z' fill='%23FFFBF2'/%3E%3Cpath d='M1440 18C1370 36 1300 6 1215 20S1080 40 990 24 850 4 750 20 595 42 495 26 355 4 245 20 85 38 0 18' fill='none' stroke='%23fff' stroke-width='5' stroke-linecap='round'/%3E%3Cpath d='M0 32C85 52 245 34 355 18S495 40 595 55 750 34 850 18 990 38 1080 53 1215 34 1300 20 1370 48 1440 32' fill='none' stroke='%23fff' stroke-opacity='.7' stroke-width='1.6'/%3E%3C/g%3E%3C/svg%3E")}
+html{background:#5FD9CF}
+body{color:var(--navy)}
+.skip{background:var(--pink-d);color:#fff}
+
+/* ---------- ヘッダー ---------- */
+.tagp{background:var(--sh);color:var(--navy)}
+.hd-cta{background:var(--pink-d);color:#fff}
+.hd-cta:hover{background:var(--sea-t);color:#fff}
+.sw .t{background:var(--pink-d);color:#fff}
+
+/* ---------- ヒーロー: 海の写真をはっきり見せる ---------- */
+.hero{background:var(--sh)}
+.hero::before{background:
+linear-gradient(98deg,rgba(255,255,255,.8) 0%,rgba(255,255,255,.68) 36%,rgba(255,255,255,.28) 55%,rgba(255,255,255,0) 72%)}
+.kicker{background:var(--pink-d);color:#fff}
+.kicker i{background:#fff}
+.hero .chips li{background:rgba(255,255,255,.74)}
+.btn{background:var(--sea-t);color:#fff}
+.btn:hover{background:var(--pink-d)}
+.btn-sun{background:var(--pink-d);color:#fff}
+.btn-sun:hover{background:var(--sea-t);color:#fff}
+.btn-line{background:rgba(255,255,255,.92);color:var(--navy);box-shadow:inset 0 0 0 2px var(--navy)}
+.btn-line:hover{background:var(--sh);color:var(--navy)}
+@media(max-width:760px){
+.hero{padding-top:min(56vw,270px)}
+.hero-bgimg{height:min(66vw,320px)}
+.hero::before{background:linear-gradient(180deg,rgba(191,243,238,0) 0,rgba(191,243,238,0) calc(min(56vw,270px) - 64px),#E6FAF7 min(63vw,305px),#D6F7F2 68%,#BFF3EE 100%)}
+}
+
+/* ---------- 流れる帯: エメラルドの海 ---------- */
+.ticker{background:linear-gradient(180deg,#8FE6DE 0,#5FD9CF 100%);color:var(--navy)}
+.ticker span::before{background:#fff}
+
+/* ---------- いま決まっていること: 波打ちぎわ → 白い砂 ---------- */
+.keys{padding-top:46px;border-bottom:0;background:
+var(--wv-tick) left top/1440px 60px repeat-x,
+linear-gradient(180deg,#E9D9B8 0,#F3E6CB 64px,rgba(255,251,242,0) 150px),
+var(--grain) 0 0/140px 140px,#FFFBF2}
+.keys dl>div,.keys dl>div:last-child{border-color:rgba(11,74,104,.16)}
+@media(max-width:860px){.keys dl>div:nth-last-child(-n+2){border-bottom:0}}
+@media(max-width:760px){.keys{padding-top:30px;background:
+var(--wv-tick) left top/900px 38px repeat-x,
+linear-gradient(180deg,#E9D9B8 0,#F3E6CB 44px,rgba(255,251,242,0) 110px),
+var(--grain) 0 0/140px 140px,#FFFBF2}}
+
+/* ---------- 目次: 砂浜 ---------- */
+.toc{isolation:isolate;background:var(--grain) 0 0/140px 140px,linear-gradient(180deg,#FFFBF2 0,#F6EBD3 100%)}
+.toc a{background:#fff;color:var(--navy);border-color:rgba(10,122,144,.6);box-shadow:0 3px 0 rgba(10,122,144,.16)}
+.toc a:hover{background:var(--sea-t);color:#fff}
+.toc a:hover::before{color:#fff}
+
+/* ---------- 面の共通 ---------- */
+.sec{--red:#D9123C}
+.sec::after,.sec.dark::after,.sec.price::after{content:none}
+.eyebrow,.dark .eyebrow,.price .eyebrow,.follow .eyebrow{color:var(--navy)}
+.eyebrow .no,.dark .eyebrow .no,.price .eyebrow .no,.follow .eyebrow .no{color:var(--red)}
+.eyebrow .no::after{background:var(--pink)}
+.note{color:var(--mut)}
+.sec .note a:not([class]){color:var(--navy)}
+.keys dt{color:var(--navy)}
+#taikai .note,#items .note,#cancel .note{color:var(--navy)}
+.notice{background:rgba(255,255,255,.72);border-left-color:var(--teal)}
+.facts li,.rules .facts li{border-bottom-color:rgba(11,74,104,.18)}
+.facts li:first-child{border-top-color:var(--sea-d)}
+.facts .num{-webkit-text-stroke-color:var(--sea-d)}
+.facts h3 small{background:var(--sea-t);color:#fff}
+.court{border-top-color:var(--sea-d);box-shadow:0 12px 36px rgba(10,122,144,.16)}
+.lose{background:#fff;color:var(--navy);box-shadow:0 12px 36px rgba(10,122,144,.14),inset 5px 0 0 var(--pink)}
+.faq details{border-left-color:var(--sea-d);box-shadow:0 6px 20px rgba(150,118,60,.12)}
+.faq details[open]{border-left-color:var(--pink)}
+.contact-box{border-top-color:var(--sea-d)}
+
+/* 01 空 */
+#about{--red:var(--navy);background:
+radial-gradient(40% 130px at 14% 0%,rgba(255,255,255,.8),transparent 100%),
+radial-gradient(30% 90px at 58% 4%,rgba(255,255,255,.7),transparent 100%),
+linear-gradient(180deg,#CDEBFA 0,#DFF2FD 58%,#EAF7FF 100%)}
+
+/* 02 水平線から海へ */
+#rules{--red:var(--navy);background:
+var(--glint) left top 14px/720px 50px repeat-x,
+linear-gradient(180deg,#7CC3E6 0,#9BDCEC 44px,#B5EDED 140px,#BFF3EE 320px,#BFF3EE 100%)}
+
+/* 03 エメラルドの浅瀬 */
+#taikai{--red:var(--navy);background:
+radial-gradient(46% 300px at 84% 30%,rgba(255,255,255,.42),transparent 100%),
+linear-gradient(180deg,#BFF3EE 0,#9DEBE2 34%,#8FE6DE 62%,#B4F1EA 100%)}
+.card{border-color:var(--teal) rgba(11,74,104,.08) rgba(11,74,104,.08);box-shadow:0 12px 34px rgba(10,122,144,.18)}
+.card:nth-child(even){border-top-color:var(--pink)}
+.spec{box-shadow:0 12px 34px rgba(10,122,144,.16)}
+.spec th{background:#F0FBF9}
+
+/* 04 波打ちぎわ → 白い砂浜 */
+#faq.sand{--red:#C8102E;background:
+var(--wv-sea) left top/1440px 60px repeat-x,
+linear-gradient(180deg,#E9D9B8 0,#EFE2C5 70px,rgba(255,251,242,0) 200px),
+var(--grain) 0 0/140px 140px,#FFFBF2}
+
+/* 05 砂浜 */
+#items{--red:#C8102E;background:
+var(--grain) 0 0/140px 140px,linear-gradient(180deg,#FFFBF2 0,#F6EBD3 46%,#F6EBD3 100%)}
+.items li{background:#fff;color:var(--navy);border-top-color:var(--teal);box-shadow:0 10px 28px rgba(150,118,60,.16)}
+.items li::before{-webkit-text-stroke-color:var(--sea-d)}
+.items-sub>div{background:#fff;border-left-color:var(--teal);box-shadow:0 6px 20px rgba(150,118,60,.1)}
+
+/* 06 参加費: 沖の海(エメラルド → ターコイズ) */
+.sec.price{--red:var(--navy);background:
+var(--wv-s1) left top/1440px 60px repeat-x,
+var(--wvb-wet) left bottom/1440px 60px repeat-x,
+radial-gradient(34% 26% at 72% 20%,rgba(255,255,255,.46),transparent 70%),
+radial-gradient(34% 60% at 104% 96%,rgba(46,134,200,.42),transparent 72%),
+linear-gradient(100deg,#BFF3EE 0%,#8FE6DE 34%,#5FD9CF 66%,#1FB8C4 100%)}
+.pair{background:var(--pink-d);color:#fff}
+.price-list li{border-top-color:rgba(11,74,104,.3)}
+.price-list li:last-child{border-bottom-color:rgba(11,74,104,.3)}
+
+/* 07 濡れた砂 → 白い砂 */
+#entry{--red:#C8102E;background:
+linear-gradient(180deg,#EFE2C5 0,rgba(255,251,242,0) 150px),
+var(--grain) 0 0/140px 140px,
+linear-gradient(180deg,#FFFBF2 0,#FFFBF2 52%,#F6EBD3 100%)}
+.steps li{background:#fff;border-top-color:var(--sea-d);box-shadow:0 10px 28px rgba(150,118,60,.14)}
+.now{background:var(--pink-d);color:#fff}
+
+/* 08 砂浜 */
+#cancel{--red:#C8102E;background:
+var(--grain) 0 0/140px 140px,#F6EBD3}
+.refund{box-shadow:0 12px 34px rgba(150,118,60,.16)}
+.refund thead th{background:var(--sea-t);color:#fff}
+.refund .yes{background:var(--sea-t);color:#fff}
+.refund .no{background:var(--s2);color:var(--navy)}
+
+/* 09 浅瀬 */
+#flow{--red:var(--navy);background:
+var(--wv-s1) left top/1440px 60px repeat-x,
+linear-gradient(180deg,#DDF9F5 0,#C9F5F0 40%,#BFF3EE 100%)}
+#flow .steps li{box-shadow:0 10px 28px rgba(10,122,144,.16)}
+#flow .steps li:first-child{background:#fff;color:var(--navy);border-top-color:var(--pink)}
+#flow .steps li:first-child::before{color:var(--teal-d)}
+
+/* 10 海の写真 */
+.sec.follow{--red:var(--navy);background:
+var(--wvb-s0) left bottom/1440px 60px repeat-x,
+linear-gradient(180deg,#BFF3EE 0,rgba(191,243,238,0) 120px),
+linear-gradient(100deg,rgba(255,255,255,.93) 0%,rgba(255,255,255,.86) 40%,rgba(255,255,255,.22) 70%,rgba(255,255,255,0) 100%),
+var(--sea) center/cover no-repeat,var(--sh)}
+.sns a,.follow .sns a{background:#fff;color:var(--navy);border-bottom-color:var(--teal);box-shadow:0 10px 30px rgba(11,74,104,.16)}
+.sns a:hover,.follow .sns a:hover{background:var(--sh);color:var(--navy);border-bottom-color:var(--pink)}
+
+/* 11 白い砂 */
+#contact:not(.sand){background:
+var(--grain) 0 0/140px 140px,#FFFBF2}
+
+/* ---------- ミンサーの帯・フッター: 砂浜 → 波打ちぎわ → 海 ---------- */
+.ft{color:var(--navy);padding-bottom:max(250px,calc(env(safe-area-inset-bottom) + 238px));background:
+var(--wv-wet) left 0 bottom 150px/1440px 60px repeat-x,
+linear-gradient(180deg,#BFF3EE 0,#8FE6DE 45%,#5FD9CF 100%) left bottom/100% 210px no-repeat,
+var(--grain) 0 0/140px 140px,
+linear-gradient(180deg,#FFFBF2 0,#F6EBD3 56%,#E9D9B8 100%) left top/100% calc(100% - 208px) no-repeat,#E9D9B8}
+.ft .big b{color:var(--teal)}
+.cols h3{color:var(--navy)}
+@media(max-width:700px){.ft{padding-bottom:max(190px,calc(env(safe-area-inset-bottom) + 178px));background:
+var(--wv-wet) left 0 bottom 112px/900px 38px repeat-x,
+linear-gradient(180deg,#BFF3EE 0,#8FE6DE 45%,#5FD9CF 100%) left bottom/100% 150px no-repeat,
+var(--grain) 0 0/140px 140px,
+linear-gradient(180deg,#FFFBF2 0,#F6EBD3 56%,#E9D9B8 100%) left top/100% calc(100% - 148px) no-repeat,#E9D9B8}}
+
+/* ---------- スマホ: 柄は見出しの上と面の下だけ。本文の後ろには置かない ---------- */
+@media(max-width:760px){
+#rules{background:
+var(--glint) left top 10px/720px 50px repeat-x,
+linear-gradient(180deg,#7CC3E6 0,#9BDCEC 36px,#B5EDED 110px,#BFF3EE 260px,#BFF3EE 100%)}
+#taikai{background:
+linear-gradient(180deg,#BFF3EE 0,#9DEBE2 34%,#8FE6DE 62%,#B4F1EA 100%)}
+#faq.sand{background:
+var(--wv-sea) left top/900px 38px repeat-x,
+linear-gradient(180deg,#E9D9B8 0,#EFE2C5 46px,rgba(255,251,242,0) 150px),
+var(--grain) 0 0/140px 140px,#FFFBF2}
+#items{background:var(--grain) 0 0/140px 140px,linear-gradient(180deg,#FFFBF2 0,#F6EBD3 46%,#F6EBD3 100%)}
+#entry{background:
+linear-gradient(180deg,#EFE2C5 0,rgba(255,251,242,0) 110px),
+var(--grain) 0 0/140px 140px,
+linear-gradient(180deg,#FFFBF2 0,#FFFBF2 52%,#F6EBD3 100%)}
+.sec.price{background:
+var(--wv-s1) left top/900px 38px repeat-x,
+var(--wvb-wet) left bottom/900px 38px repeat-x,
+linear-gradient(172deg,#C9F5F0 0%,#9DEBE2 34%,#7BE0D7 70%,#5FD9CF 100%)}
+#flow{background:
+var(--wv-s1) left top/900px 38px repeat-x,
+linear-gradient(180deg,#DDF9F5 0,#C9F5F0 40%,#BFF3EE 100%)}
+.sec.follow{background:
+var(--wvb-s0) left bottom/900px 38px repeat-x,
+linear-gradient(180deg,#BFF3EE 0,#DDF8F4 150px,#F1FCFA calc(100% - 260px),rgba(241,252,250,0) calc(100% - 130px)),
+var(--sea) right bottom/auto 280px no-repeat,#F1FCFA}
+}
+@media(min-width:761px) and (max-width:1000px){.hb-about{width:280px;height:280px;top:-84px;right:-70px}.hb-taikai{width:300px;height:300px;top:-90px;right:-76px}}
+/* === BRIGHT BEACH END === */
+:root{
+--mk:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='14' viewBox='0 0 32 14' shape-rendering='crispEdges'%3E%3Cpath d='M0 0h4v4h-4zM10 0h4v4h-4zM5 5h4v4h-4zM0 10h4v4h-4zM10 10h4v4h-4zM22 2.5h4.5v4.5h-4.5zM27.5 2.5h4.5v4.5h-4.5zM22 8h4.5v4.5h-4.5zM27.5 8h4.5v4.5h-4.5z' fill='%23D9123C'/%3E%3C/svg%3E")}
+/* === OKI-PATTERN START ===  沖縄の織りと染めの柄を、粒として散らす(お手本 osl-portal.html と同じ柄・色・動き)。すべて自作のSVG/CSS。
+   柄の元は body の終わりの <svg class="chi-defs">(k5 ミンサーの五つ / k4 四つ / tori 絣の鳥 / hana 花織の花 / mizu 水 / k1 ほどけた画素 / nami 紅型ふうの波 / bana 紅型ふうの花)。
+   かたまりは <svg class="chi c-○○">。置き場所はこの下の「置き場所」で決める。文字・カード・ボタンには重ねない */
+.chi-defs{position:absolute;width:0;height:0;overflow:hidden}
+.chi{position:absolute;z-index:0;pointer-events:none;overflow:visible;max-width:none;height:auto}
+.chi.fx{transform:scaleX(-1)}
+.sec>.wrap,.ft>.wrap{position:relative;z-index:1}
+.sec.price>.wrap{z-index:2}
+.chi .f{fill:currentColor}
+.chi .o{fill:none;stroke:currentColor;stroke-width:1.6px}
+.chi .l{fill:none;stroke:currentColor;stroke-width:3px;stroke-linecap:round;stroke-linejoin:round}
+.chi .pale{opacity:.5}
+.chi .cs.pale{opacity:.6}
+.chi .cw{color:#fff}.chi .ct{color:#0A7A90}.chi .c3{color:#1FB8C4}.chi .cs{color:#EBDDBD}.chi .cp{color:#FF2D55}
+/* いくつかの粒が静かに灯る・ゆっくり漂う */
+.chi .lit{animation:tomoru 7s ease-in-out infinite}
+.chi .flo{animation:tadayou 11s ease-in-out infinite alternate}
+@keyframes tomoru{0%,58%,100%{opacity:.28}74%,82%{opacity:1}}
+@keyframes tadayou{to{transform:translate(1.6px,-1.1px)}}
+@media(prefers-reduced-motion:reduce){.chi .lit,.chi .flo{animation:none!important}}
+/* 見出し横の印: ミンサーの五つと四つ */
+.eyebrow .no::after{width:41px;height:18px;background:var(--mk) center/contain no-repeat}
+/* --- 置き場所(PC) --- */
+.c-hero{z-index:1;right:27%;top:26px;width:min(22vw,290px);opacity:.9}
+.c-about{right:6%;bottom:12px;width:200px}
+.c-rules{right:10px;top:54px;width:min(33vw,430px)}
+.c-taikai{right:3%;bottom:14px;width:min(28vw,360px)}
+.c-faq{right:8px;top:74px;width:min(21vw,290px)}
+.c-faq2{left:5%;bottom:12px;width:200px}
+.c-items{right:6%;top:150px;width:min(30vw,380px)}
+.c-fee{left:40%;top:118px;width:min(24vw,310px);opacity:.9}
+.c-cancel{right:14px;top:40px;width:min(27vw,350px)}
+.c-flow{left:auto;right:16px;top:70px;width:min(30vw,390px)}
+.c-flow2{left:5%;bottom:12px;width:190px}
+.c-follow{right:5%;top:15%;width:min(20vw,260px);opacity:.9}
+.c-contact{right:20px;top:60px;width:min(27vw,350px)}
+.c-ft{right:14px;top:34px;width:min(27vw,360px)}
+.c-sea{left:4%;bottom:14px;width:430px}
+.c-rules2,.c-cancel2{display:none}
+@media(max-width:1100px){.c-about{bottom:8px;width:130px}.c-taikai{bottom:6px;width:150px}.c-faq2,.c-flow2{bottom:8px;width:140px}}
+/* --- 置き場所(スマホ・タブレット): 余白に少しだけ --- */
+@media(max-width:760px){
+.c-hero{left:5%;right:auto;top:16px;width:min(40vw,170px)}
+.c-about{right:5%}
+.c-rules,.c-cancel,.c-contact{display:none}
+.c-rules2,.c-cancel2{display:block}
+.c-rules2{right:4%;top:6px;width:140px}
+.c-taikai{right:4%}
+.c-faq{display:none}
+.c-items{right:4%;top:14px;width:170px}
+.c-fee{left:auto;right:5%;top:auto;bottom:44px;width:190px}
+#fee{padding-bottom:calc(clamp(76px,10vw,136px) + 54px)}
+.c-cancel2{right:5%;bottom:8px;width:140px}
+.c-flow{display:none}
+.c-follow{right:6%;top:auto;bottom:64px;width:150px}
+.c-ft{display:none}
+.c-sea{left:3%;bottom:10px;width:230px}
+}
+@media(max-width:420px){.c-sea{width:180px}}
+@media(max-width:350px){.c-sea{width:144px}}
+/* === OKI-PATTERN END === */
+
+/* === SP-READ START === スマホの読みやすさ: 小さい文字を13px以上に、リンクを指で押しやすく、変な所で改行しない */
+.nb{white-space:nowrap}
+@supports(height:100dvh){@media(max-width:900px){.menu .panel{max-height:calc(100dvh - 64px)}}}
+@media(max-width:900px){
+.cols h3,.copy,.ft small,footer p,.kind,.rule,.now,.tbd,.facts h3 small,.keys dt small,.lb,.lb small,.news .tag,.hd .tagp,.menu .en{font-size:13px}
+.cols a{min-width:44px}
+.a a[href^="mailto"],td a[href^="mailto"],p a[href^="mailto"],.a a[target="_blank"]{display:inline-block;padding:8px 0;min-width:44px}
+}
+/* === SP-READ END === */
+
+/* === TIE BREAK START ===  タイブレークのサイトだけの部品。土台・柄・SP-READ は pickleball と同じ。
+   主役は「タイブレークの熱さ」: 得点板(ヒーロー)、サーブの順番の図、コートの線で区切った4つの理由、輪の図。
+   テニスの色としてボールの黄色 --ball を足した(文字には使わない。面と図だけ) */
+:root{--ball:#E4F04A}
+@media(max-width:1380px){.t-tn .wm small{display:none}}
+.t-tn .nav{gap:22px}
+.t-tn .nav .x{color:var(--sea-t)}
+.t-tn .nav .x:first-of-type{padding-left:22px;border-left:1px solid rgba(11,74,104,.25)}
+.sw{flex-wrap:wrap}
+.sw a{flex:1 1 40%;padding:6px 8px;text-align:center;line-height:1.4;font-size:.95rem}
+.sw .c{background:#1F6FB5;color:#fff}
+.sw .p{background:var(--sh);color:var(--navy)}
+
+/* ---------- ヒーロー ---------- */
+.t-tn .hero{min-height:min(92vh,900px)}
+.t-tn .hero-en{margin-bottom:28px}
+.t-tn .hero-en b{margin-left:.16em}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,390px);gap:40px 64px;align-items:end}
+.sb{position:relative;background:rgba(255,255,255,.96);color:var(--navy);border-top:5px solid var(--pink-d);box-shadow:0 22px 56px rgba(10,122,144,.3);padding:16px 22px 22px;animation:up .9s .3s cubic-bezier(.16,1,.3,1) both}
+.sb-hd{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.sb-hd b{display:inline-flex;align-items:center;gap:9px;font:700 .86rem/1.2 var(--ui);letter-spacing:.22em;color:var(--pink-d)}
+.sb-hd b::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--pink-d);animation:blink 1.6s ease-in-out infinite}
+.sb-hd span{font-weight:700;font-size:13px;letter-spacing:.06em;color:var(--mut);border:1px solid currentColor;padding:1px 8px;line-height:1.6}
+.sb-sc{display:flex;justify-content:center;align-items:center;gap:.2em;margin:12px 0 10px;padding:10px 0 12px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+font:700 clamp(5.4rem,10vw,7.6rem)/1.06 var(--en);font-variant-numeric:lining-nums tabular-nums}
+.reel{display:block;height:1.06em;overflow:hidden;min-width:.62em;text-align:center}
+.reel>span{display:block;animation:reel 13s steps(6) infinite}
+.reel i{display:block;height:1.06em;font-style:normal}
+.reel.r2{color:var(--sea-t)}
+.sb-sc svg{width:.26em;height:.26em;flex:none}
+@keyframes reel{to{transform:translateY(-6.36em)}}
+.sb p{font-weight:900;font-size:1.08rem;line-height:1.55;text-align:center;word-break:keep-all;overflow-wrap:anywhere}
+.sb p small{display:block;margin-top:4px;font-weight:500;font-size:.9rem;color:var(--mut)}
+@media(max-width:900px){
+.hero-grid{display:flex;flex-direction:column;align-items:stretch;gap:0}
+.hero-txt{display:contents}
+.hero-grid h1{order:1}
+.sb{order:2;margin-top:24px;max-width:440px;width:100%}
+.hero-grid .sub{order:3;margin-top:24px}
+.hero-grid .chips{order:4}
+.hero-grid .btns{order:5}
+}
+@media(max-width:600px){.t-tn .hero-en{font-size:19.5vw}.sb{padding:14px 18px 20px}}
+
+/* ---------- 01 タイブレークって?: 空 ---------- */
+#tiebreak{--red:var(--navy);background:
+radial-gradient(40% 130px at 14% 0%,rgba(255,255,255,.8),transparent 100%),
+radial-gradient(30% 90px at 58% 4%,rgba(255,255,255,.7),transparent 100%),
+linear-gradient(180deg,#CDEBFA 0,#DFF2FD 58%,#EAF7FF 100%)}
+.sv-ttl{word-break:keep-all;overflow-wrap:anywhere;font-weight:900;font-size:1.08rem;line-height:1.5;margin-bottom:14px}
+.sv-grid{max-width:460px;display:grid;grid-template-columns:repeat(6,1fr);gap:6px}
+.sv-grid span{aspect-ratio:1;display:grid;place-items:center;font:700 clamp(1.15rem,2.2vw,1.5rem)/1 var(--en);font-variant-numeric:lining-nums}
+.sv-grid .a{background:var(--sea-t);color:#fff}
+.sv-grid .b{background:var(--ball);color:var(--navy);box-shadow:inset 0 0 0 1.5px var(--navy)}
+.sv-grid .first{outline:3px solid var(--pink);outline-offset:2px}
+.sv-grid .chg{grid-column:1/-1;aspect-ratio:auto;display:flex;align-items:center;gap:10px;padding:5px 0;font:900 .9rem/1.4 var(--jp);letter-spacing:.06em;color:var(--pink-d);white-space:nowrap}
+.sv-grid .chg::before,.sv-grid .chg::after{content:"";flex:1;height:0;border-top:2px dashed var(--pink)}
+.legend .la{background:var(--sea-t)}.legend .lb{background:var(--ball)}.legend .lf{background:#fff;border-color:var(--pink);border-width:3px}
+.ten{margin-top:44px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 30px;align-items:center;background:#fff;padding:28px clamp(20px,4vw,44px) 30px;box-shadow:0 12px 36px rgba(10,122,144,.14),inset 5px 0 0 var(--pink)}
+.ten .big{grid-row:1/span 2;font:700 clamp(4.2rem,9vw,6.4rem)/1 var(--en);color:transparent;-webkit-text-stroke:2px var(--sea-d)}
+.ten h3{font-size:1.2rem;font-weight:900;line-height:1.5;align-self:end}
+.ten p{align-self:start}
+@media(max-width:560px){.ten{column-gap:16px;padding:22px 18px 24px 22px}.ten .big{grid-row:1;font-size:3.6rem}.ten h3{align-self:center}.ten p{grid-column:1/-1;font-size:1rem}}
+
+/* ---------- 02 なぜタイブレーク: 水平線から海へ。4つの理由をコートの線で区切る ---------- */
+#why{--red:var(--navy);background:
+var(--glint) left top 14px/720px 50px repeat-x,
+linear-gradient(180deg,#7CC3E6 0,#9BDCEC 44px,#B5EDED 140px,#BFF3EE 320px,#BFF3EE 100%)}
+.why-grid{position:relative;margin-top:50px;display:grid;grid-template-columns:1fr 1fr;border:4px solid #fff;background:rgba(255,255,255,.4);box-shadow:0 14px 40px rgba(10,122,144,.14)}
+.why{position:relative;padding:36px clamp(22px,3.6vw,48px) 42px;min-width:0}
+.why:nth-child(odd){border-right:4px solid #fff}
+.why:nth-child(-n+2){border-bottom:4px solid #fff}
+.why .n{display:block;font:700 .95rem/1 var(--ui);letter-spacing:.22em;color:var(--navy);margin-bottom:12px}
+.why .en{display:block;font:700 clamp(2.5rem,5vw,4.3rem)/1 var(--en);letter-spacing:.01em;text-transform:uppercase;color:transparent;-webkit-text-stroke:1.5px var(--sea-d);margin-bottom:18px;white-space:nowrap}
+.why h3{font-size:clamp(1.25rem,2.2vw,1.55rem);font-weight:900;line-height:1.5}
+.why h3 em{font-style:normal;background:linear-gradient(transparent 62%,var(--ball) 62%)}
+.why p{margin-top:8px;max-width:26em}
+.why-ball{position:absolute;left:50%;top:50%;width:40px;height:40px;margin:-20px 0 0 -20px;z-index:1}
+@media(max-width:760px){
+#why{background:
+var(--glint) left top 10px/720px 50px repeat-x,
+linear-gradient(180deg,#7CC3E6 0,#9BDCEC 36px,#B5EDED 110px,#BFF3EE 260px,#BFF3EE 100%)}
+.why-grid{grid-template-columns:1fr;margin-top:38px}
+.why{padding:26px 20px 30px}
+.why:nth-child(odd){border-right:0}
+.why:nth-child(-n+3){border-bottom:4px solid #fff}
+.why-ball{display:none}
+.why .en{font-size:clamp(2.3rem,12vw,3rem);margin-bottom:14px}
+}
+
+/* ---------- 03 1日の流れ: エメラルドの浅瀬 ---------- */
+#day{--red:var(--navy);background:
+radial-gradient(46% 300px at 84% 30%,rgba(255,255,255,.42),transparent 100%),
+linear-gradient(180deg,#BFF3EE 0,#9DEBE2 34%,#8FE6DE 62%,#B4F1EA 100%)}
+.day-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,5vw,72px);align-items:center;margin-top:44px}
+.loop svg{width:100%;height:auto;max-width:470px;margin:0 auto;overflow:visible}
+.loop text{font-family:var(--jp);font-weight:900}
+.loop .spin{transform-origin:180px 185px;animation:mawaru 26s linear infinite}
+@keyframes mawaru{to{transform:rotate(360deg)}}
+#day .c-taikai{width:min(22vw,290px);bottom:6px}
+@media(max-width:1100px){#day .c-taikai{width:150px}}
+#day .facts li{border-bottom-color:rgba(11,74,104,.22)}
+@media(max-width:900px){.day-grid{grid-template-columns:1fr;gap:26px;margin-top:34px}.loop svg{max-width:400px}}
+@media(max-width:760px){#day{background:linear-gradient(180deg,#BFF3EE 0,#9DEBE2 34%,#8FE6DE 62%,#B4F1EA 100%)}}
+
+/* ---------- 04 タイブレークの大会: 沖の海 ---------- */
+#cup{--red:var(--navy);background:
+var(--glint) left bottom 90px/720px 50px repeat-x,
+radial-gradient(40% 240px at 16% 16%,rgba(255,255,255,.4),transparent 100%),
+linear-gradient(180deg,#B4F1EA 0,#7BE0D7 26%,#5FD9CF 58%,#8FE6DE 84%,#B4F1EA 100%)}
+.cup{margin-top:48px;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);background:#fff;border-top:5px solid var(--pink-d);box-shadow:0 20px 56px rgba(10,122,144,.28)}
+.cup-b{padding:clamp(26px,4.2vw,52px);min-width:0}
+.cup-tag{display:inline-flex;align-items:center;gap:10px;font:700 .86rem/1.3 var(--ui);letter-spacing:.2em;color:var(--pink-d);margin-bottom:16px}
+.cup-tag::before{content:"";width:28px;height:2px;background:currentColor}
+.cup h3{line-height:1.2}
+.cup h3 .nm{display:block;font:700 clamp(min(3.2rem,14.5vw),8.4vw,6rem)/.95 var(--en);letter-spacing:.01em;text-transform:uppercase;white-space:nowrap}
+.cup h3 .nm i{font-style:normal;color:transparent;-webkit-text-stroke:1.5px var(--navy)}
+.cup h3 small{display:block;margin-top:12px;font:700 clamp(1.1rem,2.4vw,1.5rem)/1.3 var(--ui);letter-spacing:.14em}
+.cup dl{margin-top:26px;border-top:2px solid var(--sea-d)}
+.cup dl>div{display:grid;grid-template-columns:5.6em minmax(0,1fr);gap:14px;padding:14px 0;border-bottom:1px solid var(--line);align-items:center}
+.cup dt{font-weight:900;font-size:.9rem;letter-spacing:.1em;color:var(--sea-t)}
+.cup dd{font-weight:900;font-size:1.08rem;line-height:1.6;word-break:keep-all;overflow-wrap:anywhere}
+.cup .end{display:inline-block;background:var(--s1);color:var(--navy);font-weight:900;padding:2px 12px;box-shadow:inset 0 0 0 1px rgba(11,74,104,.2)}
+.cup .btn{margin-top:28px}
+.cup-ph{position:relative;min-height:260px;background:var(--sea) 78% center/cover no-repeat,var(--sh);overflow:hidden}
+.cup-ph svg{position:absolute;left:8%;bottom:9%;width:74px;height:74px;filter:drop-shadow(0 8px 14px rgba(11,74,104,.3))}
+#cup .spec{margin-top:56px}
+#cup .spec caption{font-size:1.2rem}
+#cup .spec td small{display:block;font-weight:500;font-size:.92rem;color:var(--mut)}
+#cup .note{color:var(--navy)}
+@media(max-width:800px){.cup{grid-template-columns:1fr}.cup-ph{order:-1;min-height:0;height:min(42vw,200px);background-position:70% 60%}.cup-ph svg{width:52px;height:52px}.cup .btn{width:100%}}
+@media(max-width:760px){#cup{background:linear-gradient(180deg,#B4F1EA 0,#7BE0D7 26%,#5FD9CF 58%,#8FE6DE 84%,#B4F1EA 100%)}.cup{margin-top:38px}#cup .spec{margin-top:44px}}
+
+/* ---------- 砂浜のつなぎ ---------- */
+#cancel{background:var(--grain) 0 0/140px 140px,linear-gradient(180deg,#FFFBF2 0,#F6EBD3 140px,#F6EBD3 100%)}
+#follow{background:
+var(--wv-s1) left top/1440px 60px repeat-x,
+var(--wvb-s0) left bottom/1440px 60px repeat-x,
+linear-gradient(180deg,#BFF3EE 0,rgba(191,243,238,0) 160px),
+linear-gradient(100deg,rgba(255,255,255,.93) 0%,rgba(255,255,255,.86) 40%,rgba(255,255,255,.22) 70%,rgba(255,255,255,0) 100%),
+var(--sea) center/cover no-repeat,var(--sh)}
+@media(max-width:760px){#follow{background:
+var(--wv-s1) left top/900px 38px repeat-x,
+var(--wvb-s0) left bottom/900px 38px repeat-x,
+linear-gradient(180deg,#BFF3EE 0,#DDF8F4 150px,#F1FCFA calc(100% - 260px),rgba(241,252,250,0) calc(100% - 130px)),
+var(--sea) right bottom/auto 280px no-repeat,#F1FCFA}}
+.t-tn .keys dd{word-break:keep-all;overflow-wrap:anywhere}
+.why p,.ten p,.cup dd,.sb p{line-break:strict}
+@media(max-width:900px){.sv-grid .chg,.cup dt,.sb-hd span,.why .n,.cup-tag,.sb-hd b{font-size:13px}}
+.t-tn .nav a{min-width:44px;text-align:center}
+.t-tn .tagp,.t-tn .keys dt small,.t-tn .cols h3,.t-tn .copy{font-size:13px}
+.t-tn .sec .note a:not([class]),.t-tn .sec .faq-note a:not([class]),.t-tn .faq .a a:not([class]){padding:.85em 0}
+@media(max-width:480px){.cup dl>div{grid-template-columns:1fr;gap:2px;padding:12px 0}.cup-b{padding:24px 18px 26px}}
+.faq summary{word-break:keep-all;overflow-wrap:anywhere}
+/* === TENNIS / TIE BREAK END === */
+#cup .hb-taikai{top:24px;right:2%;width:clamp(96px,17vw,250px);height:auto;transform:none}
+#tiebreak .hb-about{top:20px;right:2%;width:clamp(96px,17vw,240px);height:auto;transform:rotate(-20deg)}
+@media(max-width:760px){#tiebreak .hb-about{top:12px;right:8px;width:84px}#cup .hb-taikai{top:14px;right:10px;width:84px}}
+@media(max-width:360px){#tiebreak .hb-about,#cup .hb-taikai{top:8px;width:56px}}
+</style>
+</head>
+<body class="t-tn">
+<svg class="hb-defs" width="0" height="0" aria-hidden="true" focusable="false"><defs><symbol id="hb-f" viewBox="-125 -125 250 250" overflow="visible"><path class="hp" d="M7.2 -1.2C11.8 -2 16.9 -5.6 23.8 -8.6C30.8 -11.6 41.7 -15.3 48.9 -19.2C56.2 -23.1 63.3 -28.3 67.5 -31.9C71.6 -35.6 73.7 -37.8 73.8 -41.3C73.9 -44.8 70.2 -49.9 67.9 -53.2C65.6 -56.4 63.4 -59.3 60 -60.8C56.6 -62.3 50.7 -61 47.5 -62.4C44.4 -63.9 44.4 -68.4 41 -69.4C37.6 -70.5 31.6 -67.4 27.3 -68.8C23 -70.1 19.4 -76.5 15.2 -77.5C11 -78.5 6.1 -74.2 2.1 -74.7C-2 -75.2 -5.5 -79.8 -9.4 -80.5C-13.4 -81.1 -18.2 -80.3 -21.6 -78.8C-25 -77.2 -28.1 -74.6 -29.7 -71.2C-31.3 -67.8 -32.4 -63.7 -31.3 -58.4C-30.2 -53.1 -26.1 -45.7 -23 -39.4C-19.8 -33.1 -15.6 -26.3 -12.3 -20.4C-9.1 -14.5 -6.7 -7.4 -3.5 -4.2C-0.2 -1 2.7 -0.5 7.2 -1.2z"/><path class="hp" d="M1.3 -5.5C1.4 -10.3 -2.6 -16.3 -5.2 -24.3C-7.8 -32.3 -11.1 -45 -14.5 -53.5C-17.8 -62 -21.2 -69.9 -25.2 -75.3C-29.2 -80.7 -33.7 -84.6 -38.4 -85.9C-43.1 -87.2 -49.4 -84.1 -53.5 -83C-57.6 -81.9 -61 -81.4 -62.9 -79.3C-64.8 -77.1 -62.2 -72.7 -65 -69.9C-67.8 -67.2 -77.1 -65.8 -79.6 -62.9C-82.1 -60.1 -77.8 -55.9 -80 -52.9C-82.1 -49.8 -90.5 -47.5 -92.5 -44.4C-94.6 -41.3 -90.5 -37.9 -92.2 -34.4C-93.8 -30.8 -100.8 -27.1 -102.4 -23C-104 -18.8 -103.1 -13.4 -101.6 -9.6C-100.1 -5.7 -97.2 -2.6 -93.3 0C-89.5 2.7 -84.9 5.1 -78.5 6.2C-72.1 7.3 -63.5 6.8 -54.9 6.5C-46.3 6.1 -35.2 4.6 -27.1 4.2C-19 3.9 -11 6 -6.3 4.4C-1.6 2.7 1.1 -0.7 1.3 -5.5z"/><path class="hp" d="M-8 -2.8C-13.4 -5.4 -22.5 -7.1 -32.5 -9.3C-42.6 -11.5 -57.4 -15 -68.4 -16.1C-79.4 -17.1 -91 -16.2 -98.4 -15.4C-105.7 -14.7 -109.1 -14.2 -112.6 -11.5C-116.1 -8.8 -119 -3.9 -119.3 0.8C-119.7 5.4 -117.6 12.6 -114.9 16.2C-112.3 19.8 -105.9 19 -103.5 22.4C-101.1 25.8 -102.8 33 -100.4 36.5C-98.1 40 -92 40 -89.5 43.5C-87 46.9 -88.5 53.6 -85.5 57.2C-82.5 60.9 -75 61.8 -71.4 65.3C-67.8 68.8 -67.6 75.2 -63.7 78.1C-59.8 81.1 -53.2 81.8 -47.9 83C-42.6 84.3 -36.6 87.6 -31.9 85.7C-27.1 83.8 -22.7 77.5 -19.3 71.9C-15.8 66.3 -13.3 60.2 -10.9 52.1C-8.5 44 -6.7 30.9 -4.9 23.3C-3.1 15.6 0.4 10.5 -0.1 6.2C-0.6 1.9 -2.5 -0.2 -8 -2.8z"/><path class="hp" d="M-5.9 3.6C-9.6 7.5 -8.5 16.7 -11.8 24.8C-15 32.9 -22 43.4 -25.3 52C-28.6 60.5 -30.9 69.8 -31.6 76.1C-32.3 82.5 -32.4 86 -29.4 89.9C-26.4 93.8 -18.7 98 -13.7 99.5C-8.7 101 -3.2 99.6 0.6 98.8C4.5 98 5.3 95.1 9.2 94.7C13 94.3 19.7 97.2 23.8 96.2C27.8 95.2 28.8 89.8 33.6 88.6C38.4 87.3 48.1 90.4 52.6 88.7C57.1 87 56.5 80.1 60.7 78.2C65 76.3 73.8 79.5 78 77.5C82.3 75.6 84.1 70.3 86 66.5C88 62.7 91.2 59 89.7 54.7C88.2 50.4 82.8 45.5 76.9 40.8C71 36 62.5 31.3 54.3 26.2C46.1 21.2 35.1 14.6 27.7 10.4C20.4 6.3 15.8 2.4 10.2 1.2C4.6 0.1 -2.3 -0.4 -5.9 3.6z"/><path class="hp" d="M2.4 7.1C5.7 11 13.9 13.6 21.1 18.7C28.2 23.7 37.8 32 45.5 37.3C53.1 42.7 60.7 48.4 67.1 50.8C73.5 53.1 79.2 52.3 84 51.4C88.7 50.6 92.9 48.3 95.3 45.5C97.8 42.7 99.1 37.8 98.7 34.5C98.3 31.3 92.9 29.4 93.1 26.2C93.4 23 100.2 18.7 100.2 15.2C100.3 11.6 93.7 8.7 93.4 5.1C93 1.5 99 -2.6 98.2 -6.4C97.5 -10.1 90.4 -13.7 89.1 -17.7C87.8 -21.7 92 -26.5 90.6 -30.3C89.2 -34 83.8 -37.6 80.4 -40.3C77 -43 74.5 -45.8 70.1 -46.2C65.6 -46.6 59.6 -45.1 53.9 -42.7C48.2 -40.3 42 -36.2 35.7 -31.7C29.5 -27.1 22.3 -20 16.5 -15.5C10.7 -10.9 3.4 -8.3 1 -4.6C-1.3 -0.8 -1 3.2 2.4 7.1z"/><path class="he" d="M2.6 -0.6C4.3 -0.9 6.2 -2.4 8.7 -3.7C11.3 -4.9 15.3 -6.5 18 -8.1C20.7 -9.8 23.3 -11.9 24.8 -13.4C26.4 -14.9 27.2 -15.8 27.3 -17.2C27.3 -18.6 26 -20.6 25.2 -21.8C24.5 -23.1 23.7 -24.2 22.5 -24.8C21.3 -25.3 19.1 -24.7 18 -25.3C16.8 -25.8 16.9 -27.6 15.6 -28C14.4 -28.4 12.2 -27.1 10.7 -27.6C9.1 -28.1 7.9 -30.6 6.4 -30.9C4.8 -31.3 3 -29.5 1.6 -29.7C0.1 -29.8 -1.1 -31.6 -2.5 -31.8C-4 -32 -5.7 -31.7 -7 -31C-8.2 -30.4 -9.4 -29.3 -10 -27.9C-10.6 -26.6 -11.1 -24.9 -10.7 -22.8C-10.4 -20.7 -9 -17.9 -7.9 -15.4C-6.8 -12.9 -5.4 -10.3 -4.3 -8C-3.1 -5.7 -2.4 -2.8 -1.2 -1.6C-0.1 -0.4 1 -0.2 2.6 -0.6zM0.4 -2C0.4 -3.8 -1.3 -6.1 -2.5 -9.1C-3.7 -12.1 -5.2 -16.9 -6.7 -20.1C-8.2 -23.3 -9.6 -26.3 -11.3 -28.4C-13 -30.4 -14.8 -32 -16.7 -32.5C-18.5 -33.1 -20.9 -32 -22.4 -31.7C-24 -31.4 -25.3 -31.2 -26 -30.5C-26.7 -29.7 -25.6 -28 -26.7 -27C-27.7 -26.1 -31.3 -25.7 -32.2 -24.6C-33.1 -23.6 -31.4 -22 -32.1 -20.9C-32.9 -19.8 -36.1 -19.1 -36.9 -18C-37.6 -16.9 -35.9 -15.6 -36.5 -14.3C-37.1 -13 -39.7 -11.7 -40.3 -10.2C-40.8 -8.7 -40.3 -6.6 -39.7 -5.2C-39 -3.8 -37.8 -2.5 -36.3 -1.5C-34.7 -0.5 -32.9 0.5 -30.4 1C-27.9 1.5 -24.5 1.5 -21.2 1.5C-17.9 1.5 -13.6 1.1 -10.4 1.1C-7.3 1.1 -4.2 2 -2.4 1.5C-0.6 1 0.4 -0.3 0.4 -2zM-3 -0.9C-5 -1.8 -8.5 -2.3 -12.4 -3C-16.2 -3.6 -21.9 -4.7 -26.1 -4.9C-30.3 -5.1 -34.8 -4.6 -37.7 -4.2C-40.6 -3.8 -41.9 -3.6 -43.3 -2.5C-44.7 -1.5 -45.9 0.4 -46.2 2.1C-46.4 3.9 -45.8 6.5 -44.8 7.9C-43.9 9.2 -41.4 8.8 -40.5 10C-39.7 11.2 -40.5 13.9 -39.7 15.2C-38.9 16.5 -36.5 16.4 -35.6 17.6C-34.7 18.9 -35.4 21.4 -34.4 22.7C-33.3 24 -30.4 24.2 -29.1 25.5C-27.8 26.7 -27.9 29.1 -26.4 30.1C-25 31.2 -22.4 31.3 -20.4 31.7C-18.4 32.1 -16.1 33.2 -14.3 32.5C-12.4 31.7 -10.5 29.3 -9.1 27.1C-7.6 25 -6.5 22.7 -5.4 19.6C-4.3 16.6 -3.3 11.6 -2.4 8.8C-1.5 5.9 -0.1 3.9 -0.2 2.3C-0.3 0.7 -1 0 -3 -0.9zM-2.1 1.3C-3.4 2.9 -2.8 6.5 -3.9 9.7C-4.9 12.8 -7.3 16.9 -8.3 20.3C-9.4 23.6 -10.1 27.3 -10.2 29.7C-10.4 32.2 -10.4 33.6 -9.2 35.2C-8 36.8 -5.2 38.5 -3.3 39.2C-1.4 39.8 0.5 39.3 1.9 39C3.3 38.8 3.6 37.6 5 37.5C6.4 37.4 8.8 38.6 10.3 38.2C11.8 37.9 12 35.8 13.8 35.3C15.5 34.9 19.1 36.2 20.7 35.6C22.3 34.9 22 32.2 23.5 31.5C25 30.8 28.3 32.2 29.8 31.4C31.3 30.7 31.9 28.6 32.5 27.1C33.2 25.7 34.3 24.2 33.7 22.5C33 20.8 31 18.8 28.8 16.9C26.5 15 23.3 13 20.3 10.9C17.2 8.8 13.1 6.1 10.3 4.4C7.5 2.7 5.8 1.1 3.7 0.6C1.7 0.1 -0.8 -0.2 -2.1 1.3zM0.9 2.6C2.2 4 5.5 4.9 8.3 6.7C11.2 8.5 14.9 11.5 18 13.4C21 15.3 24 17.4 26.6 18.2C29.1 19.1 31.4 18.8 33.3 18.5C35.2 18.1 36.9 17.3 37.9 16.3C38.9 15.3 39.4 13.5 39.3 12.4C39.2 11.2 37 10.5 37.1 9.4C37.2 8.2 40 6.7 40 5.4C40 4.1 37.4 3.1 37.3 1.8C37.2 0.5 39.6 -1 39.3 -2.4C39.1 -3.7 36.2 -5 35.7 -6.4C35.2 -7.9 36.9 -9.6 36.4 -11C35.8 -12.3 33.7 -13.6 32.4 -14.6C31 -15.5 30 -16.6 28.3 -16.7C26.5 -16.8 24.1 -16.3 21.8 -15.4C19.5 -14.5 17 -13.1 14.5 -11.4C11.9 -9.8 9 -7.2 6.7 -5.6C4.3 -3.9 1.4 -3 0.4 -1.7C-0.5 -0.3 -0.4 1.2 0.9 2.6z"/><path class="hv" d="M1.7 -12Q-9.8 -41.9 -18.4 -63.1M2.6 -11.7Q1.3 -38.6 1.5 -61.2M3.4 -11.5Q12.4 -35.4 21.3 -59.3M4.3 -11.2Q23.5 -32.1 39.1 -50.1M5.1 -11Q34.6 -28.8 56.8 -41M-14.5 -6.3Q-53.9 -7.4 -81.9 -7.9M-14 -7Q-47.7 -16.4 -75.6 -25.4M-13.6 -7.7Q-41.4 -25.3 -69.3 -43M-13.1 -8.4Q-35.2 -34.3 -54.5 -55.8M-12.6 -9Q-29 -43.3 -39.7 -68.6M-12.4 9.6Q-27 43.9 -37.1 68.5M-13.1 8.8Q-35.6 33.6 -55.9 53.6M-13.7 8Q-44.2 23.4 -74.7 38.7M-14.4 7.2Q-52.8 13.1 -84.9 18.9M-15 6.4Q-61.4 2.8 -95.1 -1M8.8 13.4Q44.7 36.8 70.5 53.2M7.8 13.7Q32 40.5 51.1 63.8M6.8 14Q19.3 44.3 31.8 74.5M5.8 14.3Q6.6 48 8.1 76.5M4.8 14.6Q-6.1 51.7 -15.5 78.4M14.7 -1.9Q44.1 -20.2 64.7 -33.6M14.8 -1.1Q45.4 -9.7 71.7 -15.9M14.9 -0.3Q46.8 0.8 78.7 1.9M15 0.5Q48.2 11.3 76.4 19.7M15.1 1.4Q49.5 21.8 74 37.6"/><path class="hc" d="M0 0Q13.5 -51.7 42.2 -93.9"/><path class="hfl" d="M33.8 -79.6L41.5 -75.3M37.7 -86.4L47.7 -83.8M25.2 -63L33.3 -58.8M29.7 -71.9L21.4 -79.7M26.4 -65.4L20.4 -71.7M36.8 -85L46.2 -82.7M23.3 -58.9L17.5 -67.9M22.1 -56.4L12.3 -63.2M37 -85.4L30.5 -92.6M33.2 -78.5L27.7 -86.9M31.2 -74.9L23.1 -81.8M21.4 -54.8L29.8 -50.7M25.4 -63.3L37.6 -61.6M22.8 -57.9L13.5 -67.9M28.9 -70.4L40.3 -67.9M42.2 -93.9L50.1 -95M42.2 -93.9L48.9 -98.3M42.2 -93.9L46.4 -100.7M42.2 -93.9L43.2 -101.9M42.2 -93.9L39.7 -101.5"/><g class="ha"><circle cx="41.5" cy="-75.3" r="2.1"/><circle cx="47.7" cy="-83.8" r="2.8"/><circle cx="33.3" cy="-58.8" r="2.6"/><circle cx="21.4" cy="-79.7" r="2.8"/><circle cx="20.4" cy="-71.7" r="2.7"/><circle cx="46.2" cy="-82.7" r="2.4"/><circle cx="17.5" cy="-67.9" r="2.1"/><circle cx="12.3" cy="-63.2" r="2.5"/><circle cx="30.5" cy="-92.6" r="2.6"/><circle cx="27.7" cy="-86.9" r="2.3"/><circle cx="23.1" cy="-81.8" r="2.7"/><circle cx="29.8" cy="-50.7" r="2.7"/><circle cx="37.6" cy="-61.6" r="2.2"/><circle cx="13.5" cy="-67.9" r="2.3"/><circle cx="40.3" cy="-67.9" r="2.5"/></g><g class="hs"><circle cx="50.1" cy="-95" r="2"/><circle cx="48.9" cy="-98.3" r="2"/><circle cx="46.4" cy="-100.7" r="2"/><circle cx="43.2" cy="-101.9" r="2"/><circle cx="39.7" cy="-101.5" r="2"/></g></symbol><symbol id="hb-l" viewBox="0 -35 100 70" overflow="visible"><path class="hl" d="M0 0C8 -24 46 -37 100 0C46 37 8 24 0 0z"/><path class="hlv" d="M0 0H97M12 0Q8.1 -6.8 8.3 -11M12 0Q8.1 6.8 8.3 11M24 0Q19.8 -10.6 19.7 -17M24 0Q19.8 10.6 19.7 17M38 0Q34.4 -12.3 34.8 -19.8M38 0Q34.4 12.3 34.8 19.8M54 0Q51.8 -11.4 53.5 -18.4M54 0Q51.8 11.4 53.5 18.4M70 0Q69.2 -8.2 72.5 -13.2M70 0Q69.2 8.2 72.5 13.2"/></symbol><symbol id="hb-b" viewBox="-20 -60 40 70" overflow="visible"><path class="hp" d="M0 -58C14 -40 16 -18 0 0C-16 -18 -14 -40 0 -58z"/><path class="he" d="M0 -58C6 -40 7 -20 0 -4C-3 -22 -3 -40 0 -58z"/><path class="hl" d="M-11 -20L-13 -2L-5 6H5L13 -2L11 -20L6 -8L0 -18L-6 -8z"/></symbol><symbol id="hb" viewBox="0 0 400 400" overflow="visible"><path class="hst" d="M404 396C340 372 270 310 214 214M338 356C352 290 352 230 346 168"/><use href="#hb-l" width="100" height="70" y="-35" transform="translate(296 326) rotate(158) scale(1.5)"/><use href="#hb-l" width="100" height="70" y="-35" transform="translate(322 344) rotate(-38) scale(.9)"/><use href="#hb-l" width="100" height="70" y="-35" transform="translate(349 262) rotate(-150) scale(.62)"/><use href="#hb-b" width="40" height="70" x="-20" y="-60" transform="translate(346 170) rotate(-4) scale(.9)"/><use href="#hb-f" width="250" height="250" x="-125" y="-125" transform="translate(182 172) scale(1.3)"/></symbol></defs></svg>
+<a class="skip" href="#main">本文へ移動</a>
+<header class="hd">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="OSL タイブレーク トップへ">
+      <span class="wm"><b>OSL</b><small>OKINAWA SPORTS LINK</small></span>
+      <span class="tagp">タイブレーク</span>
+    </a>
+    <nav class="nav" aria-label="メニュー">
+      <a href="#tiebreak">ルール</a>
+      <a href="#day">1日の流れ</a>
+      <a href="#cup">大会</a>
+      <a href="#faq">不安と答え</a>
+      <a class="x" href="../haisai-cup.html">HAISAI CUP</a>
+      <a class="x" href="../tennis/">テニス</a>
+      <a class="x" href="../pickleball/">ピックルボール</a>
+      <a class="x" href="../osl-portal.html">OSLトップ</a>
+    </nav>
+    <a class="hd-cta" href="#follow">お知らせを受け取る</a>
+    <details class="menu">
+      <summary aria-label="メニュー"><i></i></summary>
+      <nav class="panel" aria-label="メニュー(スマホ)">
+        <a href="#tiebreak"><span class="en">01</span>タイブレークって?</a>
+        <a href="#why"><span class="en">02</span>なぜ、タイブレーク?</a>
+        <a href="#day"><span class="en">03</span>1日の流れ</a>
+        <a href="#cup"><span class="en">04</span>タイブレークの大会</a>
+        <a href="#faq"><span class="en">05</span>不安と答え</a>
+        <a href="#cancel"><span class="en">06</span>キャンセルと返金</a>
+        <a href="#follow"><span class="en">07</span>お知らせを受け取る</a>
+        <a href="#contact"><span class="en">08</span>問い合わせ</a>
+        <div class="sw">
+          <a class="o" href="../osl-portal.html">OSL トップ</a>
+          <a class="t" href="../haisai-cup.html">HAISAI CUP</a>
+          <a class="c" href="../tennis/">テニス</a>
+          <a class="p" href="../pickleball/">ピックルボール</a>
+        </div>
+      </nav>
+    </details>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ===== ヒーロー ===== -->
+<div class="hero" id="top">
+  <img class="hero-bgimg" src="../osl_sea.jpg" width="1024" height="519" alt="" fetchpriority="high">
+<svg class="chi c-hero" viewBox="0 0 320 120" aria-hidden="true" focusable="false"><g transform="translate(6 58) scale(9)"><use href="#k4" class="o cw"/></g><g transform="translate(74 28) scale(5.6)"><use href="#tori" class="f cw" style="opacity:0.9"/></g><g transform="translate(134 70) scale(4.2)"><use href="#k5" class="f cw lit" style="animation-delay:-1.2s"/></g><g transform="translate(190 20) scale(3.8)"><use href="#hana" class="f cw" style="opacity:0.85"/></g><g transform="translate(228 84) scale(3)"><use href="#mizu" class="f cw" style="opacity:0.7"/></g><g transform="translate(239.5 58.9) scale(5)"><use href="#k1" class="f cw lit" style="animation-delay:-4.6s"/></g><g transform="translate(253.9 35.6) scale(3.0)"><use href="#k1" class="f cw" style="opacity:0.89"/></g><g transform="translate(264.9 38.7) scale(5)"><use href="#k1" class="f cw" style="opacity:0.8"/></g><g transform="translate(269.6 21.7) scale(3.0)"><use href="#k1" class="o cw flo" style="opacity:0.73;animation-delay:-5.3s"/></g><g transform="translate(278.0 23.2) scale(2.0)"><use href="#k1" class="o cw" style="opacity:0.68"/></g><g transform="translate(293.4 29.2) scale(2.0)"><use href="#k1" class="f cw" style="opacity:0.59"/></g><g transform="translate(299.8 15.4) scale(2.0)"><use href="#k1" class="f cw" style="opacity:0.5"/></g></svg>
+  <div class="wrap hero-in">
+    <p class="kicker"><i aria-hidden="true"></i>沖縄のタイブレーク大会</p>
+    <p class="hero-en" aria-hidden="true"><span>Tie</span><b>Break</b><small>OKINAWA SHORT MATCH</small></p>
+    <div class="hero-grid">
+      <div class="hero-txt">
+        <h1><span>短い試合を、<span class="mark">何度も。</span></span><span>負けても、<wbr>終わらない。</span></h1>
+        <p class="sub">OSL(Okinawa Sports <span class="nb">Link)の、</span><wbr>タイブレークの<wbr>大会です。<wbr>テニスの<wbr>「タイブレーク」という<wbr>短い試合を、<wbr>いろいろな相手と<wbr>何度もします。</p>
+        <ul class="chips" aria-label="大会の特徴">
+          <li>1試合が短い</li>
+          <li>負けても次がある</li>
+        </ul>
+        <div class="btns">
+          <a class="btn btn-sun" href="#tiebreak"><span class="ph">タイブレークって?</span><span class="arr" aria-hidden="true">↓</span></a>
+          <a class="btn btn-line" href="#cup"><span class="ph">大会を見る</span><span class="arr" aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <div class="sb" role="img" aria-label="タイブレークの点の動きの例。6対6から、7対6、7対7、8対7、9対7と進みます。2点差がつくまで終わりません。">
+        <div class="sb-hd" aria-hidden="true"><b>TIE BREAK</b><span>点の動きの例</span></div>
+        <div class="sb-sc" aria-hidden="true">
+          <span class="reel"><span><i>6</i><i>7</i><i>7</i><i>8</i><i>9</i><i>9</i></span></span>
+          <svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="17" fill="#E4F04A" stroke="#0B4A68" stroke-width="3"/><path d="M7 11c7 3 11 10 10 21M33 9c-7 4-10 11-8 23" fill="none" stroke="#0B4A68" stroke-width="2.4" stroke-linecap="round"/></svg>
+          <span class="reel r2"><span><i>6</i><i>6</i><i>7</i><i>7</i><i>7</i><i>7</i></span></span>
+        </div>
+        <p aria-hidden="true">2点差が<wbr>つくまで、<wbr>終わらない。<small>1点ごとに、<wbr>流れが<wbr>変わります。</small></p>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="ticker" aria-hidden="true"><div>
+  <span>TIE BREAK</span><span>短い試合を、何度も</span><span>OKINAWA SHORT MATCH</span><span>負けても次がある</span><span>TIE BREAK</span><span>短い試合を、何度も</span><span>OKINAWA SHORT MATCH</span><span>負けても次がある</span><span>TIE BREAK</span><span>短い試合を、何度も</span><span>OKINAWA SHORT MATCH</span><span>負けても次がある</span><span>TIE BREAK</span><span>短い試合を、何度も</span><span>OKINAWA SHORT MATCH</span><span>負けても次がある</span>
+</div></div>
+
+<!-- ===== ひと目でわかること ===== -->
+<div class="keys">
+  <div class="wrap">
+    <dl>
+      <div><dt>WHAT<small>何をする</small></dt><dd>タイブレークの<wbr>試合を<wbr>何度も</dd></div>
+      <div><dt>WHERE<small>場所</small></dt><dd>沖縄県内</dd></div>
+      <div><dt>CUP<small>大会</small></dt><dd>HAISAI CUP</dd></div>
+      <div><dt>NEXT<small>次の大会</small></dt><dd><span class="tbd">【未定】</span></dd></div>
+    </dl>
+  </div>
+</div>
+
+<!-- ===== このページの目次 ===== -->
+<nav class="toc" aria-label="このページの目次">
+  <div class="wrap">
+    <p>このページの目次</p>
+    <ul>
+      <li><a href="#tiebreak"><span>タイブレーク<wbr>って?</span></a></li>
+      <li><a href="#why"><span>なぜ、<wbr>タイブレーク?</span></a></li>
+      <li><a href="#day"><span>1日の流れ</span></a></li>
+      <li><a href="#cup"><span>タイブレークの<wbr>大会</span></a></li>
+      <li><a href="#faq"><span>不安と答え</span></a></li>
+      <li><a href="#cancel"><span>キャンセルと<wbr>返金</span></a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ===== 01 タイブレークって? ===== -->
+<section id="tiebreak" class="sec">
+<svg class="hb hb-about" viewBox="0 0 400 400" aria-hidden="true" focusable="false"><use href="#hb"/></svg>
+<svg class="chi c-about" viewBox="0 0 170 80" aria-hidden="true" focusable="false"><g transform="translate(4 42) scale(4)"><use href="#k5" class="f cw"/></g><g transform="translate(50 12) scale(4)"><use href="#tori" class="f ct"/></g><g transform="translate(94 46) scale(3.6)"><use href="#k4" class="o cw"/></g><g transform="translate(126 8) scale(2.6)"><use href="#hana" class="f cw" style="opacity:0.85"/></g><g transform="translate(125.1 54.2) scale(2.4)"><use href="#k1" class="f cw" style="opacity:0.98"/></g><g transform="translate(134.0 38.9) scale(2.4)"><use href="#k1" class="f ct flo" style="opacity:0.81;animation-delay:-7.5s"/></g><g transform="translate(142.9 37.8) scale(2.4)"><use href="#k1" class="f cw" style="opacity:0.67"/></g><g transform="translate(161.8 41.2) scale(2.4)"><use href="#k1" class="f ct" style="opacity:0.53"/></g></svg>
+  <div class="wrap">
+    <p class="eyebrow"><span class="no">01</span><span class="jp">30秒でわかる</span></p>
+    <p class="ttl-en" aria-hidden="true">WHAT IS <span>TIE BREAK?</span></p>
+    <h2>タイブレークって?</h2>
+    <p class="lead">先に7点を<wbr>とったほうが<wbr>勝ちの、<wbr>短い試合です。<wbr>テニスの<wbr>一般的な<wbr>ルールを、<wbr>4つに<wbr>まとめました。</p>
+    <div class="rules-grid">
+      <ol class="facts">
+        <li><span class="num" aria-hidden="true">1</span><div><h3>7点先取</h3><p>点は 1、2、3… と数えます。先に7点をとったほうの<span class="nb">勝ちです。</span></p></div></li>
+        <li><span class="num" aria-hidden="true">2</span><div><h3>2点差が<wbr>つくまで</h3><p>6対6になったら、2点の差がつくまで続けます。8対6や、9対7で<span class="nb">決まります。</span></p></div></li>
+        <li><span class="num" aria-hidden="true">3</span><div><h3>サーブは、<wbr>はじめ1本、<wbr>あとは2本ずつ</h3><p>最初の1本だけ、1人が打ちます。そのあとは、2本ずつ交代で<span class="nb">打ちます。</span></p></div></li>
+        <li><span class="num" aria-hidden="true">4</span><div><h3>6点ごとに<wbr>コートチェンジ</h3><p>2人の点を合わせて6点になるたびに、コートを<span class="nb">入れかえます。</span></p></div></li>
+      </ol>
+      <figure class="court rv">
+        <p class="sv-ttl">サーブの順番と、<wbr>コートチェンジ</p>
+        <div class="sv-grid" aria-hidden="true">
+          <span class="a first">1</span><span class="b">2</span><span class="b">3</span><span class="a">4</span><span class="a">5</span><span class="b">6</span>
+          <span class="chg">コートチェンジ</span>
+          <span class="b">7</span><span class="a">8</span><span class="a">9</span><span class="b">10</span><span class="b">11</span><span class="a">12</span>
+          <span class="chg">コートチェンジ</span>
+        </div>
+        <ul class="legend">
+          <li><i class="la" aria-hidden="true"></i><span>青はAさんのサーブ。</span></li>
+          <li><i class="lb" aria-hidden="true"></i><span>黄色はBさんのサーブ。</span></li>
+          <li><i class="lf" aria-hidden="true"></i><span>1点目だけ1本。2点目からは2本ずつ<span class="nb">交代。</span></span></li>
+        </ul>
+        <figcaption>数字は「何点目か」です。6点目と12点目のあとに、コートを<span class="nb">入れかえます。</span></figcaption>
+      </figure>
+    </div>
+    <div class="ten">
+      <span class="big" aria-hidden="true">10</span>
+      <h3>10点先取の形も<wbr>あります</h3>
+      <p>「10ポイントタイブレーク」と呼びます。先に10点をとったほうの勝ちで、2点差がつくまで続けるのは<span class="nb">同じです。</span></p>
+    </div>
+    <p class="notice">ここに書いたのは、一般的なルールです。大会でどの形を使うかは、大会ごとに<span class="nb">お知らせします。</span></p>
+  </div>
+</section>
+
+<!-- ===== 02 なぜタイブレークか ===== -->
+<section id="why" class="sec white">
+<svg class="chi c-rules" viewBox="0 0 480 360" aria-hidden="true" focusable="false"><g transform="translate(256 14) scale(25)"><use href="#k5" class="f pale cw"/></g><g transform="translate(160 78) scale(11)"><use href="#k4" class="f cw"/></g><g transform="translate(78 150) scale(9)"><use href="#tori" class="f ct"/></g><g transform="translate(214 236) scale(7)"><use href="#hana" class="f ct" style="opacity:0.85"/></g><g transform="translate(118 246) scale(6)"><use href="#k5" class="o cw"/></g><g transform="translate(318 262) scale(6)"><use href="#mizu" class="f cw" style="opacity:0.75"/></g><g transform="translate(96 92) scale(4.4)"><use href="#k4" class="f cp lit" style="animation-delay:-2.5s"/></g><g transform="translate(26 236) scale(4)"><use href="#tori" class="o cw"/></g><g transform="translate(177.3 321.7) scale(4.2)"><use href="#k1" class="f ct flo" style="opacity:1.0;animation-delay:-0.7s"/></g><g transform="translate(152.7 328.6) scale(7)"><use href="#k1" class="f cw flo" style="opacity:0.92;animation-delay:-8.1s"/></g><g transform="translate(133.3 328.3) scale(4.2)"><use href="#k1" class="f cw lit" style="animation-delay:-5.9s"/></g><g transform="translate(118.7 312.1) scale(4.2)"><use href="#k1" class="o ct" style="opacity:0.81"/></g><g transform="translate(98.7 314.3) scale(2.8)"><use href="#k1" class="f ct" style="opacity:0.72"/></g><g transform="translate(77.8 329.4) scale(4.2)"><use href="#k1" class="f ct" style="opacity:0.67"/></g><g transform="translate(62.0 317.1) scale(2.8)"><use href="#k1" class="f ct lit" style="animation-delay:-1.5s"/></g><g transform="translate(47.8 329.7) scale(7)"><use href="#k1" class="f ct" style="opacity:0.56"/></g><g transform="translate(26.9 327.5) scale(2.8)"><use href="#k1" class="o ct flo" style="opacity:0.49;animation-delay:-4.0s"/></g></svg>
+<svg class="chi c-rules2 fx" viewBox="0 0 170 80" aria-hidden="true" focusable="false"><g transform="translate(4 42) scale(4)"><use href="#k5" class="f cw"/></g><g transform="translate(50 12) scale(4)"><use href="#tori" class="f ct"/></g><g transform="translate(94 46) scale(3.6)"><use href="#k4" class="o cw"/></g><g transform="translate(126 8) scale(2.6)"><use href="#hana" class="f cw" style="opacity:0.85"/></g><g transform="translate(127.7 57.6) scale(2.4)"><use href="#k1" class="f cw flo" style="opacity:0.95;animation-delay:-4.9s"/></g><g transform="translate(136.8 45.3) scale(2.4)"><use href="#k1" class="o cw" style="opacity:0.84"/></g><g transform="translate(148.7 43.5) scale(4)"><use href="#k1" class="f ct" style="opacity:0.66"/></g><g transform="translate(155.9 43.4) scale(4)"><use href="#k1" class="f ct" style="opacity:0.51"/></g></svg>
+  <div class="wrap">
+    <p class="eyebrow"><span class="no">02</span><span class="jp">なぜ、タイブレーク?</span></p>
+    <p class="ttl-en" aria-hidden="true">WHY <span>TIE BREAK?</span></p>
+    <h2>短いから、<wbr>最初の1点から<wbr>熱くなる。</h2>
+    <p class="lead">OSLが<wbr>「タイブレーク」を<wbr>1つの大会の<wbr>形にした理由は、<wbr>4つです。</p>
+    <div class="why-grid">
+      <div class="why"><span class="n" aria-hidden="true">01</span><span class="en" aria-hidden="true">Short</span><h3>1試合が、<em>短い</em>。</h3><p>7点をとれば終わりです。ふつうの試合より、早く<span class="nb">決まります。</span></p></div>
+      <div class="why"><span class="n" aria-hidden="true">02</span><span class="en" aria-hidden="true">Every Point</span><h3><em>1点</em>が、重い。</h3><p>点が少ないので、1点の重みがあります。最初の1点から<span class="nb">盛り上がります。</span></p></div>
+      <div class="why"><span class="n" aria-hidden="true">03</span><span class="en" aria-hidden="true">New Rivals</span><h3><em>いろいろな相手</em>と。</h3><p>1試合が短いぶん、ちがう相手と試合を<span class="nb">しやすくなります。</span></p></div>
+      <div class="why"><span class="n" aria-hidden="true">04</span><span class="en" aria-hidden="true">Next Match</span><h3>負けても、<em>次がある</em>。</h3><p>1回負けたら帰る形には、しない考えです。くわしい形は、大会ごとに<span class="nb">変わります。</span></p></div>
+      <svg class="why-ball" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><circle cx="20" cy="20" r="17" fill="#E4F04A" stroke="#0B4A68" stroke-width="2.4"/><path d="M7 11c7 3 11 10 10 21M33 9c-7 4-10 11-8 23" fill="none" stroke="#0B4A68" stroke-width="2" stroke-linecap="round"/></svg>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 03 1日の流れのイメージ ===== -->
+<section id="day" class="sec dark">
+<svg class="chi c-taikai fx" viewBox="0 0 500 210" aria-hidden="true" focusable="false"><g transform="translate(2 66) scale(21)"><use href="#nami" class="l cw"/></g><g transform="translate(206 128) scale(10)"><use href="#nami" class="l cw" style="opacity:0.85"/></g><g transform="translate(318 74) scale(6)"><use href="#nami" class="l cw" style="opacity:0.7"/></g><g transform="translate(154 14) scale(6)"><use href="#k5" class="f ct lit" style="animation-delay:-3.4s"/></g><g transform="translate(262 44) scale(4.6)"><use href="#k4" class="f cw" style="opacity:0.8"/></g><g transform="translate(392 142) scale(5.5)"><use href="#tori" class="f ct" style="opacity:0.8"/></g><g transform="translate(66 26) scale(4.4)"><use href="#mizu" class="f cw" style="opacity:0.6"/></g><g transform="translate(373.5 86.2) scale(3.6)"><use href="#k1" class="f cw lit" style="animation-delay:-7.2s"/></g><g transform="translate(388.1 74.3) scale(2.4)"><use href="#k1" class="o ct" style="opacity:0.93"/></g><g transform="translate(396.6 64.5) scale(3.6)"><use href="#k1" class="f ct flo" style="opacity:0.87;animation-delay:-8.3s"/></g><g transform="translate(410.7 63.1) scale(6)"><use href="#k1" class="f ct" style="opacity:0.8"/></g><g transform="translate(428.0 52.7) scale(6)"><use href="#k1" class="f ct" style="opacity:0.73"/></g><g transform="translate(436.7 42.0) scale(3.6)"><use href="#k1" class="f cw" style="opacity:0.66"/></g><g transform="translate(453.4 56.9) scale(6)"><use href="#k1" class="f cw" style="opacity:0.63"/></g><g transform="translate(467.7 36.6) scale(3.6)"><use href="#k1" class="f cw lit" style="animation-delay:-2.8s"/></g><g transform="translate(476.1 32.7) scale(6)"><use href="#k1" class="o ct" style="opacity:0.51"/></g></svg>
+  <div class="wrap">
+    <p class="eyebrow"><span class="no">03</span><span class="jp">1日の流れのイメージ</span></p>
+    <p class="ttl-en" aria-hidden="true">PLAY, <span>AGAIN.</span></p>
+    <h2>試合して、<wbr>また次の相手と。</h2>
+    <p class="lead">勝っても<wbr>負けても、<wbr>次の試合が<wbr>あります。<wbr>ぐるぐる回る<wbr>イメージです。</p>
+    <div class="day-grid">
+      <figure class="loop rv">
+        <svg viewBox="20 8 320 296" role="img" aria-label="1日の流れの図。試合をして、勝っても負けても、次の相手と試合をします。これをくり返します。">
+          <circle cx="180" cy="185" r="112" fill="none" stroke="#fff" stroke-width="16"/>
+          <g class="spin"><circle cx="180" cy="185" r="112" fill="none" stroke="#0A7A90" stroke-width="3" stroke-dasharray="3 13" stroke-linecap="round"/></g>
+          <g fill="#D9123C">
+            <path d="M-10 -9L10 0L-10 9z" transform="translate(277 129) rotate(60)"/>
+            <path d="M-10 -9L10 0L-10 9z" transform="translate(180 297) rotate(180)"/>
+            <path d="M-10 -9L10 0L-10 9z" transform="translate(83 129) rotate(300)"/>
+          </g>
+          <circle cx="180" cy="73" r="60" fill="#0A7A90" stroke="#fff" stroke-width="4"/>
+          <text x="180" y="64" text-anchor="middle" font-size="17" fill="#fff">タイブレーク</text>
+          <text x="180" y="98" text-anchor="middle" font-size="30" fill="#fff">試合</text>
+          <circle cx="277" cy="241" r="58" fill="#fff" stroke="#0B4A68" stroke-width="3"/>
+          <text x="277" y="235" text-anchor="middle" font-size="21" fill="#0B4A68">勝っても</text>
+          <text x="277" y="262" text-anchor="middle" font-size="21" fill="#0B4A68">負けても</text>
+          <circle cx="83" cy="241" r="58" fill="#E4F04A" stroke="#0B4A68" stroke-width="3"/>
+          <text x="83" y="235" text-anchor="middle" font-size="21" fill="#0B4A68">次の</text>
+          <text x="83" y="262" text-anchor="middle" font-size="21" fill="#0B4A68">相手へ</text>
+          <text x="180" y="196" text-anchor="middle" font-size="27" fill="#0B4A68">何度も</text>
+        </svg>
+      </figure>
+      <div>
+        <ol class="facts">
+          <li><span class="num" aria-hidden="true">1</span><div><h3>タイブレークの<wbr>試合をする</h3><p>短い試合なので、すぐに結果が<span class="nb">出ます。</span></p></div></li>
+          <li><span class="num" aria-hidden="true">2</span><div><h3>勝っても、<wbr>負けても</h3><p>そこで終わりには<span class="nb">なりません。</span></p></div></li>
+          <li><span class="num" aria-hidden="true">3</span><div><h3>次の相手と、<wbr>また試合</h3><p>相手を変えて、もう1度。これを<span class="nb">くり返します。</span></p></div></li>
+        </ol>
+        <p class="notice">これはイメージです。形は大会ごとに変わります。試合の数や進め方は、大会ごとに<span class="nb">お知らせします。</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 04 タイブレークの大会 ===== -->
+<section id="cup" class="sec dark">
+<svg class="hb line hb-taikai" viewBox="0 0 400 400" aria-hidden="true" focusable="false"><use href="#hb"/></svg>
+  <div class="wrap">
+    <p class="eyebrow"><span class="no">04</span><span class="jp">タイブレークの大会</span></p>
+    <p class="ttl-en" aria-hidden="true">THE <span>TOURNAMENT</span></p>
+    <h2>タイブレークの大会は、<wbr>HAISAI CUP</h2>
+    <p class="lead">「タイブレーク」の<wbr>枠でひらく、<wbr>OSLの<wbr>大会です。</p>
+    <article class="cup">
+      <div class="cup-b">
+        <p class="cup-tag">TIE BREAK の大会</p>
+        <h3><span class="nm">Haisai <i>Cup</i></span><small>Origin Story</small></h3>
+        <dl>
+          <div><dt>日にち</dt><dd>2026年<wbr>7月26日(日)</dd></div>
+          <div><dt>会場</dt><dd>沖縄県総合運動公園<wbr>テニスコート</dd></div>
+          <div><dt>受付</dt><dd><span class="end">エントリー受付は<wbr>終了しました</span></dd></div>
+        </dl>
+        <a class="btn" href="../haisai-cup.html"><span class="ph">HAISAI CUP を<wbr>くわしく見る</span><span class="arr" aria-hidden="true">→</span></a>
+      </div>
+      <div class="cup-ph" aria-hidden="true">
+        <svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="17" fill="#E4F04A" stroke="#0B4A68" stroke-width="2"/><path d="M7 11c7 3 11 10 10 21M33 9c-7 4-10 11-8 23" fill="none" stroke="#0B4A68" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </div>
+    </article>
+    <table class="spec">
+      <caption>次の大会(いま決まっていること)</caption>
+      <tbody>
+        <tr><th scope="row">日時</th><td><span class="tbd">【未定】</span></td></tr>
+        <tr><th scope="row">会場</th><td><span class="tbd">【未定】</span></td></tr>
+        <tr><th scope="row">参加費</th><td><span class="tbd">【未定】</span></td></tr>
+        <tr><th scope="row">定員</th><td><span class="tbd">【未定】</span></td></tr>
+        <tr><th scope="row">申込方法</th><td><span class="tbd">【未定】</span><small>受付の開始は、Instagramでお知らせします。</small></td></tr>
+      </tbody>
+    </table>
+    <p class="note">※ 【未定】のところは、<wbr>決まりしだい<wbr>このページと<wbr>Instagramで<wbr>お知らせします。</p>
+  </div>
+</section>
+
+<!-- ===== 05 不安と答え ===== -->
+<section id="faq" class="sec sand">
+<svg class="chi c-faq" viewBox="0 0 400 330" aria-hidden="true" focusable="false"><g transform="translate(150 6) scale(23)"><use href="#bana" class="f pale cs"/></g><g transform="translate(150 6) scale(23)"><use href="#bstm" class="l cs" style="opacity:0.9"/></g><g transform="translate(62 150) scale(8)"><use href="#bana" class="f cp"/></g><g transform="translate(62 150) scale(8)"><use href="#bstm" class="l cw"/></g><g transform="translate(30 64) scale(4.4)"><use href="#bana" class="f c3" style="opacity:0.7"/></g><g transform="translate(160 246) scale(7.5)"><use href="#k5" class="f c3"/></g><g transform="translate(64 262) scale(6)"><use href="#tori" class="o ct"/></g><g transform="translate(14 206) scale(5)"><use href="#k4" class="f ct lit" style="animation-delay:-5s"/></g><g transform="translate(256 268) scale(4.6)"><use href="#hana" class="f ct" style="opacity:0.8"/></g><g transform="translate(303.0 299.0) scale(6)"><use href="#k1" class="o ct" style="opacity:0.98"/></g><g transform="translate(318.3 298.7) scale(3.6)"><use href="#k1" class="f c3" style="opacity:0.87"/></g><g transform="translate(338.7 298.2) scale(3.6)"><use href="#k1" class="f c3" style="opacity:0.76"/></g><g transform="translate(352.8 301.0) scale(6)"><use href="#k1" class="f c3" style="opacity:0.68"/></g><g transform="translate(361.1 304.4) scale(6)"><use href="#k1" class="f c3" style="opacity:0.61"/></g><g transform="translate(371.4 325.0) scale(2.4)"><use href="#k1" class="f c3" style="opacity:0.53"/></g></svg>
+  <div class="wrap">
+    <p class="eyebrow"><span class="no">05</span><span class="jp">よくある不安と答え</span></p>
+    <p class="ttl-en" aria-hidden="true">QUESTIONS <span>&amp; ANSWERS</span></p>
+    <h2>「大会は<wbr>まだ早いかも」と<wbr>思う人へ</h2>
+    <p class="lead">不安に<wbr>なりそうなことを、<wbr>先に<wbr>書いておきます。<wbr>決まっていない<wbr>ことは、<wbr>【未定】と<wbr>書きます。</p>
+    <div class="faq">
+      <details open>
+        <summary><span class="q" aria-hidden="true">Q</span>下手で、<wbr>迷惑を<wbr>かけそうです。</summary>
+        <div class="a"><p>タイブレークは、1試合が短い試合です。うまくいかなくても、その試合はすぐに終わって、次の相手に変わります。レベルごとに分けるかどうかは <span class="tbd">【未定】</span> です。大会ごとにお知らせします。</p></div>
+      </details>
+      <details>
+        <summary><span class="q" aria-hidden="true">Q</span>ルールや<wbr>点の数え方が<wbr>不安です。</summary>
+        <div class="a"><p>点は 1、2、3… と数えるだけです。このページの<a href="#tiebreak">「タイブレークって?」</a>の4つを読めば、試合ができます。大会で使うルールは、大会ごとにお知らせします。</p></div>
+      </details>
+      <details>
+        <summary><span class="q" aria-hidden="true">Q</span>すぐ負けて、<wbr>すぐ<wbr>終わりませんか?</summary>
+        <div class="a"><p>「タイブレーク」の枠は、負けても次の試合がある形で考えています。ただし、試合の数や進め方は大会ごとに変わります。次の大会の形は <span class="tbd">【未定】</span> です。</p></div>
+      </details>
+      <details>
+        <summary><span class="q" aria-hidden="true">Q</span>1人でも出られますか?</summary>
+        <div class="a"><p><span class="tbd">【未定】</span> です。シングルスかダブルスか、1人で申し込めるかは、大会ごとに決めます。決まったら、このページとInstagramでお知らせします。</p></div>
+      </details>
+    </div>
+    <p class="faq-note">※ ほかに気になることは、<a href="#contact">問い合わせ</a>からどうぞ。</p>
+  </div>
+</section>
+
+<!-- ===== 06 キャンセルと返金 ===== -->
+<section id="cancel" class="sec sand">
+<svg class="chi c-cancel" viewBox="0 0 480 360" aria-hidden="true" focusable="false"><g transform="translate(256 14) scale(25)"><use href="#k5" class="f pale cw"/></g><g transform="translate(160 78) scale(11)"><use href="#k4" class="f ct"/></g><g transform="translate(78 150) scale(9)"><use href="#tori" class="f c3"/></g><g transform="translate(214 236) scale(7)"><use href="#hana" class="f c3" style="opacity:0.85"/></g><g transform="translate(118 246) scale(6)"><use href="#k5" class="o ct"/></g><g transform="translate(318 262) scale(6)"><use href="#mizu" class="f ct" style="opacity:0.75"/></g><g transform="translate(96 92) scale(4.4)"><use href="#k4" class="f cp lit" style="animation-delay:-2.5s"/></g><g transform="translate(26 236) scale(4)"><use href="#tori" class="o ct"/></g><g transform="translate(168.5 325.1) scale(4.2)"><use href="#k1" class="f c3" style="opacity:0.97"/></g><g transform="translate(147.8 317.7) scale(2.8)"><use href="#k1" class="f ct flo" style="opacity:0.92;animation-delay:-8.6s"/></g><g transform="translate(131.7 316.6) scale(4.2)"><use href="#k1" class="o c3 lit" style="animation-delay:-4.7s"/></g><g transform="translate(111.8 315.6) scale(4.2)"><use href="#k1" class="f ct lit" style="animation-delay:-1.7s"/></g><g transform="translate(93.9 328.5) scale(4.2)"><use href="#k1" class="f ct flo" style="opacity:0.73;animation-delay:-2.1s"/></g><g transform="translate(77.8 314.7) scale(4.2)"><use href="#k1" class="f c3" style="opacity:0.66"/></g><g transform="translate(67.0 336.0) scale(4.2)"><use href="#k1" class="f c3 lit" style="animation-delay:-8.4s"/></g><g transform="translate(43.0 339.9) scale(7)"><use href="#k1" class="f c3 lit" style="animation-delay:-5.5s"/></g><g transform="translate(25.6 340.9) scale(2.8)"><use href="#k1" class="f ct lit" style="animation-delay:-5.9s"/></g></svg>
+<svg class="chi c-cancel2" viewBox="0 0 170 80" aria-hidden="true" focusable="false"><g transform="translate(4 42) scale(4)"><use href="#k5" class="f ct"/></g><g transform="translate(50 12) scale(4)"><use href="#tori" class="f c3"/></g><g transform="translate(94 46) scale(3.6)"><use href="#k4" class="o ct"/></g><g transform="translate(126 8) scale(2.6)"><use href="#hana" class="f cp" style="opacity:0.85"/></g><g transform="translate(119.8 53.3) scale(2.4)"><use href="#k1" class="f ct" style="opacity:0.99"/></g><g transform="translate(135.0 39.7) scale(2.4)"><use href="#k1" class="f ct flo" style="opacity:0.8;animation-delay:-3.7s"/></g><g transform="translate(142.8 49.2) scale(2.4)"><use href="#k1" class="f ct" style="opacity:0.72"/></g><g transform="translate(158.9 31.2) scale(2.4)"><use href="#k1" class="f c3" style="opacity:0.51"/></g></svg>
+  <div class="wrap">
+    <p class="eyebrow"><span class="no">06</span><span class="jp">キャンセルと返金</span></p>
+    <p class="ttl-en" aria-hidden="true">CANCEL <span>&amp; REFUND</span></p>
+    <h2>キャンセルと<wbr>返金のきまり</h2>
+    <p class="lead">「いつ」<wbr>キャンセルするかで、<wbr>返金が<wbr>変わります。</p>
+    <table class="refund">
+      <thead>
+        <tr><th scope="col">いつ</th><th scope="col">返金</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">開催日の<wbr>7日前まで</th><td><span class="yes">全額返金</span><small>返金の<wbr>振込手数料は、<wbr>お客さまの<wbr>ご負担です。</small></td></tr>
+        <tr><th scope="row">開催日の<wbr>6日前から<wbr>当日</th><td><span class="no">返金なし</span><small>代わりの方が<wbr>ご参加<wbr>いただけます。</small></td></tr>
+        <tr><th scope="row">雨天や<wbr>主催者の<wbr>都合で<wbr>中止</th><td><span class="yes">全額返金</span><small>返金の<wbr>振込手数料は、<wbr>主催者が<wbr>負担します。</small></td></tr>
+      </tbody>
+    </table>
+    <p class="note">※ 正式な表記は<wbr><a href="../tokushoho.html">特定商取引法に<wbr>基づく表記</a>を<wbr>ご覧ください。<wbr>わからないことは、<wbr><a href="mailto:okinawa.sports.link@gmail.com">okinawa.sports.link@gmail.com</a> までどうぞ。</p>
+  </div>
+</section>
+
+<!-- ===== 07 お知らせを受け取る ===== -->
+<section id="follow" class="sec follow">
+<svg class="chi c-follow" viewBox="0 0 320 120" aria-hidden="true" focusable="false"><g transform="translate(6 58) scale(9)"><use href="#k4" class="o cw"/></g><g transform="translate(74 28) scale(5.6)"><use href="#tori" class="f cw" style="opacity:0.9"/></g><g transform="translate(134 70) scale(4.2)"><use href="#k5" class="f cw lit" style="animation-delay:-1.2s"/></g><g transform="translate(190 20) scale(3.8)"><use href="#hana" class="f cw" style="opacity:0.85"/></g><g transform="translate(228 84) scale(3)"><use href="#mizu" class="f cw" style="opacity:0.7"/></g><g transform="translate(246.5 56.5) scale(2.0)"><use href="#k1" class="f cw flo" style="opacity:0.96;animation-delay:-4.8s"/></g><g transform="translate(244.6 44.4) scale(3.0)"><use href="#k1" class="f cw lit" style="animation-delay:-8.8s"/></g><g transform="translate(256.2 40.8) scale(5)"><use href="#k1" class="f cw flo" style="opacity:0.82;animation-delay:-0.3s"/></g><g transform="translate(267.7 27.0) scale(3.0)"><use href="#k1" class="f cw" style="opacity:0.75"/></g><g transform="translate(277.3 26.3) scale(5)"><use href="#k1" class="f cw lit" style="animation-delay:-1.6s"/></g><g transform="translate(295.6 14.7) scale(2.0)"><use href="#k1" class="f cw flo" style="opacity:0.59;animation-delay:-5.1s"/></g><g transform="translate(305.1 14.4) scale(2.0)"><use href="#k1" class="f cw" style="opacity:0.48"/></g></svg>
+  <div class="wrap">
+    <p class="eyebrow"><span class="no">07</span><span class="jp">お知らせを受け取る</span></p>
+    <p class="ttl-en" aria-hidden="true">FOLLOW <span>US</span></p>
+    <h2>次の大会は、<wbr>Instagramで<wbr>お知らせします</h2>
+    <p class="lead">日時・<wbr>会場・<wbr>申込方法が<wbr>決まったら、<wbr>OSLのSNSで<wbr>お知らせします。<wbr>フォローして<wbr>待っていてください。</p>
+    <div class="sns">
+      <a href="https://www.instagram.com/okinawa_sports_link/" target="_blank" rel="noopener">
+        <svg viewBox="0 0 40 40" aria-hidden="true"><rect x="5" y="5" width="30" height="30" rx="9" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="20" cy="20" r="7" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="29" cy="11" r="2" fill="currentColor"/></svg>
+        <div><strong>Instagram</strong><span>@okinawa_sports_link</span><span>新しいタブで開きます</span></div>
+      </a>
+      <a href="https://x.com/osl_okinawa" target="_blank" rel="noopener">
+        <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M9 8l22 24M31 8L9 32" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg>
+        <div><strong>X</strong><span>@osl_okinawa</span><span>新しいタブで開きます</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 08 問い合わせ ===== -->
+<section id="contact" class="sec white">
+<svg class="chi c-contact fx" viewBox="0 0 400 330" aria-hidden="true" focusable="false"><g transform="translate(150 6) scale(23)"><use href="#bana" class="f pale cs"/></g><g transform="translate(150 6) scale(23)"><use href="#bstm" class="l cs" style="opacity:0.9"/></g><g transform="translate(62 150) scale(8)"><use href="#bana" class="f cp"/></g><g transform="translate(62 150) scale(8)"><use href="#bstm" class="l cw"/></g><g transform="translate(30 64) scale(4.4)"><use href="#bana" class="f c3" style="opacity:0.7"/></g><g transform="translate(160 246) scale(7.5)"><use href="#k5" class="f c3"/></g><g transform="translate(64 262) scale(6)"><use href="#tori" class="o ct"/></g><g transform="translate(14 206) scale(5)"><use href="#k4" class="f ct lit" style="animation-delay:-5s"/></g><g transform="translate(256 268) scale(4.6)"><use href="#hana" class="f ct" style="opacity:0.8"/></g><g transform="translate(309.7 294.9) scale(3.6)"><use href="#k1" class="f ct" style="opacity:0.96"/></g><g transform="translate(318.1 296.2) scale(3.6)"><use href="#k1" class="o ct" style="opacity:0.9"/></g><g transform="translate(337.0 297.9) scale(3.6)"><use href="#k1" class="o c3" style="opacity:0.78"/></g><g transform="translate(353.3 313.6) scale(3.6)"><use href="#k1" class="f ct" style="opacity:0.7"/></g><g transform="translate(360.8 315.3) scale(2.4)"><use href="#k1" class="f ct flo" style="opacity:0.63;animation-delay:-6.7s"/></g><g transform="translate(373.5 317.5) scale(3.6)"><use href="#k1" class="f c3 flo" style="opacity:0.52;animation-delay:-6.7s"/></g></svg>
+  <div class="wrap">
+    <p class="eyebrow"><span class="no">08</span><span class="jp">問い合わせ</span></p>
+    <p class="ttl-en" aria-hidden="true">GET IN <span>TOUCH</span></p>
+    <h2>わからないことは、<wbr>メールでどうぞ</h2>
+    <div class="contact-box">
+      <p class="ph">大会についての<wbr>質問は、<wbr>下の<wbr>メールアドレスまで<wbr>お送りください。</p>
+      <a class="mail" href="mailto:okinawa.sports.link@gmail.com">okinawa.sports.link@gmail.com</a>
+      <p class="note">※ 次の大会の<wbr>申し込みの<wbr>受付は、<wbr>まだ<wbr>始まっていません。</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="ft">
+<svg class="hb hb-ft" viewBox="0 0 400 400" aria-hidden="true" focusable="false"><use href="#hb"/></svg>
+<svg class="chi c-ft" viewBox="0 0 480 360" aria-hidden="true" focusable="false"><g transform="translate(256 14) scale(25)"><use href="#k5" class="f pale cs"/></g><g transform="translate(160 78) scale(11)"><use href="#k4" class="f ct"/></g><g transform="translate(78 150) scale(9)"><use href="#tori" class="f c3"/></g><g transform="translate(214 236) scale(7)"><use href="#hana" class="f c3" style="opacity:0.85"/></g><g transform="translate(118 246) scale(6)"><use href="#k5" class="o ct"/></g><g transform="translate(318 262) scale(6)"><use href="#mizu" class="f ct" style="opacity:0.75"/></g><g transform="translate(96 92) scale(4.4)"><use href="#k4" class="f cp lit" style="animation-delay:-2.5s"/></g><g transform="translate(26 236) scale(4)"><use href="#tori" class="o ct"/></g><g transform="translate(177.1 326.5) scale(4.2)"><use href="#k1" class="o c3 lit" style="animation-delay:-8.6s"/></g><g transform="translate(152.9 317.7) scale(2.8)"><use href="#k1" class="f ct" style="opacity:0.93"/></g><g transform="translate(136.3 320.1) scale(2.8)"><use href="#k1" class="f ct flo" style="opacity:0.87;animation-delay:-1.7s"/></g><g transform="translate(119.8 311.8) scale(2.8)"><use href="#k1" class="f ct" style="opacity:0.81"/></g><g transform="translate(104.1 329.9) scale(7)"><use href="#k1" class="o c3" style="opacity:0.75"/></g><g transform="translate(78.2 332.9) scale(7)"><use href="#k1" class="f c3 lit" style="animation-delay:-3.7s"/></g><g transform="translate(60.7 325.6) scale(7)"><use href="#k1" class="o ct" style="opacity:0.6"/></g><g transform="translate(41.0 318.7) scale(2.8)"><use href="#k1" class="f ct" style="opacity:0.56"/></g><g transform="translate(20.5 320.8) scale(4.2)"><use href="#k1" class="f ct" style="opacity:0.48"/></g></svg>
+<svg class="chi c-sea" viewBox="0 0 500 210" aria-hidden="true" focusable="false"><g transform="translate(2 66) scale(21)"><use href="#nami" class="l cw"/></g><g transform="translate(206 128) scale(10)"><use href="#nami" class="l cw" style="opacity:0.85"/></g><g transform="translate(318 74) scale(6)"><use href="#nami" class="l cw" style="opacity:0.7"/></g><g transform="translate(154 14) scale(6)"><use href="#k5" class="f cw lit" style="animation-delay:-3.4s"/></g><g transform="translate(262 44) scale(4.6)"><use href="#k4" class="f cw" style="opacity:0.8"/></g><g transform="translate(392 142) scale(5.5)"><use href="#tori" class="f cw" style="opacity:0.8"/></g><g transform="translate(66 26) scale(4.4)"><use href="#mizu" class="f cw" style="opacity:0.6"/></g><g transform="translate(374.1 74.2) scale(2.4)"><use href="#k1" class="o cw lit" style="animation-delay:-6.2s"/></g><g transform="translate(390.1 87.1) scale(6)"><use href="#k1" class="f cw" style="opacity:0.92"/></g><g transform="translate(399.6 62.1) scale(6)"><use href="#k1" class="f cw flo" style="opacity:0.85;animation-delay:-5.3s"/></g><g transform="translate(413.1 74.2) scale(2.4)"><use href="#k1" class="f cw" style="opacity:0.82"/></g><g transform="translate(425.4 53.3) scale(6)"><use href="#k1" class="f cw lit" style="animation-delay:-8.6s"/></g><g transform="translate(438.3 62.1) scale(3.6)"><use href="#k1" class="f cw lit" style="animation-delay:-4.9s"/></g><g transform="translate(448.0 43.2) scale(3.6)"><use href="#k1" class="f cw lit" style="animation-delay:-7.1s"/></g><g transform="translate(470.3 40.6) scale(2.4)"><use href="#k1" class="f cw" style="opacity:0.54"/></g><g transform="translate(484.9 37.4) scale(3.6)"><use href="#k1" class="o cw flo" style="opacity:0.48;animation-delay:-4.2s"/></g></svg>
+  <div class="wrap">
+    <p class="big" aria-hidden="true">Okinawa<br>Sports <b>Link</b></p>
+    <p class="fname">OSL(Okinawa Sports Link)</p>
+    <p class="ph">沖縄の<wbr>タイブレーク大会 <span class="nb">短い試合を、何度も</span></p>
+    <div class="cols">
+      <div>
+        <h3>プロジェクト</h3>
+        <ul>
+          <li><a href="../tennis/">テニス</a></li>
+          <li><a href="../pickleball/">ピックルボール</a></li>
+          <li><a href="../tiebreak/">タイブレーク</a></li>
+          <li><a href="../haisai-cup.html">HAISAI CUP</a></li>
+          <li><a href="../osl-portal.html">OSL トップ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>SNS・連絡先</h3>
+        <ul>
+          <li><a href="https://www.instagram.com/okinawa_sports_link/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://x.com/osl_okinawa" target="_blank" rel="noopener">X</a></li>
+          <li><a href="https://www.youtube.com/@okinawasportslink" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="mailto:okinawa.sports.link@gmail.com">okinawa.sports.link@gmail.com</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>このサイトについて</h3>
+        <ul>
+          <li><a href="../tokushoho.html">特定商取引法に基づく表記</a></li>
+          <li><a href="../privacy.html">プライバシーポリシー</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">© Okinawa Sports Link</p>
+  </div>
+</footer>
+
+<svg class="chi-defs" width="0" height="0" aria-hidden="true" focusable="false"><defs><path id="k5" d="M0 0h2v2h-2zM6 0h2v2h-2zM3 3h2v2h-2zM0 6h2v2h-2zM6 6h2v2h-2z" vector-effect="non-scaling-stroke"/><path id="k4" d="M0 0h2v2h-2zM3 0h2v2h-2zM0 3h2v2h-2zM3 3h2v2h-2z" vector-effect="non-scaling-stroke"/><path id="tori" d="M0 0h1v1h-1zM6 0h1v1h-1zM0 1h1v1h-1zM1 1h1v1h-1zM5 1h1v1h-1zM6 1h1v1h-1zM1 2h1v1h-1zM2 2h1v1h-1zM4 2h1v1h-1zM5 2h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM3 4h1v1h-1z" vector-effect="non-scaling-stroke"/><path id="hana" d="M3 0h1v1h-1zM2 1h1v1h-1zM4 1h1v1h-1zM1 2h1v1h-1zM3 2h1v1h-1zM5 2h1v1h-1zM0 3h1v1h-1zM2 3h1v1h-1zM4 3h1v1h-1zM6 3h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM5 4h1v1h-1zM2 5h1v1h-1zM4 5h1v1h-1zM3 6h1v1h-1z" vector-effect="non-scaling-stroke"/><path id="mizu" d="M2 0h1v1h-1zM6 0h1v1h-1zM1 1h1v1h-1zM3 1h1v1h-1zM5 1h1v1h-1zM7 1h1v1h-1zM0 2h1v1h-1zM4 2h1v1h-1zM8 2h1v1h-1z" vector-effect="non-scaling-stroke"/><path id="k1" d="M0 0h1v1h-1z" vector-effect="non-scaling-stroke"/><path id="nami" d="M0 6C0 3 2.2 1.3 4.8 1.3C7 1.3 8.6 2.7 8.6 4.3C8.6 5.4 7.8 6 6.9 6C6 6 5.4 5.4 5.4 4.7C5.4 4 5.9 3.6 6.5 3.6C7 3.6 7.3 3.9 7.3 4.3M2.1 3.5C2.9 2.9 3.9 2.7 4.9 2.9" vector-effect="non-scaling-stroke"/><path id="bana" d="M5.00 0.20L5.33 0.23L5.66 0.31L5.97 0.45L6.25 0.63L6.50 0.87L6.71 1.17L6.86 1.51L6.92 1.93L6.70 2.65L7.33 2.22L7.75 2.16L8.12 2.19L8.46 2.30L8.76 2.46L9.03 2.67L9.26 2.92L9.44 3.21L9.57 3.52L9.64 3.84L9.66 4.18L9.63 4.51L9.54 4.84L9.39 5.15L9.17 5.44L8.89 5.69L8.52 5.88L7.76 5.90L8.36 6.36L8.55 6.73L8.64 7.10L8.64 7.45L8.58 7.80L8.46 8.12L8.29 8.41L8.08 8.66L7.82 8.88L7.54 9.06L7.22 9.18L6.89 9.25L6.55 9.27L6.21 9.22L5.87 9.11L5.55 8.91L5.25 8.62L5.00 7.90L4.75 8.62L4.45 8.91L4.13 9.11L3.79 9.22L3.45 9.27L3.11 9.25L2.78 9.18L2.46 9.06L2.18 8.88L1.92 8.66L1.71 8.41L1.54 8.12L1.42 7.80L1.36 7.45L1.36 7.10L1.45 6.73L1.64 6.36L2.24 5.90L1.48 5.88L1.11 5.69L0.83 5.44L0.61 5.15L0.46 4.84L0.37 4.51L0.34 4.18L0.36 3.84L0.43 3.52L0.56 3.21L0.74 2.92L0.97 2.67L1.24 2.46L1.54 2.30L1.88 2.19L2.25 2.16L2.67 2.22L3.30 2.65L3.08 1.93L3.14 1.51L3.29 1.17L3.50 0.87L3.75 0.63L4.03 0.45L4.34 0.31L4.67 0.23z" vector-effect="non-scaling-stroke"/><path id="bstm" d="M3.95 5.00a1.05 1.05 0 1 0 2.1 0a1.05 1.05 0 1 0 -2.1 0zM5.00 3.30L5.00 1.70M6.62 4.47L8.14 3.98M6.00 6.38L6.94 7.67M4.00 6.38L3.06 7.67M3.38 4.47L1.86 3.98" vector-effect="non-scaling-stroke"/></defs></svg>
+<script>
+/* なくても全部読めます: (1)メニューのリンクを押したら閉じる (2)スクロールでふわっと出す */
+(function(){
+  document.querySelectorAll('.menu').forEach(function(m){
+    m.addEventListener('click',function(e){ if(e.target.closest('a')) m.removeAttribute('open'); });
+    document.addEventListener('keydown',function(e){ if(e.key==='Escape') m.removeAttribute('open'); });
+  });
+  if(!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  document.documentElement.classList.add('js');
+  var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }); },{rootMargin:'0px 0px -8% 0px'});
+  document.querySelectorAll('.rv').forEach(function(el){ io.observe(el); });
+})();
+</script>
+</body>
+</html>

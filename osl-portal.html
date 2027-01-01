@@ -10,18 +10,18 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SportsOrganization","name":"OSL(Okinawa Sports Link)","url":"https://2nd-brain007.github.io/okinawa-sports-link/osl-portal.html","logo":"https://2nd-brain007.github.io/okinawa-sports-link/images/icon-180.png","email":"okinawa.sports.link@gmail.com","sport":["Tennis","Pickleball"],"areaServed":"Okinawa, Japan","sameAs":["https://www.instagram.com/okinawa_sports_link/","https://x.com/osl_okinawa","https://www.youtube.com/@okinawasportslink"]}</script>
-<meta name="description" content="OSL(Okinawa Sports Link)は、沖縄でスポーツの大会をひらくチームです。テニスの「HAISAI CUP(ハイサイカップ)」と、2027年4月スタートのピックルボール大会。1回戦負けで終わらない、誰もが主役になれる大会を目指しています。">
+<meta name="description" content="OSL(Okinawa Sports Link)は、沖縄でスポーツの大会をひらくチームです。テニス、ピックルボール(2027年4月スタート)、タイブレーク(HAISAI CUP)の3つのサイトがあります。1回戦負けで終わらない、誰もが主役になれる大会を目指しています。">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="OSL(Okinawa Sports Link)">
 <meta property="og:title" content="OSL(Okinawa Sports Link)|沖縄でスポーツの大会をひらくチーム">
-<meta property="og:description" content="テニスの「HAISAI CUP」と、2027年4月スタートのピックルボール大会。1回戦負けで終わらない、誰もが主役になれる大会を沖縄で。">
+<meta property="og:description" content="テニス、ピックルボール、タイブレーク(HAISAI CUP)。3つのサイトで、1回戦負けで終わらない、誰もが主役になれる大会を沖縄で。">
 <meta property="og:url" content="https://2nd-brain007.github.io/okinawa-sports-link/">
 <meta property="og:image" content="https://2nd-brain007.github.io/okinawa-sports-link/images/og-osl.jpg">
 <meta property="og:locale" content="ja_JP">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@osl_okinawa">
 <meta name="twitter:title" content="OSL(Okinawa Sports Link)|沖縄でスポーツの大会をひらくチーム">
-<meta name="twitter:description" content="テニスの「HAISAI CUP」と、2027年4月スタートのピックルボール大会。1回戦負けで終わらない、誰もが主役になれる大会を沖縄で。">
+<meta name="twitter:description" content="テニス、ピックルボール、タイブレーク(HAISAI CUP)。3つのサイトで、1回戦負けで終わらない、誰もが主役になれる大会を沖縄で。">
 <meta name="twitter:image" content="https://2nd-brain007.github.io/okinawa-sports-link/images/og-osl.jpg">
 <meta name="theme-color" content="#E8FBFA">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -573,6 +573,51 @@ var(--grain) left bottom calc(var(--sh) + 120px)/180px 180px repeat-x,var(--sand
 .a a[href^="mailto"],td a[href^="mailto"],p a[href^="mailto"],.a a[target="_blank"]{display:inline-block;padding:8px 0;min-width:44px}
 }
 /* === SP-READ END === */
+/* === 3SITES START === 入口を3つに。テニス=コートの青 / ピックルボール=海 / タイブレーク=ハイビスカスの赤。3つとも同じ大きさ */
+:root{--court:#1F6FB5;--court-d:#185C9C}
+.gates-h{display:flex;align-items:center;gap:12px;margin-top:22px;font:700 13px/1.5 var(--jp);letter-spacing:.14em;color:var(--deep);animation:up .9s .26s cubic-bezier(.16,1,.3,1) both}
+.gates-h::before{content:"";flex:none;width:34px;height:2px;background:var(--pink-d)}
+.gates{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:12px;max-width:none;width:min(740px,calc(100vw - clamp(24px,7.4vw,108px) - 24px - 22vw))}
+.gate{display:grid;grid-template-columns:1fr auto;grid-template-rows:auto 1fr;align-items:start;gap:12px 8px;min-height:152px;padding:16px 16px 14px}
+.gate .pic{grid-column:1;grid-row:1;display:block;width:90px;height:60px}
+.gate .pic svg{display:block;width:100%;height:100%;overflow:visible}
+.gate .arr{grid-column:2;grid-row:1;align-self:center}
+.gate .tx{grid-column:1/-1;grid-row:2;align-self:end;min-width:0}
+.gate .lb small,.gate .nm{white-space:nowrap}
+.gate .nm{font-size:1.25rem}
+.gate.t{background:linear-gradient(160deg,var(--court),var(--court-d))}
+.gate.p{background:var(--sea4)}
+.gate.b{background:var(--pink-d)}
+.gate.t:hover{background:var(--court-d);color:#fff}.gate.b:hover{background:#C20F36;color:#fff}
+.sw .t{background:var(--court)}.sw .b{background:var(--pink-d)}
+@media(min-width:901px){.hero-l{padding-bottom:84px}}
+@media(max-width:900px){.gates{width:auto}}
+@media(max-width:640px){
+.gates{grid-template-columns:1fr;gap:10px}
+.gate{grid-template-columns:78px 1fr auto;grid-template-rows:auto;align-items:center;gap:14px;min-height:84px;padding:12px 16px}
+.gate .pic{width:78px;height:52px}
+.gate .tx{grid-column:2;grid-row:1;align-self:center}
+.gate .arr{grid-column:3}
+}
+@media(max-width:480px){.sw{flex-direction:column}.hero-tag{letter-spacing:.1em}.hero-tag::before{width:22px}}
+@media(max-width:350px){.gate{grid-template-columns:64px 1fr auto;gap:12px;padding:12px 14px}.gate .pic{width:64px;height:43px}.gate .nm{font-size:1.15rem}.hero-tag::before{content:none}}
+/* プロジェクト: 3枚を同じ大きさで */
+.projects{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.proj.tn .art{background:var(--hb-w) right -84px top -112px/264px 264px no-repeat,linear-gradient(135deg,#2473BB 0%,#185C9C 100%)}
+.proj.tb .art{background:var(--hb-w) right -84px top -112px/264px 264px no-repeat,linear-gradient(135deg,#FF2D55 0%,#D9123C 100%)}
+.proj.pb .art{background-position:right -84px top -112px,0 0;background-size:264px 264px,auto}
+.tn .kind{background:var(--court);color:#fff}.tb .kind{background:var(--pink-d);color:#fff}
+.art{height:220px}
+.art .bigen{left:22px;font-size:clamp(2.6rem,4.1vw,3.4rem)}.art .yr{left:22px}
+.proj .body{padding:28px 24px 30px}
+.proj h3{font-size:1.4rem}
+@media(max-width:1023px){
+.projects{grid-template-columns:1fr;gap:26px}
+.art{height:210px}.art .bigen{font-size:clamp(3.2rem,9vw,5rem)}
+.proj.tn .art,.proj.tb .art,.proj.pb .art{background-position:right -84px top -124px,0 0;background-size:264px 264px,auto}
+}
+@media(min-width:1024px) and (max-width:1179px){.projects{gap:18px}.proj .body{padding:26px 20px 28px}.proj .btn{padding:10px 8px;font-size:.88rem;letter-spacing:.01em;gap:8px}.proj h3{font-size:1.3rem}}
+/* === 3SITES END === */
 </style>
 </head>
 <body>
@@ -604,6 +649,7 @@ var(--grain) left bottom calc(var(--sh) + 120px)/180px 180px repeat-x,var(--sand
         <div class="sw">
           <a class="t" href="tennis/">テニス</a>
           <a class="p" href="pickleball/">ピックルボール</a>
+          <a class="b" href="tiebreak/">タイブレーク</a>
         </div>
       </nav>
     </details>
@@ -618,26 +664,34 @@ var(--grain) left bottom calc(var(--sh) + 120px)/180px 180px repeat-x,var(--sand
   <div class="hero-l">
     <p class="hero-en" aria-hidden="true"><span>Okinawa</span><span>Sports</span><b>Link</b><svg class="chi h-title" viewBox="0 0 310 270" aria-hidden="true" focusable="false"><g transform="translate(30 190) scale(8)"><use href="#k5" class="f cw lit" style="animation-delay:-0s"/></g><g transform="translate(120 218) scale(6)"><use href="#tori" class="f ct"/></g><g transform="translate(178 184) scale(6)"><use href="#k4" class="o ct"/></g><g transform="translate(222 212) scale(5)"><use href="#hana" class="f c3"/></g><g transform="translate(172 122) scale(4)"><use href="#k4" class="f cw"/></g><g transform="translate(216 142) scale(4)"><use href="#tori" class="o ct"/></g><g transform="translate(256 96) scale(3.5)"><use href="#k5" class="f c3 lit" style="animation-delay:-3s"/></g><g transform="translate(230 42) scale(3)"><use href="#k4" class="f ct" style="opacity:0.7"/></g><g transform="translate(262 62) scale(3)"><use href="#mizu" class="f cw"/></g><g transform="translate(254 115.1) scale(3)"><use href="#k1" class="f c3" style="opacity:0.97"/></g><g transform="translate(265 109.4) scale(3)"><use href="#k1" class="o c3" style="opacity:0.92"/></g><g transform="translate(257.3 91.3) scale(5)"><use href="#k1" class="o c3" style="opacity:0.86"/></g><g transform="translate(268.7 73.9) scale(3)"><use href="#k1" class="o c3" style="opacity:0.75"/></g><g transform="translate(253.3 57) scale(2)"><use href="#k1" class="f cw flo" style="opacity:0.71;animation-delay:-7.9s"/></g><g transform="translate(302.9 60.9) scale(3)"><use href="#k1" class="f c3" style="opacity:0.62"/></g><g transform="translate(301.6 45.9) scale(3)"><use href="#k1" class="f c3 flo" style="opacity:0.55;animation-delay:-5.9s"/></g><g transform="translate(301.7 32.1) scale(5)"><use href="#k1" class="o ct lit" style="animation-delay:-2.1s"/></g></svg></p>
     <h1><span>沖縄で、</span><span><i class="mark">だれもが主役</i><i>になれる</i></span><span>スポーツの大会を。</span></h1>
-    <p class="sub">OSL(Okinawa Sports Link)は、沖縄でスポーツの大会をひらくチームです。<span class="nb">いまは、</span>テニスとピックルボールの2つに取り組ん<span class="nb">でいます。</span></p>
+    <p class="sub">OSL(Okinawa Sports <span class="nb">Link)は、</span><span class="nb">沖縄で</span><span class="nb">スポーツの</span><span class="nb">大会を</span><span class="nb">ひらく</span><span class="nb">チームです。</span></p>
+    <p class="gates-h">3つのサイトから、えらべます</p>
     <div class="gates">
       <a class="gate t" href="tennis/">
-        <span><span class="lb">TENNIS<small>タイブレークの大会</small></span><span class="nm">テニス</span></span>
+        <span class="pic" aria-hidden="true"><svg viewBox="0 0 96 64" focusable="false"><rect x="3" y="5" width="90" height="54" fill="rgba(255,255,255,.16)" stroke="#fff" stroke-width="2.4"/><path d="M3 11.7H93M3 52.3H93M23.8 11.7V52.3M72.2 11.7V52.3M23.8 32H72.2" fill="none" stroke="#fff" stroke-width="1.6"/><path d="M48 1V63" stroke="#fff" stroke-width="2.6" stroke-dasharray="2.4 2.2"/><circle cx="63" cy="22" r="7.5" fill="#E4F04A" stroke="#0B4A68" stroke-width="1.4"/><path d="M57.3 17.6Q62.2 22 57.5 26.8M68.7 17.2Q63.8 22 68.5 26.4" fill="none" stroke="#0B4A68" stroke-width="1.2"/></svg></span>
+        <span class="tx"><span class="lb">TENNIS<small>テニスの大会(準備中)</small></span><span class="nm">テニス</span></span>
         <span class="arr" aria-hidden="true">→</span>
       </a>
       <a class="gate p" href="pickleball/">
-        <span><span class="lb">PICKLEBALL<small>2027年4月スタート</small></span><span class="nm">ピックルボール</span></span>
+        <span class="pic" aria-hidden="true"><svg viewBox="0 0 96 64" focusable="false"><g transform="rotate(-24 34 30)"><rect x="17" y="2" width="34" height="40" rx="12" fill="rgba(255,255,255,.2)" stroke="#fff" stroke-width="2.4"/><path d="M30 42V47H38V42" fill="none" stroke="#fff" stroke-width="2"/><rect x="30" y="47" width="8" height="15" rx="2" fill="#fff"/></g><circle cx="73" cy="41" r="15" fill="#fff"/><g fill="#0A7A90"><circle cx="73" cy="41" r="2.3"/><circle cx="66" cy="35" r="2.1"/><circle cx="80" cy="35" r="2.1"/><circle cx="66" cy="47.5" r="2.1"/><circle cx="80" cy="47.5" r="2.1"/><circle cx="73" cy="31" r="1.7"/><circle cx="73" cy="51.5" r="1.7"/><circle cx="62.5" cy="41" r="1.6"/><circle cx="83.5" cy="41" r="1.6"/></g></svg></span>
+        <span class="tx"><span class="lb">PICKLEBALL<small>2027年4月スタート</small></span><span class="nm">ピックルボール</span></span>
+        <span class="arr" aria-hidden="true">→</span>
+      </a>
+      <a class="gate b" href="tiebreak/">
+        <span class="pic" aria-hidden="true"><svg viewBox="0 0 96 64" focusable="false"><rect x="3" y="5" width="90" height="54" fill="#fff"/><rect x="3" y="5" width="90" height="5" fill="#FFC9D3"/><text x="24" y="50" text-anchor="middle" font-family="Oswald,'Arial Narrow',Impact,sans-serif" font-weight="700" font-size="40" fill="#0B4A68">7</text><text x="72" y="50" text-anchor="middle" font-family="Oswald,'Arial Narrow',Impact,sans-serif" font-weight="700" font-size="40" fill="#0A7A90">5</text><circle cx="48" cy="36" r="6.5" fill="#E4F04A" stroke="#0B4A68" stroke-width="1.3"/><path d="M43.2 32.2Q47.4 36 43.4 40.2M52.8 31.8Q48.6 36 52.6 39.8" fill="none" stroke="#0B4A68" stroke-width="1.1"/></svg></span>
+        <span class="tx"><span class="lb">TIE BREAK<small>短い試合を、何度も</small></span><span class="nm">タイブレーク</span></span>
         <span class="arr" aria-hidden="true">→</span>
       </a>
     </div>
   </div>
   <figure class="hero-r">
     <img src="osl_sea.jpg" width="1024" height="519" alt="沖縄の青い海と白い砂浜、赤いハイビスカスの花" fetchpriority="high">
-    <span class="hero-tag" aria-hidden="true">TENNIS × PICKLEBALL</span>
+    <span class="hero-tag" aria-hidden="true">TENNIS × PICKLEBALL × TIE BREAK</span>
     <svg class="chi h-photo" viewBox="0 0 320 170" aria-hidden="true" focusable="false"><g transform="translate(20 84) scale(10)"><use href="#k4" class="o cw"/></g><g transform="translate(106 48) scale(6)"><use href="#tori" class="f cw" style="opacity:0.9"/></g><g transform="translate(176 96) scale(4.4)"><use href="#k5" class="f cw lit" style="animation-delay:-1s"/></g><g transform="translate(236 28) scale(4)"><use href="#hana" class="f cw" style="opacity:0.8"/></g><g transform="translate(152.1 83.2) scale(3.6)"><use href="#k1" class="f cw flo" style="opacity:0.96;animation-delay:-3.4s"/></g><g transform="translate(173 83.1) scale(2.4)"><use href="#k1" class="f cw" style="opacity:0.9"/></g><g transform="translate(187.2 61.6) scale(6)"><use href="#k1" class="f cw flo" style="opacity:0.83;animation-delay:-7.4s"/></g><g transform="translate(213.9 67.6) scale(3.6)"><use href="#k1" class="o cw" style="opacity:0.76"/></g><g transform="translate(245.1 79.2) scale(2.4)"><use href="#k1" class="f cw" style="opacity:0.68"/></g><g transform="translate(259.9 29.1) scale(3.6)"><use href="#k1" class="f cw" style="opacity:0.57"/></g><g transform="translate(309.8 79.2) scale(6)"><use href="#k1" class="o cw" style="opacity:0.48"/></g></svg>
   </figure>
 </div>
 <div class="ticker" aria-hidden="true"><div>
-  <span>PICKLEBALL | 2027年4月スタート(準備中)</span><span>TENNIS | 「HAISAI CUP: Origin Story」のエントリー受付は終了しました</span><span>OKINAWA SPORTS LINK</span><span>TENNIS × PICKLEBALL</span><span>PICKLEBALL | 2027年4月スタート(準備中)</span><span>TENNIS | 「HAISAI CUP: Origin Story」のエントリー受付は終了しました</span><span>OKINAWA SPORTS LINK</span><span>TENNIS × PICKLEBALL</span>
+  <span>TENNIS | テニスの大会は準備中</span><span>PICKLEBALL | 2027年4月スタート(準備中)</span><span>TIE BREAK | 「HAISAI CUP: Origin Story」のエントリー受付は終了しました</span><span>OKINAWA SPORTS LINK</span><span>TENNIS | テニスの大会は準備中</span><span>PICKLEBALL | 2027年4月スタート(準備中)</span><span>TIE BREAK | 「HAISAI CUP: Origin Story」のエントリー受付は終了しました</span><span>OKINAWA SPORTS LINK</span>
 </div></div>
 
 <!-- ===== 大切にしていること ===== -->
@@ -674,22 +728,21 @@ var(--grain) left bottom calc(var(--sh) + 120px)/180px 180px repeat-x,var(--sand
   <div class="wrap">
     <p class="eyebrow"><span class="no">02</span><span class="jp">プロジェクト</span></p>
     <p class="ttl-en" aria-hidden="true">OUR <span>PROJECTS</span></p>
-    <h2><span class="ph"><span>2つの競技で、</span><span>大会を</span><span>つくっています。</span></span></h2>
-    <p class="lead">大会ごとのくわしい内容は、それぞれの専用ページにまとめ<span class="nb">ています。</span></p>
+    <h2><span class="ph"><span>3つのサイトで、</span><span>大会を</span><span>つくっています。</span></span></h2>
+    <p class="lead">くわしい内容は、それぞれのサイトにまとめ<span class="nb">ています。</span></p>
     <div class="projects">
 
       <article class="proj tn rv">
         <div class="art" aria-hidden="true"><span class="yr">OKINAWA</span><span class="bigen">Tennis</span></div>
         <div class="body">
           <span class="kind">テニス</span>
-          <h3>OSL テニス<small>タイブレークの大会|HAISAI CUP</small></h3>
-          <p class="desc">タイブレークの短い試合を、相手を変えながら何度も楽しむテニス大会です。<span class="nb">負けても</span>試合が続きます。</p>
-          <ul class="chips" aria-label="テニス大会の特徴">
-            <li>負けても試合が続く</li>
-            <li>タイブレーク形式</li>
-            <li>無限マッチング</li>
+          <h3>OSL テニス<small>テニスの大会(準備中)</small></h3>
+          <p class="desc"><span class="nb">ふつうの</span><span class="nb">テニスの</span><span class="nb">試合をする</span><span class="nb">大会です。</span><span class="nb">はじめて</span><span class="nb">大会に出る人〜</span><span class="nb">初中級の人が、</span><span class="nb">出やすい形を</span><span class="nb">目指しています。</span></p>
+          <ul class="chips" aria-label="テニスの大会の特徴">
+            <li>はじめての人〜初中<span class="nb">級(予定)</span></li>
+            <li>準備中</li>
           </ul>
-          <p class="status"><b>お知らせ:</b>「HAISAI CUP: Origin Story」(2026年7月26日)のエントリー受付は終了<span class="nb">しました。</span></p>
+          <p class="status"><b>お知らせ:</b><span class="nb">日にち・</span><span class="nb">会場・</span><span class="nb">試合の形は</span> <span class="tbd">【未定】</span> <span class="nb">です。</span><span class="nb">決まりしだい、</span><span class="nb">お知らせします。</span></p>
           <span class="sp"></span>
           <a class="btn" href="tennis/">テニスのページへ <span class="arr" aria-hidden="true">→</span></a>
         </div>
@@ -708,6 +761,23 @@ var(--grain) left bottom calc(var(--sh) + 120px)/180px 180px repeat-x,var(--sand
           <p class="status"><b>お知らせ:</b>2027年4月のスタートに向けて準備中です。くわしい内容は専用ページでお伝<span class="nb">えします。</span></p>
           <span class="sp"></span>
           <a class="btn" href="pickleball/">ピックルボールのページへ <span class="arr" aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
+      <article class="proj tb rv">
+        <div class="art" aria-hidden="true"><span class="yr">OKINAWA</span><span class="bigen">Tie Break</span></div>
+        <div class="body">
+          <span class="kind">タイブレーク</span>
+          <h3>OSL タイブレーク<small>短い試合を何度も|HAISAI CUP</small></h3>
+          <p class="desc">タイブレークの短い試合を、相手を変えながら何度も楽しむテニス大会です。<span class="nb">負けても</span>試合が続きます。</p>
+          <ul class="chips" aria-label="タイブレークの大会の特徴">
+            <li>負けても試合が続く</li>
+            <li>タイブレーク形式</li>
+            <li>無限マッチング</li>
+          </ul>
+          <p class="status"><b>お知らせ:</b>「HAISAI CUP: Origin Story」(2026年7月26日)のエントリー受付は終了<span class="nb">しました。</span></p>
+          <span class="sp"></span>
+          <a class="btn" href="tiebreak/">タイブレークのページへ <span class="arr" aria-hidden="true">→</span></a>
         </div>
       </article>
 
@@ -732,7 +802,7 @@ var(--grain) left bottom calc(var(--sh) + 120px)/180px 180px repeat-x,var(--sand
       </li>
       <li>
         <a href="haisai-cup.html">
-          <span class="meta"><span class="tag t">テニス</span>HAISAI CUP</span>
+          <span class="meta"><span class="tag b">タイブレーク</span>HAISAI CUP</span>
           <strong><span class="ph"><span>「HAISAI CUP: Origin Story」の</span><span>エントリー受付は</span><span>終了しました</span></span></strong>
           <span class="go" aria-hidden="true">→</span>
         </a>
@@ -846,9 +916,11 @@ var(--grain) left bottom calc(var(--sh) + 120px)/180px 180px repeat-x,var(--sand
       <div>
         <h3>プロジェクト</h3>
         <ul>
-          <li><a href="tennis/">テニス|タイブレークの大会</a></li>
-          <li><a href="haisai-cup.html">HAISAI CUP</a></li>
+          <li><a href="tennis/">テニス</a></li>
           <li><a href="pickleball/">ピックルボール</a></li>
+          <li><a href="tiebreak/">タイブレーク</a></li>
+          <li><a href="haisai-cup.html">HAISAI CUP</a></li>
+          <li><a href="partner/">大会の主催者を<wbr>募集しています</a></li>
         </ul>
       </div>
       <div>

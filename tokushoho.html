@@ -49,8 +49,10 @@ a{color:inherit}
 .wm small{font:900 .7rem/1 var(--ui);letter-spacing:.32em;padding-left:14px;border-left:2px solid var(--pink);color:var(--deep)}
 .pill{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;font-weight:900;font-size:.84rem;letter-spacing:.06em;color:#fff;text-decoration:none;white-space:nowrap;transition:transform .2s}
 .pill:hover{transform:translateY(-2px)}
-.pill.t{background:var(--pink-d)}.pill.p{background:var(--sea4)}
-@media(max-width:560px){.hd .wrap{height:64px}.wm small{display:none}}
+.pill.t{background:#1F6FB5}.pill.p{background:var(--sea4)}.pill.b{background:var(--pink-d)}
+.pills{display:flex;gap:10px;margin-left:auto}
+@media(max-width:620px){.hd .wrap{height:auto;flex-wrap:wrap;padding-top:8px;padding-bottom:10px;row-gap:4px}.pills{width:100%;margin-left:0;gap:6px}.pill{flex:1 1 auto;justify-content:center;padding:0 6px;font-size:13px;letter-spacing:0}}
+@media(max-width:560px){.wm small{display:none}}
 
 /* ---------- 上の帯: 空 → 浅瀬 → エメラルド → ターコイズ。ハイビスカス。下は波打ちぎわ ---------- */
 .eyebrow{display:flex;align-items:center;flex-wrap:wrap;gap:14px;margin-bottom:14px;font-weight:900;font-size:.9rem;letter-spacing:.22em;color:var(--deep)}
@@ -156,8 +158,11 @@ html{scroll-behavior:auto}
     <a class="brand" href="osl-portal.html" aria-label="OSL トップへ">
       <span class="wm"><b>OSL</b><small>OKINAWA SPORTS LINK</small></span>
     </a>
-    <a class="pill t" href="tennis/">テニス</a>
-    <a class="pill p" href="pickleball/">ピックルボール</a>
+    <nav class="pills" aria-label="OSLのサイト">
+      <a class="pill t" href="tennis/">テニス</a>
+      <a class="pill p" href="pickleball/">ピックルボール</a>
+      <a class="pill b" href="tiebreak/">タイブレーク</a>
+    </nav>
   </div>
 </header>
 <div class="lg-hero" aria-hidden="true">
