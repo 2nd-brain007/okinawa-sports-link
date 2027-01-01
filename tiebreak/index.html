@@ -13,7 +13,7 @@
 <meta property="og:description" content="OSL(Okinawa Sports Link)の、タイブレークの大会のサイトです。テニスの「タイブレーク」という短い試合を、沖縄で、いろいろな相手と何度もします。負けても次の試合がある形を目指しています。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://2nd-brain007.github.io/okinawa-sports-link/tiebreak/">
-<meta property="og:image" content="https://2nd-brain007.github.io/okinawa-sports-link/images/og-osl.jpg">
+<meta property="og:image" content="https://2nd-brain007.github.io/okinawa-sports-link/images/og-tiebreak.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="OSL(Okinawa Sports Link)の、タイブレークの大会のサイトです。テニスの「タイブレーク」という短い試合を、沖縄で、いろいろな相手と何度もします。負けても次の試合がある形を目指しています。">
 <meta name="theme-color" content="#FFFFFF">
@@ -110,12 +110,6 @@ font-weight:900;font-size:.98rem;letter-spacing:.08em;text-decoration:none;line-
 .btn:hover{background:var(--pink-d)}
 .btn .arr,.btn .sr{font-family:var(--en);font-size:1.2rem;transition:transform .2s}
 .btn:hover .arr{transform:translateX(5px)}
-.btn-sun{background:var(--pink);color:var(--navy)}
-.btn-sun:hover{background:#fff;color:var(--navy)}
-.btn-line{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #fff}
-.btn-line:hover{background:#fff;color:var(--navy)}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chips li{border:1px solid currentColor;padding:3px 14px;font-weight:700;font-size:.88rem;line-height:1.8;letter-spacing:.06em}
 
 /* ---------- FAQ ---------- */
 .faq{margin-top:40px}
@@ -183,35 +177,10 @@ html{scroll-behavior:auto}
 :root{--sea:url(../osl_sea.jpg)}
 @media(max-width:1380px){.t-pb .wm small{display:none}.nav{gap:20px}}
 /* hero: 全幅の写真 × 暗い重ね × 白抜きの大見出し */
-.hero{position:relative;display:flex;align-items:center;min-height:min(90vh,860px);background:var(--ink);color:#fff;overflow:hidden}
-.hero-bgimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% center;animation:kb 22s ease-out both}
-.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(100deg,rgba(10,122,144,.97) 0%,rgba(11,74,104,.9) 44%,rgba(11,74,104,.3) 100%)}
-.hero::after{content:"";position:absolute;z-index:1;top:-60px;right:9%;width:200px;height:140%;pointer-events:none;
-background:linear-gradient(90deg,var(--teal) 0 10px,transparent 10px 34px,var(--pink) 34px 44px,transparent 44px);transform:skewX(-22deg);opacity:.9}
-.hero-in{position:relative;z-index:2;width:100%;padding-top:64px;padding-bottom:72px}
-.kicker{display:inline-flex;align-items:center;gap:10px;background:var(--pink);color:var(--navy);font-weight:900;font-size:.9rem;letter-spacing:.08em;padding:5px 14px;margin-bottom:26px;animation:up .9s cubic-bezier(.16,1,.3,1) both}
-.kicker i{width:8px;height:8px;border-radius:50%;background:var(--navy);animation:blink 1.6s ease-in-out infinite}
-.hero-en{font:700 clamp(3.3rem,13.2vw,10.8rem)/.9 var(--en);text-transform:uppercase;color:#fff;margin-bottom:30px;white-space:nowrap;animation:up .9s .08s cubic-bezier(.16,1,.3,1) both}
-.hero-en span{color:transparent;-webkit-text-stroke:1.5px #fff}
-.hero-en b{font-weight:700;color:var(--teal)}
-.hero-en small{display:flex;align-items:center;gap:16px;margin-top:20px;font:500 clamp(.9rem,2vw,1.35rem)/1 var(--en);letter-spacing:.46em;color:#fff;white-space:normal}
-.hero-en small::before{content:"";width:48px;height:2px;background:var(--pink);flex:none}
-.hero h1{font-weight:900;font-size:clamp(1.4rem,2.7vw,2.1rem);line-height:1.6;letter-spacing:.05em;animation:up .9s .16s cubic-bezier(.16,1,.3,1) both}
-.hero h1>span{display:inline-block}
-.hero h1 .mark{background:linear-gradient(transparent 64%,rgba(0,178,178,.7) 64%)}
-.hero .sub{margin-top:16px;max-width:33em;color:var(--pale);font-size:1.04rem;animation:up .9s .22s cubic-bezier(.16,1,.3,1) both}
-.hero .chips{margin-top:22px}
-.btns{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+
 @keyframes up{from{opacity:0;transform:translateY(28px)}}
 @keyframes kb{from{transform:scale(1.12)}}
 @keyframes blink{50%{opacity:.25}}
-@media(max-width:760px){
-.hero{min-height:0}
-.hero::before{background:linear-gradient(180deg,rgba(10,122,144,.94),rgba(11,74,104,.86) 60%,rgba(11,74,104,.72))}
-.hero::after{right:-90px;opacity:.5}
-.hero-in{padding-top:48px;padding-bottom:56px}
-.btns .btn{width:100%}
-}
 
 /* いま決まっていること */
 .keys{background:var(--ink);color:#fff;--tbd:#FF5C7C}
@@ -325,7 +294,7 @@ background:linear-gradient(90deg,var(--teal) 0 10px,transparent 10px 34px,var(--
 .ft .copy{position:relative}
 /* === MOBILE TYPE POLISH START ===  スマホの改行・文字組み・タップのしやすさ。文章は変えていない(<wbr>=文節の切れ目, .nb=段落の最後を1文字だけ残さない) */
 body{line-break:strict}
-h1,h2,h3,.lead,.hero .sub,.keys dd,.spec td,.spec caption,.refund tbody th,.refund small,.price-list li,.note,.lose li,.toc a span,.ph{word-break:keep-all;overflow-wrap:anywhere}
+h1,h2,h3,.lead,.keys dd,.spec td,.spec caption,.refund tbody th,.refund small,.price-list li,.note,.lose li,.toc a span,.ph{word-break:keep-all;overflow-wrap:anywhere}
 .nb{white-space:nowrap}
 .btn{text-align:center}
 h1,h2,h3,.btn .ph,.toc a span{text-wrap:balance}
@@ -339,15 +308,12 @@ h1,h2,h3,.btn .ph,.toc a span{text-wrap:balance}
 @supports(height:100dvh){.menu .panel{max-height:calc(100dvh - 72px)}}
 .menu .panel{padding-bottom:max(28px,calc(env(safe-area-inset-bottom) + 16px))}
 @media(max-width:900px){.facts h3 small{display:table;margin:8px 0 4px}}
-@media(max-width:600px){
-.hero-en{font-size:17.2vw;margin-bottom:26px}
-}
+
 @media(max-width:560px){
 @supports(height:100dvh){.menu .panel{max-height:calc(100dvh - 64px)}}
 .ticker{padding:14px 0}
 .ticker span{font-size:.9rem;margin-right:44px}
-.hero h1>span:first-child{display:block}
-.hero .sub{font-size:1.02rem;line-height:1.85}
+
 .keys dl>div{padding:20px 12px 22px 16px}
 .keys dl>div:nth-child(odd){padding-left:20px}
 .keys dt{font-size:.95rem;letter-spacing:.24em;gap:10px;margin-bottom:10px}
@@ -402,7 +368,7 @@ h1,h2,h3,.btn .ph,.toc a span{text-wrap:balance}
 html{background:#BFEFEA}
 /* ---------- 書体: Zen Kaku Gothic New / Oswald / Space Grotesk ---------- */
 body{font-weight:500;letter-spacing:.02em;line-height:1.85;color:var(--navy)}
-h1,h2,h3,.hero h1,.sec h2{letter-spacing:-.01em}
+h1,h2,h3,.sec h2{letter-spacing:-.01em}
 .note,.faq-note,.court figcaption,.legend li,.refund small{font-weight:400}
 .wm small{font:700 .7rem/1 var(--ui);letter-spacing:.3em}
 .ticker span{font:700 .86rem/1.4 var(--ui);letter-spacing:.14em;text-transform:uppercase}
@@ -413,7 +379,7 @@ h1,h2,h3,.hero h1,.sec h2{letter-spacing:-.01em}
 .toc a::before{font:700 .88rem/1 var(--ui);letter-spacing:.08em}
 .steps li::before{font:700 .9rem/1 var(--ui);letter-spacing:.22em}
 .copy{font:500 .78rem/1 var(--ui);letter-spacing:.3em}
-.hero-en small{font:500 clamp(.86rem,1.9vw,1.25rem)/1 var(--ui);letter-spacing:.4em;text-transform:uppercase}
+
 .yen{letter-spacing:0;font-variant-numeric:lining-nums tabular-nums;gap:10px 14px}
 .yen small{font:900 clamp(1.05rem,2.4vw,1.5rem)/1.4 var(--jp);letter-spacing:.04em}
 .pair{letter-spacing:.04em;font-variant-numeric:tabular-nums}
@@ -432,27 +398,8 @@ h1,h2,h3,.hero h1,.sec h2{letter-spacing:-.01em}
 .sw .o{box-shadow:inset 0 0 0 1.5px var(--navy)}
 
 /* ---------- ヒーロー: 写真(海とハイビスカス)を明るく見せる ---------- */
-.hero{background:var(--aq);color:var(--navy)}
-.hero-bgimg{object-position:100% center;transform:scaleX(-1);animation:kb2 22s ease-out both}
+
 @keyframes kb2{from{transform:scale(-1.1,1.1)}}
-.hero::before{background:
-linear-gradient(98deg,rgba(255,255,255,.84) 0%,rgba(255,255,255,.78) 38%,rgba(255,255,255,.42) 56%,rgba(255,255,255,0) 74%)}
-.hero::after{display:none}
-.hero-en{color:var(--navy)}
-.hero-en span{-webkit-text-stroke:1.5px var(--navy)}
-.hero-en b{color:var(--navy)}
-.hero-en small{color:var(--navy)}
-.hero h1 .mark{background:linear-gradient(transparent 62%,rgba(0,178,178,.4) 62%)}
-.hero .sub{color:var(--txt)}
-.btn-sun:hover{background:var(--navy);color:#fff}
-.btn-line{background:rgba(255,255,255,.82);color:var(--navy);box-shadow:inset 0 0 0 2px var(--navy)}
-.btn-line:hover{background:var(--navy);color:#fff}
-@media(max-width:760px){
-.hero{display:block;padding-top:min(50vw,250px)}
-.hero-bgimg{inset:0 0 auto 0;height:min(60vw,300px);object-position:0% center}
-.hero::before{background:linear-gradient(180deg,rgba(232,251,250,0) 0,rgba(232,251,250,0) calc(min(50vw,250px) - 64px),#F3FDFC min(57vw,285px),#fff 100%)}
-.hero-in{padding-top:0;padding-bottom:52px}
-}
 
 /* ---------- 帯 ---------- */
 .keys{background:var(--sand);color:var(--navy);--tbd:#C8102E;border-bottom:1px solid rgba(11,74,104,.12)}
@@ -588,23 +535,9 @@ body{color:var(--navy)}
 .sw .t{background:var(--pink-d);color:#fff}
 
 /* ---------- ヒーロー: 海の写真をはっきり見せる ---------- */
-.hero{background:var(--sh)}
-.hero::before{background:
-linear-gradient(98deg,rgba(255,255,255,.8) 0%,rgba(255,255,255,.68) 36%,rgba(255,255,255,.28) 55%,rgba(255,255,255,0) 72%)}
-.kicker{background:var(--pink-d);color:#fff}
-.kicker i{background:#fff}
-.hero .chips li{background:rgba(255,255,255,.74)}
+
 .btn{background:var(--sea-t);color:#fff}
 .btn:hover{background:var(--pink-d)}
-.btn-sun{background:var(--pink-d);color:#fff}
-.btn-sun:hover{background:var(--sea-t);color:#fff}
-.btn-line{background:rgba(255,255,255,.92);color:var(--navy);box-shadow:inset 0 0 0 2px var(--navy)}
-.btn-line:hover{background:var(--sh);color:var(--navy)}
-@media(max-width:760px){
-.hero{padding-top:min(56vw,270px)}
-.hero-bgimg{height:min(66vw,320px)}
-.hero::before{background:linear-gradient(180deg,rgba(191,243,238,0) 0,rgba(191,243,238,0) calc(min(56vw,270px) - 64px),#E6FAF7 min(63vw,305px),#D6F7F2 68%,#BFF3EE 100%)}
-}
 
 /* ---------- 流れる帯: エメラルドの海 ---------- */
 .ticker{background:linear-gradient(180deg,#8FE6DE 0,#5FD9CF 100%);color:var(--navy)}
@@ -799,7 +732,7 @@ var(--sea) right bottom/auto 280px no-repeat,#F1FCFA}
 /* 見出し横の印: ミンサーの五つと四つ */
 .eyebrow .no::after{width:41px;height:18px;background:var(--mk) center/contain no-repeat}
 /* --- 置き場所(PC) --- */
-.c-hero{z-index:1;right:27%;top:26px;width:min(22vw,290px);opacity:.9}
+
 .c-about{right:6%;bottom:12px;width:200px}
 .c-rules{right:10px;top:54px;width:min(33vw,430px)}
 .c-taikai{right:3%;bottom:14px;width:min(28vw,360px)}
@@ -818,7 +751,7 @@ var(--sea) right bottom/auto 280px no-repeat,#F1FCFA}
 @media(max-width:1100px){.c-about{bottom:8px;width:130px}.c-taikai{bottom:6px;width:150px}.c-faq2,.c-flow2{bottom:8px;width:140px}}
 /* --- 置き場所(スマホ・タブレット): 余白に少しだけ --- */
 @media(max-width:760px){
-.c-hero{left:5%;right:auto;top:16px;width:min(40vw,170px)}
+
 .c-about{right:5%}
 .c-rules,.c-cancel,.c-contact{display:none}
 .c-rules2,.c-cancel2{display:block}
@@ -862,35 +795,8 @@ var(--sea) right bottom/auto 280px no-repeat,#F1FCFA}
 .sw .p{background:var(--sh);color:var(--navy)}
 
 /* ---------- ヒーロー ---------- */
-.t-tn .hero{min-height:min(92vh,900px)}
-.t-tn .hero-en{margin-bottom:28px}
-.t-tn .hero-en b{margin-left:.16em}
-.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,390px);gap:40px 64px;align-items:end}
-.sb{position:relative;background:rgba(255,255,255,.96);color:var(--navy);border-top:5px solid var(--pink-d);box-shadow:0 22px 56px rgba(10,122,144,.3);padding:16px 22px 22px;animation:up .9s .3s cubic-bezier(.16,1,.3,1) both}
-.sb-hd{display:flex;align-items:center;justify-content:space-between;gap:10px}
-.sb-hd b{display:inline-flex;align-items:center;gap:9px;font:700 .86rem/1.2 var(--ui);letter-spacing:.22em;color:var(--pink-d)}
-.sb-hd b::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--pink-d);animation:blink 1.6s ease-in-out infinite}
-.sb-hd span{font-weight:700;font-size:13px;letter-spacing:.06em;color:var(--mut);border:1px solid currentColor;padding:1px 8px;line-height:1.6}
-.sb-sc{display:flex;justify-content:center;align-items:center;gap:.2em;margin:12px 0 10px;padding:10px 0 12px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);
-font:700 clamp(5.4rem,10vw,7.6rem)/1.06 var(--en);font-variant-numeric:lining-nums tabular-nums}
-.reel{display:block;height:1.06em;overflow:hidden;min-width:.62em;text-align:center}
-.reel>span{display:block;animation:reel 13s steps(6) infinite}
-.reel i{display:block;height:1.06em;font-style:normal}
-.reel.r2{color:var(--sea-t)}
-.sb-sc svg{width:.26em;height:.26em;flex:none}
+
 @keyframes reel{to{transform:translateY(-6.36em)}}
-.sb p{font-weight:900;font-size:1.08rem;line-height:1.55;text-align:center;word-break:keep-all;overflow-wrap:anywhere}
-.sb p small{display:block;margin-top:4px;font-weight:500;font-size:.9rem;color:var(--mut)}
-@media(max-width:900px){
-.hero-grid{display:flex;flex-direction:column;align-items:stretch;gap:0}
-.hero-txt{display:contents}
-.hero-grid h1{order:1}
-.sb{order:2;margin-top:24px;max-width:440px;width:100%}
-.hero-grid .sub{order:3;margin-top:24px}
-.hero-grid .chips{order:4}
-.hero-grid .btns{order:5}
-}
-@media(max-width:600px){.t-tn .hero-en{font-size:19.5vw}.sb{padding:14px 18px 20px}}
 
 /* ---------- 01 タイブレークって?: 空 ---------- */
 #tiebreak{--red:var(--navy);background:
@@ -995,8 +901,8 @@ var(--wvb-s0) left bottom/900px 38px repeat-x,
 linear-gradient(180deg,#BFF3EE 0,#DDF8F4 150px,#F1FCFA calc(100% - 260px),rgba(241,252,250,0) calc(100% - 130px)),
 var(--sea) right bottom/auto 280px no-repeat,#F1FCFA}}
 .t-tn .keys dd{word-break:keep-all;overflow-wrap:anywhere}
-.why p,.ten p,.cup dd,.sb p{line-break:strict}
-@media(max-width:900px){.sv-grid .chg,.cup dt,.sb-hd span,.why .n,.cup-tag,.sb-hd b{font-size:13px}}
+.why p,.ten p,.cup dd{line-break:strict}
+@media(max-width:900px){.sv-grid .chg,.cup dt,.why .n,.cup-tag{font-size:13px}}
 .t-tn .nav a{min-width:44px;text-align:center}
 .t-tn .tagp,.t-tn .keys dt small,.t-tn .cols h3,.t-tn .copy{font-size:13px}
 .t-tn .sec .note a:not([class]),.t-tn .sec .faq-note a:not([class]),.t-tn .faq .a a:not([class]){padding:.85em 0}
@@ -1007,6 +913,69 @@ var(--sea) right bottom/auto 280px no-repeat,#F1FCFA}}
 #tiebreak .hb-about{top:20px;right:2%;width:clamp(96px,17vw,240px);height:auto;transform:rotate(-20deg)}
 @media(max-width:760px){#tiebreak .hb-about{top:12px;right:8px;width:84px}#cup .hb-taikai{top:14px;right:10px;width:84px}}
 @media(max-width:360px){#tiebreak .hb-about,#cup .hb-taikai{top:8px;width:56px}}
+/* === BANNER START ===  最初の画面(バナー)。テニス・ピックルボール・タイブレークの3ページで同じ塊。
+   ページごとに変えるのは、すぐ下の変数(差し色と、題の抜き→塗りの切れ目)だけ。
+   骨組み: 小さな札 → 英語の題(左が抜き・右が塗り、ななめの切れ目) → 短い線+OKINAWA → 日本語の一言 → 説明 → 小さな札 → ボタン2つ。
+   右に海とハイビスカスの写真、その手前に主役の絵(砂色の台にのった立体のコート)。 */
+:root{--ac:#D9123C;--ac-d:#B00E31;--ac-t:rgba(255,45,85,.3);--cut:31.6%}
+/* ヘッダーの小さな札とボタン = 差し色 */
+.hd .brand .tagp{background:var(--ac);color:#fff}
+.hd .hd-cta{background:var(--ac);color:#fff}
+.hd .hd-cta:hover{background:var(--navy);color:#fff}
+.bn{position:relative;overflow:hidden;isolation:isolate;color:var(--navy);
+background:radial-gradient(70% 56% at 8% 0,rgba(255,255,255,.96),rgba(255,255,255,0) 72%),linear-gradient(180deg,#EAF7FF 0,#D3EEFA 34%,#C2F3EE 66%,#9DE9E1 100%)}
+.bn-ph{position:absolute;z-index:0;top:0;right:0;bottom:0;width:50%;clip-path:polygon(16% 0,100% 0,100% 100%,0 100%);background:#BFEDEA}
+.bn-ph img{display:block;width:100%;height:100%;max-width:none;object-fit:cover;object-position:34% 50%}
+.chi.bn-chi{z-index:1;right:2.5%;top:22px;width:min(19vw,250px);opacity:.9}
+.bn-in{position:relative;z-index:2;display:grid;grid-template-columns:54% 46%;align-items:start;min-height:clamp(600px,50vw,680px);padding-top:56px;padding-bottom:64px}
+.bn-tx{min-width:0;animation:bnup .9s cubic-bezier(.16,1,.3,1) both}
+.bn-tag{display:inline-flex;align-items:center;gap:10px;background:var(--ac);color:#fff;font:900 .82rem/1.3 var(--jp);letter-spacing:.1em;padding:7px 14px 7px 12px}
+.bn-tag i{flex:none;width:7px;height:7px;border-radius:50%;background:#fff}
+.bn-en{margin-top:18px;font:700 clamp(2.6rem,8.4vw,7.2rem)/1 var(--en);text-transform:uppercase;letter-spacing:.01em;white-space:pre}
+.bn-en b{position:relative;display:inline-block;font-weight:700;color:transparent;-webkit-text-stroke:1.5px var(--navy)}
+.bn-en b::after{content:attr(data-t);position:absolute;left:0;top:0;color:var(--navy);clip-path:polygon(calc(var(--cut) + .1em) -5%,120% -5%,120% 105%,calc(var(--cut) - .1em) 105%)}
+.bn-sub{display:flex;align-items:center;gap:14px;margin-top:14px;white-space:nowrap;font:700 clamp(.8rem,1.2vw,.98rem)/1 var(--ui);letter-spacing:.36em;text-transform:uppercase}
+.bn-sub::before{content:"";flex:none;width:44px;height:2px;background:var(--ac)}
+.bn h1{margin-top:26px;font-weight:900;font-size:clamp(1.5rem,2.7vw,2.2rem);line-height:1.5;letter-spacing:-.01em}
+.bn h1 span{display:inline-block}
+.bn h1>span:first-child{display:block}
+.bn-mark{background:linear-gradient(transparent 64%,var(--ac-t) 64%)}
+.bn-lead{margin-top:14px;max-width:30em;font-size:.98rem;line-height:1.9;word-break:keep-all;overflow-wrap:anywhere}
+.bn-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.bn-chips li{background:rgba(255,255,255,.74);box-shadow:inset 0 0 0 1px rgba(11,74,104,.5);padding:3px 13px;font-weight:700;font-size:.84rem;line-height:1.8;letter-spacing:.04em}
+.bn-btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.bn-btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:56px;padding:10px 24px;font-weight:900;font-size:.98rem;letter-spacing:.08em;line-height:1.4;text-align:center;text-decoration:none;transition:background .2s,color .2s,transform .2s}
+.bn-btn.a{background:var(--ac);color:#fff}
+.bn-btn.a:hover{background:var(--ac-d);transform:translateY(-2px)}
+.bn-btn.b{background:rgba(255,255,255,.84);color:var(--navy);box-shadow:inset 0 0 0 2px var(--navy)}
+.bn-btn.b:hover{background:var(--navy);color:#fff}
+.bn-btn i{font:500 1.2rem/1 var(--en);font-style:normal}
+.bn-art{position:relative;align-self:end;margin:0 -7% -26px -3%;animation:bnup 1s .12s cubic-bezier(.16,1,.3,1) both}
+.bn-iso{display:block;width:100%;height:auto;max-width:none;overflow:visible}
+.bn-ball,.bn-bsh{offset-rotate:0deg;offset-distance:62%;animation:bnfly 3.4s cubic-bezier(.45,.05,.55,.95) infinite alternate}
+.bn-reel{animation:bnreel 9s steps(6) infinite}
+@keyframes bnfly{from{offset-distance:5%}to{offset-distance:95%}}
+@keyframes bnreel{to{transform:translateY(-396px)}}
+@keyframes bnup{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+@media(min-width:1024px){.bn-lead{min-height:5.7em}}
+@media(min-width:1024px) and (max-width:1180px){.bn-btn{padding:10px 16px;font-size:.88rem;letter-spacing:.04em;gap:8px}.bn-btns{gap:10px}}
+@media(max-width:1023px){
+.bn{--ph:clamp(214px,60vw,430px);--aw:min(76vw,440px)}
+.bn-ph{left:0;width:auto;bottom:auto;height:var(--ph);clip-path:polygon(0 0,100% 0,100% 84%,0 100%)}
+.bn-ph img{object-position:20% 50%}
+.chi.bn-chi{right:4%;top:14px;width:min(34vw,150px)}
+.bn-in{display:block;min-height:0;padding-top:calc(var(--ph) + var(--aw)*.19);padding-bottom:48px}
+.bn-art{position:absolute;right:-6px;top:calc(var(--ph) - var(--aw)*.40);width:var(--aw);margin:0}
+.bn-en{font-size:clamp(2.6rem,17.2vw,7.4rem);margin-top:16px}
+.bn-sub{gap:12px;font-size:clamp(.72rem,3.1vw,.9rem);letter-spacing:.28em}
+.bn-sub::before{width:36px}
+.bn h1{margin-top:22px;font-size:clamp(1.3rem,6.6vw,1.5rem)}
+.bn-lead{font-size:1.02rem;line-height:1.85}
+.bn-btns{flex-direction:column;align-items:stretch}
+}
+@media(min-width:561px) and (max-width:1023px){.bn-btns{flex-direction:row}.bn h1{font-size:2rem}}
+@media(max-width:374px){.bn-sub span{display:none}}
+/* === BANNER END === */
 </style>
 </head>
 <body class="t-tn">
@@ -1053,36 +1022,27 @@ var(--sea) right bottom/auto 280px no-repeat,#F1FCFA}}
 
 <main id="main">
 
-<!-- ===== ヒーロー ===== -->
-<div class="hero" id="top">
-  <img class="hero-bgimg" src="../osl_sea.jpg" width="1024" height="519" alt="" fetchpriority="high">
-<svg class="chi c-hero" viewBox="0 0 320 120" aria-hidden="true" focusable="false"><g transform="translate(6 58) scale(9)"><use href="#k4" class="o cw"/></g><g transform="translate(74 28) scale(5.6)"><use href="#tori" class="f cw" style="opacity:0.9"/></g><g transform="translate(134 70) scale(4.2)"><use href="#k5" class="f cw lit" style="animation-delay:-1.2s"/></g><g transform="translate(190 20) scale(3.8)"><use href="#hana" class="f cw" style="opacity:0.85"/></g><g transform="translate(228 84) scale(3)"><use href="#mizu" class="f cw" style="opacity:0.7"/></g><g transform="translate(239.5 58.9) scale(5)"><use href="#k1" class="f cw lit" style="animation-delay:-4.6s"/></g><g transform="translate(253.9 35.6) scale(3.0)"><use href="#k1" class="f cw" style="opacity:0.89"/></g><g transform="translate(264.9 38.7) scale(5)"><use href="#k1" class="f cw" style="opacity:0.8"/></g><g transform="translate(269.6 21.7) scale(3.0)"><use href="#k1" class="o cw flo" style="opacity:0.73;animation-delay:-5.3s"/></g><g transform="translate(278.0 23.2) scale(2.0)"><use href="#k1" class="o cw" style="opacity:0.68"/></g><g transform="translate(293.4 29.2) scale(2.0)"><use href="#k1" class="f cw" style="opacity:0.59"/></g><g transform="translate(299.8 15.4) scale(2.0)"><use href="#k1" class="f cw" style="opacity:0.5"/></g></svg>
-  <div class="wrap hero-in">
-    <p class="kicker"><i aria-hidden="true"></i>沖縄のタイブレーク大会</p>
-    <p class="hero-en" aria-hidden="true"><span>Tie</span><b>Break</b><small>OKINAWA SHORT MATCH</small></p>
-    <div class="hero-grid">
-      <div class="hero-txt">
-        <h1><span>短い試合を、<span class="mark">何度も。</span></span><span>負けても、<wbr>終わらない。</span></h1>
-        <p class="sub">OSL(Okinawa Sports <span class="nb">Link)の、</span><wbr>タイブレークの<wbr>大会です。<wbr>テニスの<wbr>「タイブレーク」という<wbr>短い試合を、<wbr>いろいろな相手と<wbr>何度もします。</p>
-        <ul class="chips" aria-label="大会の特徴">
+<!-- ===== バナー(最初の画面): 3本で同じ骨組み。違うのは主役の絵と差し色だけ ===== -->
+<div class="bn" id="top">
+  <div class="bn-ph" aria-hidden="true"><img src="../osl_sea.jpg" width="1024" height="519" alt="" fetchpriority="high"></div>
+<svg class="chi bn-chi" viewBox="0 0 320 120" aria-hidden="true" focusable="false"><g transform="translate(6 58) scale(9)"><use href="#k4" class="o cw"/></g><g transform="translate(74 28) scale(5.6)"><use href="#tori" class="f cw" style="opacity:0.9"/></g><g transform="translate(134 70) scale(4.2)"><use href="#k5" class="f cw lit" style="animation-delay:-1.2s"/></g><g transform="translate(190 20) scale(3.8)"><use href="#hana" class="f cw" style="opacity:0.85"/></g><g transform="translate(228 84) scale(3)"><use href="#mizu" class="f cw" style="opacity:0.7"/></g><g transform="translate(239.5 58.9) scale(5)"><use href="#k1" class="f cw lit" style="animation-delay:-4.6s"/></g><g transform="translate(253.9 35.6) scale(3.0)"><use href="#k1" class="f cw" style="opacity:0.89"/></g><g transform="translate(264.9 38.7) scale(5)"><use href="#k1" class="f cw" style="opacity:0.8"/></g><g transform="translate(269.6 21.7) scale(3.0)"><use href="#k1" class="o cw flo" style="opacity:0.73;animation-delay:-5.3s"/></g><g transform="translate(278.0 23.2) scale(2.0)"><use href="#k1" class="o cw" style="opacity:0.68"/></g><g transform="translate(293.4 29.2) scale(2.0)"><use href="#k1" class="f cw" style="opacity:0.59"/></g><g transform="translate(299.8 15.4) scale(2.0)"><use href="#k1" class="f cw" style="opacity:0.5"/></g></svg>
+  <div class="wrap bn-in">
+    <div class="bn-tx">
+      <p class="bn-tag"><i aria-hidden="true"></i>沖縄のタイブレーク大会</p>
+      <p class="bn-en" aria-hidden="true"><b data-t="TIE BREAK">TIE BREAK</b></p>
+      <p class="bn-sub" aria-hidden="true">OKINAWA TIE BREAK</p>
+      <h1><span>短い試合を、<span class="bn-mark">何度も。</span></span><span>負けても、<wbr>終わらない。</span></h1>
+      <p class="bn-lead">OSL(Okinawa Sports <span class="nb">Link)の、</span><wbr>タイブレークの<wbr>大会です。<wbr>テニスの<wbr>「タイブレーク」という<wbr>短い試合を、<wbr>いろいろな相手と<wbr>何度もします。</p>
+      <ul class="bn-chips" aria-label="大会の特徴">
           <li>1試合が短い</li>
           <li>負けても次がある</li>
         </ul>
-        <div class="btns">
-          <a class="btn btn-sun" href="#tiebreak"><span class="ph">タイブレークって?</span><span class="arr" aria-hidden="true">↓</span></a>
-          <a class="btn btn-line" href="#cup"><span class="ph">大会を見る</span><span class="arr" aria-hidden="true">↓</span></a>
-        </div>
-      </div>
-      <div class="sb" role="img" aria-label="タイブレークの点の動きの例。6対6から、7対6、7対7、8対7、9対7と進みます。2点差がつくまで終わりません。">
-        <div class="sb-hd" aria-hidden="true"><b>TIE BREAK</b><span>点の動きの例</span></div>
-        <div class="sb-sc" aria-hidden="true">
-          <span class="reel"><span><i>6</i><i>7</i><i>7</i><i>8</i><i>9</i><i>9</i></span></span>
-          <svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="17" fill="#E4F04A" stroke="#0B4A68" stroke-width="3"/><path d="M7 11c7 3 11 10 10 21M33 9c-7 4-10 11-8 23" fill="none" stroke="#0B4A68" stroke-width="2.4" stroke-linecap="round"/></svg>
-          <span class="reel r2"><span><i>6</i><i>6</i><i>7</i><i>7</i><i>7</i><i>7</i></span></span>
-        </div>
-        <p aria-hidden="true">2点差が<wbr>つくまで、<wbr>終わらない。<small>1点ごとに、<wbr>流れが<wbr>変わります。</small></p>
+      <div class="bn-btns">
+      <a class="bn-btn a" href="#tiebreak"><span class="ph">タイブレークって?</span><i aria-hidden="true">↓</i></a>
+      <a class="bn-btn b" href="#cup"><span class="ph">大会を見る</span><i aria-hidden="true">↓</i></a>
       </div>
     </div>
+    <div class="bn-art"><svg class="bn-iso" viewBox="0 0 853 537" role="img" aria-label="ななめ上から見たテニスコートと得点板の絵。タイブレークの点の動きの例で、6対6から、7対6、7対7、8対7、9対7と進みます。2点差がつくまで終わりません。"><defs><linearGradient id="tbg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F7768C"/><stop offset=".5" stop-color="#E93D5F"/><stop offset="1" stop-color="#D9123C"/></linearGradient><linearGradient id="tbs" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFEFA"/><stop offset="1" stop-color="#FAEBCB"/></linearGradient><pattern id="tbm" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="skewY(30)"><path d="M0 .5H7M.5 0V7" stroke="#fff" stroke-width="1" fill="none"/></pattern><filter id="tbb1" x="-20%" y="-30%" width="140%" height="180%"><feGaussianBlur stdDeviation="22"/></filter><filter id="tbb2" x="-20%" y="-30%" width="140%" height="180%"><feGaussianBlur stdDeviation="7"/></filter><clipPath id="tbk"><rect x="8" y="18" width="164" height="66"/></clipPath></defs><polygon points="8.0,375.7 565.2,54.0 845.3,215.7 288.1,537.4" fill="#0B4A68" fill-opacity=".30" filter="url(#tbb1)"/><polygon points="8.0,350.7 565.2,29.0 845.3,190.7 288.1,512.4" fill="#0B4A68" fill-opacity=".34" filter="url(#tbb2)"/><polygon points="8.0,329.7 288.1,491.4 288.1,505.4 8.0,343.7" fill="#E6D2A6"/><polygon points="288.1,491.4 845.3,169.7 845.3,183.7 288.1,505.4" fill="#D2BA88"/><g transform="matrix(17.321 -10.0 17.321 10.0 125.8 313.7)"><rect x="-4.2" y="-2.6" width="32.17" height="16.17" fill="url(#tbs)"/><rect x="0" y="0" width="23.77" height="10.97" fill="url(#tbg)"/><rect x="0" y="0" width="23.77" height="1.37" fill="#fff" fill-opacity=".2"/><rect x="0" y="9.6" width="23.77" height="1.37" fill="#fff" fill-opacity=".2"/><polygon points="11.885,-0.914 11.885,11.884 11.135,12.334 11.135,-0.464" fill="#0B4A68" fill-opacity=".16"/><rect x="0" y="0" width="23.77" height="10.97" fill="none" stroke="#fff" stroke-width=".14" stroke-linecap="square"/><path d="M0 1.37 H23.77 M0 9.6 H23.77 M5.485 1.37 V9.6 M18.285 1.37 V9.6 M5.485 5.485 H18.285 M0 5.485 h.35 M23.77 5.485 h-.35" fill="none" stroke="#fff" stroke-width=".14" stroke-linecap="square"/></g><g transform="matrix(.866 -.5 0 1 349.2 40.7)"><path d="M20 88V110M160 88V110" stroke="#0B4A68" stroke-width="5" stroke-linecap="round"/><polygon points="0,0 -7,-4 -7,84 0,88" fill="#C3D5DF" transform="matrix(1 .5774 0 1 0 0)"/><rect x="0" y="0" width="180" height="88" fill="#fff"/><rect x="0" y="0" width="180" height="14" fill="#D9123C"/><rect x="0" y="0" width="180" height="88" fill="none" stroke="#0B4A68" stroke-opacity=".2" stroke-width="1.2"/><g clip-path="url(#tbk)" font-family="Oswald,'Arial Narrow',Impact,sans-serif" font-weight="700" font-size="60" text-anchor="middle"><g class="bn-reel bn-r1" fill="#0B4A68"><text x="48" y="76">6</text><text x="48" y="142">7</text><text x="48" y="208">7</text><text x="48" y="274">8</text><text x="48" y="340">9</text><text x="48" y="406">9</text></g><g class="bn-reel bn-r2" fill="#D9123C"><text x="132" y="76">6</text><text x="132" y="142">6</text><text x="132" y="208">7</text><text x="132" y="274">7</text><text x="132" y="340">7</text><text x="132" y="406">7</text></g></g><circle cx="90" cy="53" r="9" fill="#E4F04A" stroke="#0B4A68" stroke-width="1.8"/></g><polygon points="315.8,164.3 426.7,231.4 537.5,292.3 537.5,313.7 315.8,185.7" fill="#fff" fill-opacity=".3"/><polygon points="315.8,164.3 426.7,231.4 537.5,292.3 537.5,313.7 315.8,185.7" fill="url(#tbm)" fill-opacity=".85"/><path d="M315.8 164.3L426.7 231.4L537.5 292.3" fill="none" stroke="#fff" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M315.8 185.7V161.3 M537.5 313.7V289.3" stroke="#B00E31" stroke-width="4" stroke-linecap="round"/><path d="M240.1 295.7Q427.2 129.7 614.2 163.7" fill="none" stroke="#fff" stroke-width="2.4" stroke-dasharray="1 9" stroke-linecap="round" opacity=".95"/><ellipse class="bn-bsh" rx="9" ry="4.5" fill="#0B4A68" fill-opacity=".22" style="offset-path:path('M240.1 315.7L614.2 183.7')"/><g class="bn-ball" style="offset-path:path('M240.1 295.7Q427.2 129.7 614.2 163.7')"><circle r="10.5" fill="#E4F04A" stroke="#B00E31" stroke-width="2"/><path d="M-9.4 -4.2C-4.5 -3.6 -2 0.6 -3.6 9.6M9.4 4.2C4.5 3.6 2 -0.6 3.6 -9.6" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></g></svg></div>
   </div>
 </div>
 <div class="ticker" aria-hidden="true"><div>

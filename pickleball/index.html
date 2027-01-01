@@ -105,17 +105,6 @@ background:linear-gradient(90deg,var(--teal) 0 10px,transparent 10px 34px,var(--
 .tbd{display:inline-block;font-weight:900;font-size:.86em;color:var(--tbd);border:1.5px solid currentColor;padding:0 5px;line-height:1.55;letter-spacing:.02em;white-space:nowrap}
 
 /* ---------- buttons ---------- */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:56px;padding:10px 30px;background:var(--navy);color:#fff;
-font-weight:900;font-size:.98rem;letter-spacing:.08em;text-decoration:none;line-height:1.4;transition:background .2s,color .2s,transform .2s}
-.btn:hover{background:var(--pink-d)}
-.btn .arr,.btn .sr{font-family:var(--en);font-size:1.2rem;transition:transform .2s}
-.btn:hover .arr{transform:translateX(5px)}
-.btn-sun{background:var(--pink);color:var(--navy)}
-.btn-sun:hover{background:#fff;color:var(--navy)}
-.btn-line{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #fff}
-.btn-line:hover{background:#fff;color:var(--navy)}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chips li{border:1px solid currentColor;padding:3px 14px;font-weight:700;font-size:.88rem;line-height:1.8;letter-spacing:.06em}
 
 /* ---------- FAQ ---------- */
 .faq{margin-top:40px}
@@ -168,7 +157,7 @@ text-decoration:underline;text-decoration-color:var(--pink);text-decoration-thic
 
 @media(max-width:760px){
 .sec.dark::after,.sec.price::after,.lg-hero::after{right:-150px;width:160px;height:280px;opacity:.75}
-.btn{padding:10px 18px;letter-spacing:.04em;font-size:.95rem}
+
 .vno{font-size:6rem;top:-14px}
 }
 /* ---------- motion ---------- */
@@ -183,35 +172,10 @@ html{scroll-behavior:auto}
 :root{--sea:url(../osl_sea.jpg)}
 @media(max-width:1380px){.t-pb .wm small{display:none}.nav{gap:20px}}
 /* hero: 全幅の写真 × 暗い重ね × 白抜きの大見出し */
-.hero{position:relative;display:flex;align-items:center;min-height:min(90vh,860px);background:var(--ink);color:#fff;overflow:hidden}
-.hero-bgimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% center;animation:kb 22s ease-out both}
-.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(100deg,rgba(10,122,144,.97) 0%,rgba(11,74,104,.9) 44%,rgba(11,74,104,.3) 100%)}
-.hero::after{content:"";position:absolute;z-index:1;top:-60px;right:9%;width:200px;height:140%;pointer-events:none;
-background:linear-gradient(90deg,var(--teal) 0 10px,transparent 10px 34px,var(--pink) 34px 44px,transparent 44px);transform:skewX(-22deg);opacity:.9}
-.hero-in{position:relative;z-index:2;width:100%;padding-top:64px;padding-bottom:72px}
-.kicker{display:inline-flex;align-items:center;gap:10px;background:var(--pink);color:var(--navy);font-weight:900;font-size:.9rem;letter-spacing:.08em;padding:5px 14px;margin-bottom:26px;animation:up .9s cubic-bezier(.16,1,.3,1) both}
-.kicker i{width:8px;height:8px;border-radius:50%;background:var(--navy);animation:blink 1.6s ease-in-out infinite}
-.hero-en{font:700 clamp(3.3rem,13.2vw,10.8rem)/.9 var(--en);text-transform:uppercase;color:#fff;margin-bottom:30px;white-space:nowrap;animation:up .9s .08s cubic-bezier(.16,1,.3,1) both}
-.hero-en span{color:transparent;-webkit-text-stroke:1.5px #fff}
-.hero-en b{font-weight:700;color:var(--teal)}
-.hero-en small{display:flex;align-items:center;gap:16px;margin-top:20px;font:500 clamp(.9rem,2vw,1.35rem)/1 var(--en);letter-spacing:.46em;color:#fff;white-space:normal}
-.hero-en small::before{content:"";width:48px;height:2px;background:var(--pink);flex:none}
-.hero h1{font-weight:900;font-size:clamp(1.4rem,2.7vw,2.1rem);line-height:1.6;letter-spacing:.05em;animation:up .9s .16s cubic-bezier(.16,1,.3,1) both}
-.hero h1>span{display:inline-block}
-.hero h1 .mark{background:linear-gradient(transparent 64%,rgba(0,178,178,.7) 64%)}
-.hero .sub{margin-top:16px;max-width:33em;color:var(--pale);font-size:1.04rem;animation:up .9s .22s cubic-bezier(.16,1,.3,1) both}
-.hero .chips{margin-top:22px}
-.btns{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+
 @keyframes up{from{opacity:0;transform:translateY(28px)}}
 @keyframes kb{from{transform:scale(1.12)}}
 @keyframes blink{50%{opacity:.25}}
-@media(max-width:760px){
-.hero{min-height:0}
-.hero::before{background:linear-gradient(180deg,rgba(10,122,144,.94),rgba(11,74,104,.86) 60%,rgba(11,74,104,.72))}
-.hero::after{right:-90px;opacity:.5}
-.hero-in{padding-top:48px;padding-bottom:56px}
-.btns .btn{width:100%}
-}
 
 /* いま決まっていること */
 .keys{background:var(--ink);color:#fff;--tbd:#FF5C7C}
@@ -325,10 +289,10 @@ background:linear-gradient(90deg,var(--teal) 0 10px,transparent 10px 34px,var(--
 .ft .copy{position:relative}
 /* === MOBILE TYPE POLISH START ===  スマホの改行・文字組み・タップのしやすさ。文章は変えていない(<wbr>=文節の切れ目, .nb=段落の最後を1文字だけ残さない) */
 body{line-break:strict}
-h1,h2,h3,.lead,.hero .sub,.keys dd,.spec td,.spec caption,.refund tbody th,.refund small,.price-list li,.note,.lose li,.toc a span,.ph{word-break:keep-all;overflow-wrap:anywhere}
+h1,h2,h3,.lead,.keys dd,.spec td,.spec caption,.refund tbody th,.refund small,.price-list li,.note,.lose li,.toc a span,.ph{word-break:keep-all;overflow-wrap:anywhere}
 .nb{white-space:nowrap}
-.btn{text-align:center}
-h1,h2,h3,.btn .ph,.toc a span{text-wrap:balance}
+
+h1,h2,h3,.toc a span{text-wrap:balance}
 .wrap{padding-left:max(clamp(20px,5vw,56px),env(safe-area-inset-left));padding-right:max(clamp(20px,5vw,56px),env(safe-area-inset-right))}
 .ttl-en{font-size:clamp(min(2.7rem,11.5vw),7.2vw,5.8rem);overflow-wrap:normal}
 .sec p a:not([class]),.sec .a a:not([class]),.sec .price-list a{padding:.65em 0}
@@ -339,15 +303,12 @@ h1,h2,h3,.btn .ph,.toc a span{text-wrap:balance}
 @supports(height:100dvh){.menu .panel{max-height:calc(100dvh - 72px)}}
 .menu .panel{padding-bottom:max(28px,calc(env(safe-area-inset-bottom) + 16px))}
 @media(max-width:900px){.facts h3 small{display:table;margin:8px 0 4px}}
-@media(max-width:600px){
-.hero-en{font-size:17.2vw;margin-bottom:26px}
-}
+
 @media(max-width:560px){
 @supports(height:100dvh){.menu .panel{max-height:calc(100dvh - 64px)}}
 .ticker{padding:14px 0}
 .ticker span{font-size:.9rem;margin-right:44px}
-.hero h1>span:first-child{display:block}
-.hero .sub{font-size:1.02rem;line-height:1.85}
+
 .keys dl>div{padding:20px 12px 22px 16px}
 .keys dl>div:nth-child(odd){padding-left:20px}
 .keys dt{font-size:.95rem;letter-spacing:.24em;gap:10px;margin-bottom:10px}
@@ -402,7 +363,7 @@ h1,h2,h3,.btn .ph,.toc a span{text-wrap:balance}
 html{background:#BFEFEA}
 /* ---------- 書体: Zen Kaku Gothic New / Oswald / Space Grotesk ---------- */
 body{font-weight:500;letter-spacing:.02em;line-height:1.85;color:var(--navy)}
-h1,h2,h3,.hero h1,.sec h2{letter-spacing:-.01em}
+h1,h2,h3,.sec h2{letter-spacing:-.01em}
 .note,.faq-note,.court figcaption,.legend li,.refund small{font-weight:400}
 .wm small{font:700 .7rem/1 var(--ui);letter-spacing:.3em}
 .ticker span{font:700 .86rem/1.4 var(--ui);letter-spacing:.14em;text-transform:uppercase}
@@ -413,7 +374,7 @@ h1,h2,h3,.hero h1,.sec h2{letter-spacing:-.01em}
 .toc a::before{font:700 .88rem/1 var(--ui);letter-spacing:.08em}
 .steps li::before{font:700 .9rem/1 var(--ui);letter-spacing:.22em}
 .copy{font:500 .78rem/1 var(--ui);letter-spacing:.3em}
-.hero-en small{font:500 clamp(.86rem,1.9vw,1.25rem)/1 var(--ui);letter-spacing:.4em;text-transform:uppercase}
+
 .yen{letter-spacing:0;font-variant-numeric:lining-nums tabular-nums;gap:10px 14px}
 .yen small{font:900 clamp(1.05rem,2.4vw,1.5rem)/1.4 var(--jp);letter-spacing:.04em}
 .pair{letter-spacing:.04em;font-variant-numeric:tabular-nums}
@@ -432,27 +393,8 @@ h1,h2,h3,.hero h1,.sec h2{letter-spacing:-.01em}
 .sw .o{box-shadow:inset 0 0 0 1.5px var(--navy)}
 
 /* ---------- ヒーロー: 写真(海とハイビスカス)を明るく見せる ---------- */
-.hero{background:var(--aq);color:var(--navy)}
-.hero-bgimg{object-position:100% center;transform:scaleX(-1);animation:kb2 22s ease-out both}
+
 @keyframes kb2{from{transform:scale(-1.1,1.1)}}
-.hero::before{background:
-linear-gradient(98deg,rgba(255,255,255,.84) 0%,rgba(255,255,255,.78) 38%,rgba(255,255,255,.42) 56%,rgba(255,255,255,0) 74%)}
-.hero::after{display:none}
-.hero-en{color:var(--navy)}
-.hero-en span{-webkit-text-stroke:1.5px var(--navy)}
-.hero-en b{color:var(--navy)}
-.hero-en small{color:var(--navy)}
-.hero h1 .mark{background:linear-gradient(transparent 62%,rgba(0,178,178,.4) 62%)}
-.hero .sub{color:var(--txt)}
-.btn-sun:hover{background:var(--navy);color:#fff}
-.btn-line{background:rgba(255,255,255,.82);color:var(--navy);box-shadow:inset 0 0 0 2px var(--navy)}
-.btn-line:hover{background:var(--navy);color:#fff}
-@media(max-width:760px){
-.hero{display:block;padding-top:min(50vw,250px)}
-.hero-bgimg{inset:0 0 auto 0;height:min(60vw,300px);object-position:0% center}
-.hero::before{background:linear-gradient(180deg,rgba(232,251,250,0) 0,rgba(232,251,250,0) calc(min(50vw,250px) - 64px),#F3FDFC min(57vw,285px),#fff 100%)}
-.hero-in{padding-top:0;padding-bottom:52px}
-}
 
 /* ---------- 帯 ---------- */
 .keys{background:var(--sand);color:var(--navy);--tbd:#C8102E;border-bottom:1px solid rgba(11,74,104,.12)}
@@ -589,23 +531,6 @@ body{color:var(--navy)}
 .sw{flex-wrap:wrap}.sw a{flex:1 1 40%;padding:6px 8px;text-align:center;line-height:1.4}.sw .o{flex-basis:100%}.sw .c{background:#1F6FB5;color:#fff}
 
 /* ---------- ヒーロー: 海の写真をはっきり見せる ---------- */
-.hero{background:var(--sh)}
-.hero::before{background:
-linear-gradient(98deg,rgba(255,255,255,.8) 0%,rgba(255,255,255,.68) 36%,rgba(255,255,255,.28) 55%,rgba(255,255,255,0) 72%)}
-.kicker{background:var(--pink-d);color:#fff}
-.kicker i{background:#fff}
-.hero .chips li{background:rgba(255,255,255,.74)}
-.btn{background:var(--sea-t);color:#fff}
-.btn:hover{background:var(--pink-d)}
-.btn-sun{background:var(--pink-d);color:#fff}
-.btn-sun:hover{background:var(--sea-t);color:#fff}
-.btn-line{background:rgba(255,255,255,.92);color:var(--navy);box-shadow:inset 0 0 0 2px var(--navy)}
-.btn-line:hover{background:var(--sh);color:var(--navy)}
-@media(max-width:760px){
-.hero{padding-top:min(56vw,270px)}
-.hero-bgimg{height:min(66vw,320px)}
-.hero::before{background:linear-gradient(180deg,rgba(191,243,238,0) 0,rgba(191,243,238,0) calc(min(56vw,270px) - 64px),#E6FAF7 min(63vw,305px),#D6F7F2 68%,#BFF3EE 100%)}
-}
 
 /* ---------- 流れる帯: エメラルドの海 ---------- */
 .ticker{background:linear-gradient(180deg,#8FE6DE 0,#5FD9CF 100%);color:var(--navy)}
@@ -800,7 +725,7 @@ var(--sea) right bottom/auto 280px no-repeat,#F1FCFA}
 /* 見出し横の印: ミンサーの五つと四つ */
 .eyebrow .no::after{width:41px;height:18px;background:var(--mk) center/contain no-repeat}
 /* --- 置き場所(PC) --- */
-.c-hero{z-index:1;right:27%;top:26px;width:min(22vw,290px);opacity:.9}
+
 .c-about{right:6%;bottom:12px;width:200px}
 .c-rules{right:10px;top:54px;width:min(33vw,430px)}
 .c-taikai{right:3%;bottom:14px;width:min(28vw,360px)}
@@ -819,7 +744,7 @@ var(--sea) right bottom/auto 280px no-repeat,#F1FCFA}
 @media(max-width:1100px){.c-about{bottom:8px;width:130px}.c-taikai{bottom:6px;width:150px}.c-faq2,.c-flow2{bottom:8px;width:140px}}
 /* --- 置き場所(スマホ・タブレット): 余白に少しだけ --- */
 @media(max-width:760px){
-.c-hero{left:5%;right:auto;top:16px;width:min(40vw,170px)}
+
 .c-about{right:5%}
 .c-rules,.c-cancel,.c-contact{display:none}
 .c-rules2,.c-cancel2{display:block}
@@ -848,6 +773,69 @@ var(--sea) right bottom/auto 280px no-repeat,#F1FCFA}
 .a a[href^="mailto"],td a[href^="mailto"],p a[href^="mailto"],.a a[target="_blank"]{display:inline-block;padding:8px 0;min-width:44px}
 }
 /* === SP-READ END === */
+/* === BANNER START ===  最初の画面(バナー)。テニス・ピックルボール・タイブレークの3ページで同じ塊。
+   ページごとに変えるのは、すぐ下の変数(差し色と、題の抜き→塗りの切れ目)だけ。
+   骨組み: 小さな札 → 英語の題(左が抜き・右が塗り、ななめの切れ目) → 短い線+OKINAWA → 日本語の一言 → 説明 → 小さな札 → ボタン2つ。
+   右に海とハイビスカスの写真、その手前に主役の絵(砂色の台にのった立体のコート)。 */
+:root{--ac:#0A7A90;--ac-d:#075E70;--ac-t:rgba(31,184,196,.4);--cut:58.9%}
+/* ヘッダーの小さな札とボタン = 差し色 */
+.hd .brand .tagp{background:var(--ac);color:#fff}
+.hd .hd-cta{background:var(--ac);color:#fff}
+.hd .hd-cta:hover{background:var(--navy);color:#fff}
+.bn{position:relative;overflow:hidden;isolation:isolate;color:var(--navy);
+background:radial-gradient(70% 56% at 8% 0,rgba(255,255,255,.96),rgba(255,255,255,0) 72%),linear-gradient(180deg,#EAF7FF 0,#D3EEFA 34%,#C2F3EE 66%,#9DE9E1 100%)}
+.bn-ph{position:absolute;z-index:0;top:0;right:0;bottom:0;width:50%;clip-path:polygon(16% 0,100% 0,100% 100%,0 100%);background:#BFEDEA}
+.bn-ph img{display:block;width:100%;height:100%;max-width:none;object-fit:cover;object-position:34% 50%}
+.chi.bn-chi{z-index:1;right:2.5%;top:22px;width:min(19vw,250px);opacity:.9}
+.bn-in{position:relative;z-index:2;display:grid;grid-template-columns:54% 46%;align-items:start;min-height:clamp(600px,50vw,680px);padding-top:56px;padding-bottom:64px}
+.bn-tx{min-width:0;animation:bnup .9s cubic-bezier(.16,1,.3,1) both}
+.bn-tag{display:inline-flex;align-items:center;gap:10px;background:var(--ac);color:#fff;font:900 .82rem/1.3 var(--jp);letter-spacing:.1em;padding:7px 14px 7px 12px}
+.bn-tag i{flex:none;width:7px;height:7px;border-radius:50%;background:#fff}
+.bn-en{margin-top:18px;font:700 clamp(2.6rem,8.4vw,7.2rem)/1 var(--en);text-transform:uppercase;letter-spacing:.01em;white-space:pre}
+.bn-en b{position:relative;display:inline-block;font-weight:700;color:transparent;-webkit-text-stroke:1.5px var(--navy)}
+.bn-en b::after{content:attr(data-t);position:absolute;left:0;top:0;color:var(--navy);clip-path:polygon(calc(var(--cut) + .1em) -5%,120% -5%,120% 105%,calc(var(--cut) - .1em) 105%)}
+.bn-sub{display:flex;align-items:center;gap:14px;margin-top:14px;white-space:nowrap;font:700 clamp(.8rem,1.2vw,.98rem)/1 var(--ui);letter-spacing:.36em;text-transform:uppercase}
+.bn-sub::before{content:"";flex:none;width:44px;height:2px;background:var(--ac)}
+.bn h1{margin-top:26px;font-weight:900;font-size:clamp(1.5rem,2.7vw,2.2rem);line-height:1.5;letter-spacing:-.01em}
+.bn h1 span{display:inline-block}
+.bn h1>span:first-child{display:block}
+.bn-mark{background:linear-gradient(transparent 64%,var(--ac-t) 64%)}
+.bn-lead{margin-top:14px;max-width:30em;font-size:.98rem;line-height:1.9;word-break:keep-all;overflow-wrap:anywhere}
+.bn-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.bn-chips li{background:rgba(255,255,255,.74);box-shadow:inset 0 0 0 1px rgba(11,74,104,.5);padding:3px 13px;font-weight:700;font-size:.84rem;line-height:1.8;letter-spacing:.04em}
+.bn-btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.bn-btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:56px;padding:10px 24px;font-weight:900;font-size:.98rem;letter-spacing:.08em;line-height:1.4;text-align:center;text-decoration:none;transition:background .2s,color .2s,transform .2s}
+.bn-btn.a{background:var(--ac);color:#fff}
+.bn-btn.a:hover{background:var(--ac-d);transform:translateY(-2px)}
+.bn-btn.b{background:rgba(255,255,255,.84);color:var(--navy);box-shadow:inset 0 0 0 2px var(--navy)}
+.bn-btn.b:hover{background:var(--navy);color:#fff}
+.bn-btn i{font:500 1.2rem/1 var(--en);font-style:normal}
+.bn-art{position:relative;align-self:end;margin:0 -7% -26px -3%;animation:bnup 1s .12s cubic-bezier(.16,1,.3,1) both}
+.bn-iso{display:block;width:100%;height:auto;max-width:none;overflow:visible}
+.bn-ball,.bn-bsh{offset-rotate:0deg;offset-distance:62%;animation:bnfly 3.4s cubic-bezier(.45,.05,.55,.95) infinite alternate}
+.bn-reel{animation:bnreel 9s steps(6) infinite}
+@keyframes bnfly{from{offset-distance:5%}to{offset-distance:95%}}
+@keyframes bnreel{to{transform:translateY(-396px)}}
+@keyframes bnup{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+@media(min-width:1024px){.bn-lead{min-height:5.7em}}
+@media(min-width:1024px) and (max-width:1180px){.bn-btn{padding:10px 16px;font-size:.88rem;letter-spacing:.04em;gap:8px}.bn-btns{gap:10px}}
+@media(max-width:1023px){
+.bn{--ph:clamp(214px,60vw,430px);--aw:min(76vw,440px)}
+.bn-ph{left:0;width:auto;bottom:auto;height:var(--ph);clip-path:polygon(0 0,100% 0,100% 84%,0 100%)}
+.bn-ph img{object-position:20% 50%}
+.chi.bn-chi{right:4%;top:14px;width:min(34vw,150px)}
+.bn-in{display:block;min-height:0;padding-top:calc(var(--ph) + var(--aw)*.19);padding-bottom:48px}
+.bn-art{position:absolute;right:-6px;top:calc(var(--ph) - var(--aw)*.40);width:var(--aw);margin:0}
+.bn-en{font-size:clamp(2.6rem,17.2vw,7.4rem);margin-top:16px}
+.bn-sub{gap:12px;font-size:clamp(.72rem,3.1vw,.9rem);letter-spacing:.28em}
+.bn-sub::before{width:36px}
+.bn h1{margin-top:22px;font-size:clamp(1.3rem,6.6vw,1.5rem)}
+.bn-lead{font-size:1.02rem;line-height:1.85}
+.bn-btns{flex-direction:column;align-items:stretch}
+}
+@media(min-width:561px) and (max-width:1023px){.bn-btns{flex-direction:row}.bn h1{font-size:2rem}}
+@media(max-width:374px){.bn-sub span{display:none}}
+/* === BANNER END === */
 </style>
 </head>
 <body class="t-pb">
@@ -895,23 +883,27 @@ var(--sea) right bottom/auto 280px no-repeat,#F1FCFA}
 
 <main id="main">
 
-<!-- ===== ヒーロー ===== -->
-<div class="hero" id="top">
-  <img class="hero-bgimg" src="../osl_sea.jpg" width="1024" height="519" alt="" fetchpriority="high">
-<svg class="chi c-hero" viewBox="0 0 320 120" aria-hidden="true" focusable="false"><g transform="translate(6 58) scale(9)"><use href="#k4" class="o cw"/></g><g transform="translate(74 28) scale(5.6)"><use href="#tori" class="f cw" style="opacity:0.9"/></g><g transform="translate(134 70) scale(4.2)"><use href="#k5" class="f cw lit" style="animation-delay:-1.2s"/></g><g transform="translate(190 20) scale(3.8)"><use href="#hana" class="f cw" style="opacity:0.85"/></g><g transform="translate(228 84) scale(3)"><use href="#mizu" class="f cw" style="opacity:0.7"/></g><g transform="translate(239.5 58.9) scale(5)"><use href="#k1" class="f cw lit" style="animation-delay:-4.6s"/></g><g transform="translate(253.9 35.6) scale(3.0)"><use href="#k1" class="f cw" style="opacity:0.89"/></g><g transform="translate(264.9 38.7) scale(5)"><use href="#k1" class="f cw" style="opacity:0.8"/></g><g transform="translate(269.6 21.7) scale(3.0)"><use href="#k1" class="o cw flo" style="opacity:0.73;animation-delay:-5.3s"/></g><g transform="translate(278.0 23.2) scale(2.0)"><use href="#k1" class="o cw" style="opacity:0.68"/></g><g transform="translate(293.4 29.2) scale(2.0)"><use href="#k1" class="f cw" style="opacity:0.59"/></g><g transform="translate(299.8 15.4) scale(2.0)"><use href="#k1" class="f cw" style="opacity:0.5"/></g></svg>
-  <div class="wrap hero-in">
-    <p class="kicker"><i aria-hidden="true"></i>2027年4月スタート(準備中)</p>
-    <p class="hero-en" aria-hidden="true"><span>Pickle</span><b>ball</b><small>OKINAWA 2027.04</small></p>
-    <h1><span><span class="mark">はじめての人も</span></span><span>出やすい大会を、</span><span>沖縄で。</span></h1>
-    <p class="sub">OSL(Okinawa Sports <span class="nb">Link)が、</span><wbr>はじめての人〜<wbr>初中級の人が<wbr>メインの、<wbr>気軽に出られる<wbr>大会を始めます。</p>
-    <ul class="chips" aria-label="大会の特徴">
+<!-- ===== バナー(最初の画面): 3本で同じ骨組み。違うのは主役の絵と差し色だけ ===== -->
+<div class="bn" id="top">
+  <div class="bn-ph" aria-hidden="true"><img src="../osl_sea.jpg" width="1024" height="519" alt="" fetchpriority="high"></div>
+<svg class="chi bn-chi" viewBox="0 0 320 120" aria-hidden="true" focusable="false"><g transform="translate(6 58) scale(9)"><use href="#k4" class="o cw"/></g><g transform="translate(74 28) scale(5.6)"><use href="#tori" class="f cw" style="opacity:0.9"/></g><g transform="translate(134 70) scale(4.2)"><use href="#k5" class="f cw lit" style="animation-delay:-1.2s"/></g><g transform="translate(190 20) scale(3.8)"><use href="#hana" class="f cw" style="opacity:0.85"/></g><g transform="translate(228 84) scale(3)"><use href="#mizu" class="f cw" style="opacity:0.7"/></g><g transform="translate(239.5 58.9) scale(5)"><use href="#k1" class="f cw lit" style="animation-delay:-4.6s"/></g><g transform="translate(253.9 35.6) scale(3.0)"><use href="#k1" class="f cw" style="opacity:0.89"/></g><g transform="translate(264.9 38.7) scale(5)"><use href="#k1" class="f cw" style="opacity:0.8"/></g><g transform="translate(269.6 21.7) scale(3.0)"><use href="#k1" class="o cw flo" style="opacity:0.73;animation-delay:-5.3s"/></g><g transform="translate(278.0 23.2) scale(2.0)"><use href="#k1" class="o cw" style="opacity:0.68"/></g><g transform="translate(293.4 29.2) scale(2.0)"><use href="#k1" class="f cw" style="opacity:0.59"/></g><g transform="translate(299.8 15.4) scale(2.0)"><use href="#k1" class="f cw" style="opacity:0.5"/></g></svg>
+  <div class="wrap bn-in">
+    <div class="bn-tx">
+      <p class="bn-tag"><i aria-hidden="true"></i>2027年4月スタート(準備中)</p>
+      <p class="bn-en" aria-hidden="true"><b data-t="PICKLEBALL">PICKLEBALL</b></p>
+      <p class="bn-sub" aria-hidden="true">OKINAWA PICKLEBALL <span>2027.04</span></p>
+      <h1><span><span class="bn-mark">はじめての人も</span></span><span>出やすい大会を、</span><span>沖縄で。</span></h1>
+      <p class="bn-lead">OSL(Okinawa Sports <span class="nb">Link)が、</span><wbr>はじめての人〜<wbr>初中級の人が<wbr>メインの、<wbr>気軽に出られる<wbr>大会を始めます。</p>
+      <ul class="bn-chips" aria-label="大会の特徴">
       <li>負けても終わらない(予定)</li>
       <li>1人でも出やすい(予定)</li>
     </ul>
-    <div class="btns">
-      <a class="btn btn-sun" href="https://www.instagram.com/okinawa_sports_link/" target="_blank" rel="noopener"><span class="ph">Instagramで<wbr>お知らせを<wbr>受け取る</span><span class="sr" aria-hidden="true">↗</span></a>
-      <a class="btn btn-line" href="#taikai">どんな大会?<span class="arr" aria-hidden="true">↓</span></a>
+      <div class="bn-btns">
+      <a class="bn-btn a" href="https://www.instagram.com/okinawa_sports_link/" target="_blank" rel="noopener"><span class="ph">Instagramで<wbr>お知らせを<wbr>受け取る</span><i aria-hidden="true">↗</i></a>
+      <a class="bn-btn b" href="#taikai">どんな大会?<i aria-hidden="true">↓</i></a>
+      </div>
     </div>
+    <div class="bn-art"><svg class="bn-iso" viewBox="0 0 853 537" role="img" aria-label="ななめ上から見たピックルボールのコートの絵。まん中にネットがあり、穴のあいたボールがネットをこえて行き来しています。"><defs><linearGradient id="pbg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4CCBD3"/><stop offset=".5" stop-color="#17A3B4"/><stop offset="1" stop-color="#0A7A90"/></linearGradient><linearGradient id="pbs" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFEFA"/><stop offset="1" stop-color="#FAEBCB"/></linearGradient><pattern id="pbm" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="skewY(30)"><path d="M0 .5H7M.5 0V7" stroke="#fff" stroke-width="1" fill="none"/></pattern><filter id="pbb1" x="-20%" y="-30%" width="140%" height="180%"><feGaussianBlur stdDeviation="22"/></filter><filter id="pbb2" x="-20%" y="-30%" width="140%" height="180%"><feGaussianBlur stdDeviation="7"/></filter></defs><polygon points="8.0,375.7 565.2,54.0 845.3,215.7 288.1,537.4" fill="#0B4A68" fill-opacity=".30" filter="url(#pbb1)"/><polygon points="8.0,350.7 565.2,29.0 845.3,190.7 288.1,512.4" fill="#0B4A68" fill-opacity=".34" filter="url(#pbb2)"/><polygon points="8.0,329.7 288.1,491.4 288.1,505.4 8.0,343.7" fill="#E6D2A6"/><polygon points="288.1,491.4 845.3,169.7 845.3,183.7 288.1,505.4" fill="#D2BA88"/><g transform="matrix(17.321 -10.0 17.321 10.0 125.8 313.7)"><rect x="-4.2" y="-2.6" width="32.17" height="16.17" fill="url(#pbs)"/><rect x="0" y="0.079" width="23.77" height="10.813" fill="url(#pbg)"/><rect x="8.109" y="0.079" width="7.551" height="10.813" fill="#fff" fill-opacity=".22"/><polygon points="11.885,-0.462 11.885,11.432 10.785,12.092 10.785,0.198" fill="#0B4A68" fill-opacity=".16"/><rect x="0" y="0.079" width="23.77" height="10.813" fill="none" stroke="#fff" stroke-width=".14" stroke-linecap="square"/><path d="M8.109 0.079 V10.891 M15.661 0.079 V10.891 M0 5.485 H8.109 M15.661 5.485 H23.77" fill="none" stroke="#fff" stroke-width=".14" stroke-linecap="square"/></g><polygon points="323.7,157.8 426.7,219.2 529.7,276.8 529.7,309.2 323.7,190.2" fill="#fff" fill-opacity=".3"/><polygon points="323.7,157.8 426.7,219.2 529.7,276.8 529.7,309.2 323.7,190.2" fill="url(#pbm)" fill-opacity=".85"/><path d="M323.7 157.8L426.7 219.2L529.7 276.8" fill="none" stroke="#fff" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M323.7 190.2V154.8 M529.7 309.2V273.8" stroke="#075E70" stroke-width="4" stroke-linecap="round"/><path d="M295.5 265.7Q426.3 112.0 557.1 190.7" fill="none" stroke="#fff" stroke-width="2.4" stroke-dasharray="1 9" stroke-linecap="round" opacity=".95"/><ellipse class="bn-bsh" rx="11" ry="5" fill="#0B4A68" fill-opacity=".22" style="offset-path:path('M295.5 285.7L557.1 210.7')"/><g class="bn-ball" style="offset-path:path('M295.5 265.7Q426.3 112.0 557.1 190.7')"><circle r="12.5" fill="#F2EF55" stroke="#075E70" stroke-width="2"/><g fill="#075E70"><circle r="1.9"/><circle cx="-5.6" cy="-4.6" r="1.7"/><circle cx="5.6" cy="-4.6" r="1.7"/><circle cx="-5.6" cy="4.8" r="1.7"/><circle cx="5.6" cy="4.8" r="1.7"/><circle cy="-8.4" r="1.3"/><circle cy="8.6" r="1.3"/><circle cx="-9" cy=".2" r="1.2"/><circle cx="9" cy=".2" r="1.2"/></g></g></svg></div>
   </div>
 </div>
 <div class="ticker" aria-hidden="true"><div>
